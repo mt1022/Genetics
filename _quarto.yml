@@ -1,7 +1,16 @@
 project:
   type: website
-  render: 
-    - ch*.qmd
+  render:
+    - index.qmd
+    - about.qmd
+    - ch01_introduction.qmd
+    - ch02_mendel_law.qmd
+    - ch03_chromosome_theory.qmd
+    - ch04_linkage_recomb.qmd
+    - ch05_DNA_genome.qmd
+    - ch06_sequencing_and_genomics.qmd
+    - ch07_gene_expression.qmd
+    - ch08_gene_regulation.qmd
 
 website:
   title: "book"
@@ -10,6 +19,19 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+  sidebar:
+    style: docked
+    contents:
+      - section: "Chapter"
+        contents:
+          - ch01_introduction.qmd
+          - ch02_mendel_law.qmd
+          - ch03_chromosome_theory.qmd
+          - ch04_linkage_recomb.qmd
+          - ch05_DNA_genome.qmd
+          - ch06_sequencing_and_genomics.qmd
+          - ch07_gene_expression.qmd
+          - ch08_gene_regulation.qmd
 
 format:
   html:
@@ -18,6 +40,3 @@ format:
       - brand
     css: styles.css
     toc: true
-
-
-
