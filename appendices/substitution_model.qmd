@@ -1,0 +1,59 @@
+---
+title: "碱基替换模型"
+---
+
+比较两条同源序列时，数出不同位点的比例只能给出"观测差异"，而不是"实际发生过的替换次数"。同一个位点可能被替换过两次又换回来，或者从 A 换成 G 再换成 T，最后看起来只差一个碱基。这类多重替代在分化时间长、替换速率高的位点上尤其严重，因此需要用一个替换模型把观测差异换算成进化距离。
+
+## 连续时间马尔可夫链
+
+几乎所有碱基替换模型都把序列上的每个位点看作独立演化的连续时间马尔可夫链：状态集合是 A、C、G、T 四个碱基，$Q$ 是速率矩阵，$q_{ij}$（$i\neq j$）表示从 $i$ 变成 $j$ 的瞬时速率，对角元取负以保证每行之和为零。给定时间 $t$，转移概率矩阵为
+
+$$P(t)=e^{Qt}$$
+
+模型还假定过程已达到平稳分布 $\pi$（即碱基频率长期不变，$\pi Q=0$），实际分析中通常用观测到的碱基频率估计 $\pi$。不同的替换模型，区别只在于对 $Q$ 施加了哪些约束。
+
+## Jukes–Cantor 模型
+
+JC69 是最简单的模型：四种碱基等频，所有替换以同一速率 $\alpha$ 发生。经过时间 $t$：
+
+$$P_{ii}(t)=\frac14+\frac34e^{-4\alpha t},\qquad P_{ij}(t)=\frac14-\frac34e^{-4\alpha t}\quad(i\neq j)$$
+
+若两条序列的观测差异比例为 $p$，则每个位点的期望替换数为
+
+$$d=-\frac34\ln\left(1-\frac43p\right)$$
+
+当 $p$ 接近 0.75（随机序列的差异水平）时，$d$ 趋于无穷，说明模型已经无法分辨；当 $p$ 较小时 $d\approx p$。JC69 的校正量有限，一旦转换明显多于颠换就会低估距离。
+
+## Kimura 双参数模型
+
+K80 保留碱基等频的假设，但允许转换（嘌呤↔嘌呤、嘧啶↔嘧啶）与颠换（嘌呤↔嘧啶）速率不同，速率比记为 $\kappa$。令 $P$、$Q$ 分别为转换与颠换的观测比例，则
+
+$$d=-\frac12\ln(1-2P-Q)-\frac14\ln(1-2Q)$$
+
+这是实际数据中最常用的校正之一：多数基因组里转换多于颠换，忽略这一点会系统性地低估进化距离。
+
+## 更一般的模型
+
+| 模型 | 相对速率 | 碱基频率 | 关键假设 |
+| :--- | :--- | :--- | :--- |
+| JC69 | 1 个 | 固定 1/4 | 所有替换等速率、等频率 |
+| K80 | 2 个（转换、颠换） | 固定 1/4 | 区分转换与颠换 |
+| TN93 | 2 个速率比 | 自由估计 | 允许 GC 含量差异，两类转换速率不同 |
+| GTR | 5 个速率比 | 自由估计 | 任意速率与任意碱基频率 |
+
+此外还可以在任一模型上加两项修正：位点间速率服从伽马分布（$+\Gamma$），以及一部分位点完全不发生替换（$+I$）。常用记号如 "GTR$+\Gamma$" 即由此而来。
+
+## 使用时的注意事项
+
+- **饱和**：差异比例很高时，同一模型下的距离会趋于无穷，此时应考虑换用速率异质性模型或只比较慢变位点（如密码子第一位、第二位）。
+- **位点速率异质**：忽略速率差异会低估替换次数，也会使系统树的内部枝被系统性地拉短。
+- **模型选择**：JC69 嵌套于 K80，K80 嵌套于 TN93，可用似然比检验比较；不嵌套的模型之间常用 AIC 或 BIC。
+- **分子钟**：若替换速率在谱系间恒定，则 $d$ 与分歧时间成正比，这是用序列差异估计分歧时间的前提；速率不恒定时需要松弛分子钟模型。
+
+## 参考文献
+
+1. Jukes T H, Cantor C R. Evolution of protein molecules. In: Munro H N (ed). Mammalian Protein Metabolism. New York: Academic Press, 1969: 21–132.
+2. Kimura M. A simple method for estimating evolutionary rates of base substitutions through comparative studies of nucleotide sequences. *Journal of Molecular Evolution*, 1980, 16(2): 111–120.
+3. Felsenstein J. Evolutionary trees from DNA sequences: inference and reliability. *Journal of Molecular Evolution*, 1981, 17(6): 368–376.
+4. Tavaré S. Some probabilistic and statistical problems in the analysis of DNA sequences. *Lectures on Mathematics in the Life Sciences*, 1986, 17: 57–86.
+5. Tamura K, Nei M. Estimation of the number of nucleotide substitutions in the control region of mitochondrial DNA in humans and chimpanzees. *Molecular Biology and Evolution*, 1993, 10(3): 512–526.

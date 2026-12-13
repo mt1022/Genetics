@@ -1,37 +1,36 @@
 project:
-  type: website
-  render:
-    - index.qmd
-    - about.qmd
-    - ch01_introduction.qmd
-    - ch02_mendel_law.qmd
-    - ch03_chromosome_theory.qmd
-    - ch04_linkage_recomb.qmd
-    - ch05_DNA_genome.qmd
-    - ch06_sequencing_and_genomics.qmd
-    - ch07_gene_expression.qmd
-    - ch08_gene_regulation.qmd
+  type: book
 
-website:
+book:
   title: "遗传学"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - preface.qmd
+    - part: "正文"
+      chapters:
+        - ch01_introduction.qmd
+        - ch02_mendel_law.qmd
+        - ch03_chromosome_theory.qmd
+        - ch04_linkage_recomb.qmd
+        - ch05_DNA_genome.qmd
+        - ch06_sequencing_and_genomics.qmd
+        - ch07_gene_expression.qmd
+        - ch08_gene_regulation.qmd
+  appendices:
+    - part: "概率统计"
+      chapters:
+        - appendices/mean_var_cov.qmd
+    - part: "群体遗传学"
+      chapters:
+        - appendices/wright_fisher.qmd
+    - part: "分子演化"
+      chapters:
+        - appendices/substitution_model.qmd
+
   sidebar:
     style: docked
-    contents:
-      - section: "章节"
-        contents:
-          - ch01_introduction.qmd
-          - ch02_mendel_law.qmd
-          - ch03_chromosome_theory.qmd
-          - ch04_linkage_recomb.qmd
-          - ch05_DNA_genome.qmd
-          - ch06_sequencing_and_genomics.qmd
-          - ch07_gene_expression.qmd
-          - ch08_gene_regulation.qmd
 
 format:
   html:
@@ -40,6 +39,11 @@ format:
       - brand
     css: styles.css
     toc: true
+    number-sections: false
+
+crossref:
+  appendix-title: "附录"
+  appendix-delim: " - "
 
 execute:
   freeze: auto
