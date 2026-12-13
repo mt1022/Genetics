@@ -1,6 +1,8 @@
 project:
   type: book
 
+lang: zh
+
 book:
   title: "遗传学"
   search: true
