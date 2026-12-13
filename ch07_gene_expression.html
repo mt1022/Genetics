@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第七章 基因表达 – 遗传学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2d6878a0cbbbb92baba035c51c0899be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">遗传学</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">章节</a></li><li class="breadcrumb-item"><a href="./ch07_gene_expression.html">第七章 基因表达</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">章节</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01_introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第一章 绪论</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02_mendel_law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第二章 孟德尔式遗传分析</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03_chromosome_theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第三章 遗传的染色体学说</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04_linkage_recomb.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第四章 连锁与重组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05_DNA_genome.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第五章 DNA 与基因组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06_sequencing_and_genomics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第六章 测序技术与基因组学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07_gene_expression.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">第七章 基因表达</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">第八章 基因表达调控</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#密码为什么必须有第三个字母" id="toc-密码为什么必须有第三个字母" class="nav-link active" data-scroll-target="#密码为什么必须有第三个字母">7.1 密码：为什么必须有第三个字母</a>
+  <ul class="collapse">
+  <li><a href="#算术只给出下界" id="toc-算术只给出下界" class="nav-link" data-scroll-target="#算术只给出下界">7.1.1 算术只给出下界</a></li>
+  <li><a href="#阅读框起点决定读法" id="toc-阅读框起点决定读法" class="nav-link" data-scroll-target="#阅读框起点决定读法">7.1.2 阅读框：起点决定读法</a></li>
+  <li><a href="#密码与氨基酸之间没有化学亲和力" id="toc-密码与氨基酸之间没有化学亲和力" class="nav-link" data-scroll-target="#密码与氨基酸之间没有化学亲和力">7.1.3 密码与氨基酸之间没有化学亲和力</a></li>
+  <li><a href="#一张表的边界" id="toc-一张表的边界" class="nav-link" data-scroll-target="#一张表的边界">7.1.4 一张表的边界</a></li>
+  </ul></li>
+  <li><a href="#转录把一段-dna-变成可读的副本" id="toc-转录把一段-dna-变成可读的副本" class="nav-link" data-scroll-target="#转录把一段-dna-变成可读的副本">7.2 转录：把一段 DNA 变成可读的副本</a>
+  <ul class="collapse">
+  <li><a href="#两条链的名字" id="toc-两条链的名字" class="nav-link" data-scroll-target="#两条链的名字">7.2.1 两条链的名字</a></li>
+  <li><a href="#不需要引物的聚合酶" id="toc-不需要引物的聚合酶" class="nav-link" data-scroll-target="#不需要引物的聚合酶">7.2.2 不需要引物的聚合酶</a></li>
+  <li><a href="#起点与终点都是序列元件" id="toc-起点与终点都是序列元件" class="nav-link" data-scroll-target="#起点与终点都是序列元件">7.2.3 起点与终点都是序列元件</a></li>
+  </ul></li>
+  <li><a href="#细菌的解法一套核心酶一组识别模块" id="toc-细菌的解法一套核心酶一组识别模块" class="nav-link" data-scroll-target="#细菌的解法一套核心酶一组识别模块">7.3 细菌的解法：一套核心酶，一组识别模块</a>
+  <ul class="collapse">
+  <li><a href="#共有序列是统计结果" id="toc-共有序列是统计结果" class="nav-link" data-scroll-target="#共有序列是统计结果">7.3.1 共有序列是统计结果</a></li>
+  <li><a href="#σ-因子把识别与催化分开" id="toc-σ-因子把识别与催化分开" class="nav-link" data-scroll-target="#σ-因子把识别与催化分开">7.3.2 σ 因子：把识别与催化分开</a></li>
+  <li><a href="#从闭合到开放以及一次换岗" id="toc-从闭合到开放以及一次换岗" class="nav-link" data-scroll-target="#从闭合到开放以及一次换岗">7.3.3 从闭合到开放，以及一次换岗</a></li>
+  <li><a href="#两种终止抢走末端或者拉走-rna" id="toc-两种终止抢走末端或者拉走-rna" class="nav-link" data-scroll-target="#两种终止抢走末端或者拉走-rna">7.3.4 两种终止：抢走末端，或者拉走 RNA</a></li>
+  </ul></li>
+  <li><a href="#真核的解法三套聚合酶与一层染色质" id="toc-真核的解法三套聚合酶与一层染色质" class="nav-link" data-scroll-target="#真核的解法三套聚合酶与一层染色质">7.4 真核的解法：三套聚合酶与一层染色质</a>
+  <ul class="collapse">
+  <li><a href="#分工与一份药理学判据" id="toc-分工与一份药理学判据" class="nav-link" data-scroll-target="#分工与一份药理学判据">7.4.1 分工与一份药理学判据</a></li>
+  <li><a href="#核心启动子是一组模块" id="toc-核心启动子是一组模块" class="nav-link" data-scroll-target="#核心启动子是一组模块">7.4.2 核心启动子是一组模块</a></li>
+  <li><a href="#前起始复合物与一条会变身的尾巴" id="toc-前起始复合物与一条会变身的尾巴" class="nav-link" data-scroll-target="#前起始复合物与一条会变身的尾巴">7.4.3 前起始复合物与一条会变身的尾巴</a></li>
+  <li><a href="#远距离的增强子" id="toc-远距离的增强子" class="nav-link" data-scroll-target="#远距离的增强子">7.4.4 远距离的增强子</a></li>
+  <li><a href="#暂停把调控点前移" id="toc-暂停把调控点前移" class="nav-link" data-scroll-target="#暂停把调控点前移">7.4.5 暂停：把调控点前移</a></li>
+  </ul></li>
+  <li><a href="#端与加工切加帽剪接" id="toc-端与加工切加帽剪接" class="nav-link" data-scroll-target="#端与加工切加帽剪接">7.5 3′ 端与加工：切、加帽、剪接</a>
+  <ul class="collapse">
+  <li><a href="#切出来的-3-端" id="toc-切出来的-3-端" class="nav-link" data-scroll-target="#切出来的-3-端">7.5.1 切出来的 3′ 端</a></li>
+  <li><a href="#帽与尾" id="toc-帽与尾" class="nav-link" data-scroll-target="#帽与尾">7.5.2 帽与尾</a></li>
+  <li><a href="#两步转酯" id="toc-两步转酯" class="nav-link" data-scroll-target="#两步转酯">7.5.3 两步转酯</a></li>
+  <li><a href="#剪接体与一次换岗" id="toc-剪接体与一次换岗" class="nav-link" data-scroll-target="#剪接体与一次换岗">7.5.4 剪接体与一次换岗</a></li>
+  <li><a href="#可变剪接一个基因多个产物" id="toc-可变剪接一个基因多个产物" class="nav-link" data-scroll-target="#可变剪接一个基因多个产物">7.5.5 可变剪接：一个基因，多个产物</a></li>
+  </ul></li>
+  <li><a href="#翻译三层保真与一台核酶" id="toc-翻译三层保真与一台核酶" class="nav-link" data-scroll-target="#翻译三层保真与一台核酶">7.6 翻译：三层保真与一台核酶</a>
+  <ul class="collapse">
+  <li><a href="#摆动四十多种反密码子怎么读六十一个密码子" id="toc-摆动四十多种反密码子怎么读六十一个密码子" class="nav-link" data-scroll-target="#摆动四十多种反密码子怎么读六十一个密码子">7.6.1 摆动：四十多种反密码子怎么读六十一个密码子</a></li>
+  <li><a href="#合成酶的校对" id="toc-合成酶的校对" class="nav-link" data-scroll-target="#合成酶的校对">7.6.2 合成酶的校对</a></li>
+  <li><a href="#核糖体一台-rna-催化的机器" id="toc-核糖体一台-rna-催化的机器" class="nav-link" data-scroll-target="#核糖体一台-rna-催化的机器">7.6.3 核糖体：一台 RNA 催化的机器</a></li>
+  <li><a href="#两种起点识别" id="toc-两种起点识别" class="nav-link" data-scroll-target="#两种起点识别">7.6.4 两种起点识别</a></li>
+  <li><a href="#延伸与终止的能量账" id="toc-延伸与终止的能量账" class="nav-link" data-scroll-target="#延伸与终止的能量账">7.6.5 延伸与终止的能量账</a></li>
+  <li><a href="#抗生素用药物反推步骤" id="toc-抗生素用药物反推步骤" class="nav-link" data-scroll-target="#抗生素用药物反推步骤">7.6.6 抗生素：用药物反推步骤</a></li>
+  </ul></li>
+  <li><a href="#肽链之后折叠修饰与降解" id="toc-肽链之后折叠修饰与降解" class="nav-link" data-scroll-target="#肽链之后折叠修饰与降解">7.7 肽链之后：折叠、修饰与降解</a>
+  <ul class="collapse">
+  <li><a href="#两种伴侣策略" id="toc-两种伴侣策略" class="nav-link" data-scroll-target="#两种伴侣策略">7.7.1 两种伴侣策略</a></li>
+  <li><a href="#切割与修饰" id="toc-切割与修饰" class="nav-link" data-scroll-target="#切割与修饰">7.7.2 切割与修饰</a></li>
+  <li><a href="#泛素与蛋白酶体" id="toc-泛素与蛋白酶体" class="nav-link" data-scroll-target="#泛素与蛋白酶体">7.7.3 泛素与蛋白酶体</a></li>
+  <li><a href="#表达是流量不是存量" id="toc-表达是流量不是存量" class="nav-link" data-scroll-target="#表达是流量不是存量">7.7.4 表达是流量，不是存量</a></li>
+  </ul></li>
+  <li><a href="#表达是一条有六道关的流水线" id="toc-表达是一条有六道关的流水线" class="nav-link" data-scroll-target="#表达是一条有六道关的流水线">7.8 表达是一条有六道关的流水线</a>
+  <ul class="collapse">
+  <li><a href="#两类生物的全局对照" id="toc-两类生物的全局对照" class="nav-link" data-scroll-target="#两类生物的全局对照">7.8.1 两类生物的全局对照</a></li>
+  <li><a href="#六道关" id="toc-六道关" class="nav-link" data-scroll-target="#六道关">7.8.2 六道关</a></li>
+  <li><a href="#回到主线" id="toc-回到主线" class="nav-link" data-scroll-target="#回到主线">7.8.3 回到主线</a></li>
+  </ul></li>
+  <li><a href="#本章小结" id="toc-本章小结" class="nav-link" data-scroll-target="#本章小结">本章小结</a></li>
+  <li><a href="#思考题" id="toc-思考题" class="nav-link" data-scroll-target="#思考题">思考题</a></li>
+  <li><a href="#参考文献" id="toc-参考文献" class="nav-link" data-scroll-target="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">章节</a></li><li class="breadcrumb-item"><a href="./ch07_gene_expression.html">第七章 基因表达</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">第七章 基因表达</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>第六章结束时，我们手里有了一张相当完整的清单：基因组被切成可以编号的片段，基因被标注了坐标，转录本按外显子组合分了型，连”人类有多少个蛋白编码基因、多少条转录本”都有了具体数字。这张清单回答的是”在哪里、有几个”，它把基因从抽象的符号变成了基因组浏览器上一条可以点开的轨道。但它没有回答任何一个基因怎样从一段碱基变成一件能干活的分子机器。</p>
+<p>这个空缺比它看起来更深。前六章反复确认的命题是”基因是 DNA 序列”，而 DNA 本身不催化任何反应、不构成细胞骨架、不运输物质；它唯一的作为是充当模板。性状却由蛋白质承担——酶、结构蛋白、转运体、调控因子。于是从第五章的双螺旋到第二章的果蝇眼色之间，必须存在一段被省略的过程：一段碱基顺序被读成一条氨基酸顺序，再被折叠、修饰、送到正确的位置。本章要补的就是这一段。</p>
+<p>困难在于，读的过程需要一套本身也要被读出来的工具。遗传密码把三个碱基指派给一个氨基酸，这个指派关系没有任何化学必然性：UUU 与苯丙氨酸之间不存在相互认识的理由，它们之间只隔着一层必须由细胞自己制造的”翻译者”。更麻烦的是，这套工具并非通用零件，它由基因编码，而基因又要靠这套工具才能被读出来。<strong>读取遗传信息需要一台由遗传信息编码的机器</strong>——这是一个自指的结构，它决定了这一章不能按”先有密码、再有机器”的顺序讲，而必须讲清两边如何互相支撑。</p>
+<p>因此本章沿一条因果链推进，每一步的答案都在制造下一步的问题。密码的读法要求三个碱基一组，而三个一组立刻带来读框问题：同一段序列有三种读法，起点决定哪一种成立，于是必须有精确的起点标记。起点与终点都是序列元件，这要求聚合酶在正确的位置开始、在正确的位置停下；细菌用一套核心酶加一组可替换的识别模块（σ 因子）来解决，代价是程序切换粗放。真核把这件事拆成三套聚合酶、一层染色质和远距离的增强子，换来精细，代价是起始效率低，必须靠”暂停”等待信号。核膜把转录与翻译分开，这个安排换来的是三层额外的调控机会，代价是 RNA 必须被加帽、剪接、加尾、检验、运出。剪接让一个基因产出多个蛋白，代价是错误剪接与质量控制的负担。翻译需要三层保真机制，代价是能量；肽链合成之后还要折叠、修饰、降解，任何一步出错，前面所有步骤都白做。</p>
+<p>这条链的终点会回到第五章 5.4.4 留下的那个判断。那里已经说明，基因组大小、基因数目与生物复杂度并不对应，“人类只有两万个基因”与线虫相仿，复杂度更多来自同一套基因如何被调控、如何被剪接、如何组合。当时这句话主要靠比较不同物种的间接证据支撑；第六章 6.8.2 用计数给出了它的一个侧面：蛋白编码基因不到两万个，而登记在册的转录本超过五十万条。本章要补上另一半解释：转录本之所以远多于基因，是因为表达是一条分工明确的流水线，而流水线上的每一道关都能把”有转录本”与”有功能蛋白”分开。理解了这条流水线，下一章”基因如何调控”才有具体的着力点——调控调的就是这些关卡。</p>
+<section id="密码为什么必须有第三个字母" class="level2">
+<h2 class="anchored" data-anchor-id="密码为什么必须有第三个字母">7.1 密码：为什么必须有第三个字母</h2>
+<section id="算术只给出下界" class="level3">
+<h3 class="anchored" data-anchor-id="算术只给出下界">7.1.1 算术只给出下界</h3>
+<p>把问题压缩到最小：核酸有四种碱基，蛋白质有二十种常见氨基酸，两者之间要建立一一对应的对照表，需要几个碱基编一个氨基酸？</p>
+<p>一个碱基只能区分四种，不够。两个碱基一组有 4²＝16 种组合，仍然不够二十。三个碱基一组有 4³＝64 种，够用而且有余。于是”至少三个”是一个纯算术的结论，不依赖任何实验，也不需要知道任何机制。</p>
+<p>但”64 大于 20”只能证明三个够用，不能证明细胞用的就是三个。四联体（4⁴＝256）同样够用，二联体配上一套标点规则在逻辑上也未被排除。<strong>算术划定的是必要条件的边界，实际取值必须由实验判定。</strong> 这一点在教学中容易被含糊过去：既然 64 正好”够用且有余”，看起来像是自然选择了最经济的三联体；而经济性只是事后解释，它不能替代证据。</p>
+<p>证据来自两条互不相同的线索。第一条是共线性（colinearity）：突变在基因上排列的顺序，与氨基酸改变在肽链上出现的顺序一致。大肠杆菌色氨酸合成酶 A 亚基（trpA）的遗传图上，1 个图距单位对应肽链上一段确定的长度，标注的位点从第 1 位一直排到第 268 位，位置顺序与图距顺序严格对应。</p>
+<p>第二条线索更精细。同一个氨基酸位点可以被两个不同的突变改变，而这两个突变能通过重组分开。trpA 第 211 位在野生型中是甘氨酸，突变体 23 号把它变成精氨酸，突变体 46 号把它变成谷氨酸；第 234 位同样是甘氨酸，突变体 78 号给出半胱氨酸，突变体 58 号给出天冬氨酸。让两个突变重组，都能得到完全正常的野生型序列。</p>
+<p>这条观察的推理值得走完整。假如一个碱基决定一个氨基酸，那么”改变同一个氨基酸”就等于”改变同一个碱基”，同一个位置不该出现两种不同的替换；即使出现，这两个突变也重叠在同一个不可分的点上，重组无从把它们拆开。反过来，只有当<strong>一个氨基酸由若干个碱基共同决定、而这些碱基在基因上占据一小段可发生重组的长度</strong>时，才会出现”两个突变落在同一个功能单元的不同位置、各自改变该单元、又能被重组拆开”的局面。图上标出的两个尺度把这件事量化了：整个基因约 1 个图距单位，而密码子内部的重组频率约 0.001，相差三个数量级。密码子于是成为一个有长度的实体，它在染色体上占有位置，也可以被交换事件切开。</p>
+<blockquote class="blockquote">
+<p><strong>算术规定了”至少三个”，而密码子内部能够重组，才把”三个”从一个算术候选变成了染色体上可以丈量的片段。</strong></p>
+</blockquote>
+</section>
+<section id="阅读框起点决定读法" class="level3">
+<h3 class="anchored" data-anchor-id="阅读框起点决定读法">7.1.2 阅读框：起点决定读法</h3>
+<p>第二条证据来自一类特殊的诱变剂。二氨基吖啶（proflavin）能插入 DNA 双螺旋的碱基之间，使复制时多读或少读一个碱基，因此它造成的突变是单碱基的插入或缺失，而噬菌体 T4 的 rII 区表型可以精确打分。</p>
+<p>这套实验的三层结果构成了密码子三联体性质最直接的证据。用 proflavin 处理一次得到的突变体，无法被单碱基替换的诱变剂回复——因为原位”改回去”需要的是删除，而替换剂只会换字母；只有再用 proflavin 处理才能得到回复突变体，说明回复本身也是一次插入或缺失。让回复突变体与野生型重组，得到的是两种 rII 缺陷型噬菌体：一种只带最初那个突变，一种只带后来那个位点。这证明回复并没有在原来的位置把错误修好，它在附近另插了一个碱基，把读框顶了回来。</p>
+<p>序列层面的结果最清楚。野生型从 ATG 起读，读作 ATG AAC AAT GCG CCG GAG GAA GCG GAC；插入两个碱基后，突变点下游的三联体分组整体错位，成为一条完全不同的肽链；插入三个则分组恢复，只多出一个氨基酸。缺失同理：两个缺失错位，三个缺失恢复。<strong>由此得到三条性质：密码子连续，没有逗号；互不重叠；三个一组。</strong> 而”读框”（reading frame）由起点决定，起点一定，后面怎么读就定了。这也解释了移码（frameshift）突变为什么比错义突变更具破坏性：它不改变一个氨基酸，它把突变点下游整段序列重新解释了一遍。</p>
+<p>这里有处细节需要限定，否则规则会被记成绝对的。“三次插入能恢复”是有条件的：插入必须落在同一基因内，新读框里不能提前遇到终止密码子；恢复的也只是分组方式，肽链上仍多了一个氨基酸，表型能否回到野生型，取决于这个多余氨基酸是否被容忍。实验中的三次插入确实恢复了野生型表型，但这条结论的普适性止于”读框恢复”这一层，不能推广成”任何三次插入都无害”。</p>
+<p>与三联体同时被确立的是”不重叠”。检验的方式是统计：若密码子重叠，改变一个碱基就会同时影响相邻三个氨基酸的密码子；而大量错义突变中，一个碱基改变通常只改变一个氨基酸。这条论证的分量来自样本量而非单个例子——重叠密码在特定位置也可能只改变一个氨基酸，所以它是一条统计性证据。后来的序列比对才把”不重叠”变成了可以直接看的事实。</p>
+<p>这里有一处边界要划清，否则”不重叠”会被推得过远。不重叠说的是同一个读框内相邻密码子不共用碱基；不同基因之间完全可以共用一段 DNA，只要它们使用不同的读框。噬菌体 φX174 的基因组就是经典例子：同一段序列按不同起点读，可以得到两种完全不同的蛋白，基因在物理上重叠。<strong>密码子内部不重叠，与基因之间可以重叠，是两件事</strong>；后者是基因组经济性的表现，前者是读码规则的要求。</p>
+<p>还剩一个必然的推论。64 个密码子要分给 20 种氨基酸，平均每种 3.2 个；若不允许简并（degeneracy），就会有 44 个密码子无处安置。<strong>简并因此是算术的直接后果</strong>；它落在哪个位置、为什么主要落在第三位，要等 7.6.1 讲摆动配对时才有答案。</p>
+</section>
+<section id="密码与氨基酸之间没有化学亲和力" class="level3">
+<h3 class="anchored" data-anchor-id="密码与氨基酸之间没有化学亲和力">7.1.3 密码与氨基酸之间没有化学亲和力</h3>
+<p>密码表一旦成立，一个新的问题立刻出现：细胞凭什么知道 UUU 对应苯丙氨酸？</p>
+<p>答案是否定的：细胞里没有任何分子”知道”这件事。UUU 与苯丙氨酸之间没有可供识别的化学关系，一个是三个碱基的序列，一个是带苯环的氨基酸，两者的形状、电荷、官能团都无从配对。<strong>遗传密码是一套约定，约定必须由第三方执行。</strong> 这个第三方必须同时具备两种能力：一端能按碱基配对读密码子，另一端能共价携带对应的氨基酸。克里克在 1958 年提出的适配器假说（adaptor hypothesis）说的就是这件事：信息由核酸携带，氨基酸本身不参与识别，中间必须有一个适配器分子。</p>
+<p>适配器就是转移 RNA（transfer RNA, tRNA）。它的结构在第六章 6.7 的注释体系里被简化为一行坐标，实际却是一件相当精确的分子器件：二级结构是三叶草形，氨基酸臂、D 臂、反密码子臂、TψC 臂与可变臂各司其职；三级结构折叠成倒 L 形，长约 7 纳米，反密码子在 L 的一端，3′ 端的 CCA 在另一端，两者相距约 7 纳米，恰好等于核糖体上密码子与肽基转移酶中心的距离。这个几何关系不是巧合，它决定了 tRNA 能把”读到的信息”与”搬运的货物”在空间上分置。</p>
+<p>但适配器并没有解决”谁把氨基酸装上去”的问题。把氨基酸共价连接到 tRNA 3′ 端的是氨酰-tRNA 合成酶（aminoacyl-tRNA synthetase, aaRS）。反应分两步：氨基酸与 ATP 反应生成氨酰-腺苷酸并释放焦磷酸，消耗 ATP 的两个高能键；随后氨酰基转移到 tRNA 末端腺苷酸的 2′-OH 或 3′-OH 上。二十种氨基酸对应二十种合成酶，分成结构完全不同的两类：class I 多为单体，从可变臂一侧接近 tRNA，把氨基酸接到 2′-OH 上；class II 多为二聚体，从反密码子一侧接近，接到 3′-OH 上。同一件化学工作在两类结构里用两种解法完成，说明这两类酶是各自独立演化出来的。</p>
+<p><strong>真正”认识”氨基酸与 tRNA 的是合成酶，不是密码子。</strong> 它要同时识别两件事：tRNA 的反密码子，以及接受臂上的”身份元件”（identity elements，常是几个特定的碱基对，例如 tRNA^Ala 的 G3–U70）。这两组信号合起来构成一套第二遗传密码。到这里，本章开头的自指结构就闭合了一半：信息由核酸携带，解读由蛋白执行，而蛋白的序列又由核酸规定；每一环都依赖另一环，谁也不能单独成立。</p>
+</section>
+<section id="一张表的边界" class="level3">
+<h3 class="anchored" data-anchor-id="一张表的边界">7.1.4 一张表的边界</h3>
+<p>密码表不是从理论推出来的，它是被逐格填出来的。三条互补的技术路线在五年内完成了这件事。均聚 RNA 路线用多聚尿苷酸作模板，在细胞提取物中翻译，产物只有苯丙氨酸，于是 UUU 对应 Phe；这个方法能回答”只含单一碱基的密码子”，对混排序列无能为力。三核苷酸加滤膜结合的路线把问题简化为”结合”：只给三个碱基的迷你模板、核糖体与一种放射性标记的氨酰-tRNA，配对成功则形成大复合物被滤膜截留，一次只问一个密码子，通量因此大大提高。重复序列路线用化学合成的短序列多聚物，以 UC 交替为例，读作 UCU CUC UCU，产物就是丝氨酸与亮氨酸交替出现，换一种重复单位或换一个起点，交替的相位随之改变，于是不仅定出对应关系，还定出了顺序。三条路线之外还有一件基础工作：霍利（Robert Holley）在 1965 年测出酵母丙氨酸 tRNA 的 77 个核苷酸序列，第一次给出了适配器的完整结构。</p>
+<p>表 7-1 是这些工作的最终成果。读表有三条规矩：按 5′→3′ 读；三个位置依次为第一、第二、第三碱基；表中 64 格里有 61 个编码氨基酸、3 个是终止信号，AUG 兼作起始密码子。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">第一碱基</th>
+<th style="text-align: left;">第二碱基 U</th>
+<th style="text-align: left;">第二碱基 C</th>
+<th style="text-align: left;">第二碱基 A</th>
+<th style="text-align: left;">第二碱基 G</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>U</strong></td>
+<td style="text-align: left;">UUU／UUC Phe，UUA／UUG Leu</td>
+<td style="text-align: left;">UCU／UCC／UCA／UCG Ser</td>
+<td style="text-align: left;">UAU／UAC Tyr，UAA／UAG 终止</td>
+<td style="text-align: left;">UGU／UGC Cys，UGA 终止，UGG Trp</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>C</strong></td>
+<td style="text-align: left;">CUU／CUC／CUA／CUG Leu</td>
+<td style="text-align: left;">CCU／CCC／CCA／CCG Pro</td>
+<td style="text-align: left;">CAU／CAC His，CAA／CAG Gln</td>
+<td style="text-align: left;">CGU／CGC／CGA／CGG Arg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>A</strong></td>
+<td style="text-align: left;">AUU／AUC／AUA Ile，AUG Met</td>
+<td style="text-align: left;">ACU／ACC／ACA／ACG Thr</td>
+<td style="text-align: left;">AAU／AAC Asn，AAA／AAG Lys</td>
+<td style="text-align: left;">AGU／AGC Ser，AGA／AGG Arg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>G</strong></td>
+<td style="text-align: left;">GUU／GUC／GUA／GUG Val</td>
+<td style="text-align: left;">GCU／GCC／GCA／GCG Ala</td>
+<td style="text-align: left;">GAU／GAC Asp，GAA／GAG Glu</td>
+<td style="text-align: left;">GGU／GGC／GGA／GGG Gly</td>
+</tr>
+</tbody>
+</table>
+<p>表 7-1　标准遗传密码。每格内按第三碱基 U、C、A、G 的顺序列出四个密码子。</p>
+<p>这张表最惊人的性质是它的普适性。把水母的绿色荧光蛋白基因放进大肠杆菌、酵母、植物或小鼠细胞，产物照样发出绿光，说明这些彼此相隔十几亿年的生物用的是同一套解读规则。这也是异源表达、转基因与合成生物学得以成立的前提。</p>
+<p>“通用”两个字需要限定。脊椎动物线粒体的密码与标准表有三处不同：UGA 编码色氨酸而不是终止，AUA 编码甲硫氨酸而不是异亮氨酸，AGA 与 AGG 成为终止密码子；部分支原体同样把 UGA 读作色氨酸，某些纤毛虫把 UAA 与 UAG 读作谷氨酰胺；此外还有重编码（recoding），例如 UGA 在特定上下文里可以编码硒代半胱氨酸。<strong>稳妥的表述是”高度保守、近乎通用”，而不是”普适”。</strong> 这些例外也不是随机分布的，它们往往与基因组 AT 含量偏高、tRNA 种类减少相适应——7.6.1 会看到，线粒体只需 22 种 tRNA 就能读完全部密码子，密码指派随之松动，是同一件事的两面。</p>
+</section>
+</section>
+<section id="转录把一段-dna-变成可读的副本" class="level2">
+<h2 class="anchored" data-anchor-id="转录把一段-dna-变成可读的副本">7.2 转录：把一段 DNA 变成可读的副本</h2>
+<section id="两条链的名字" class="level3">
+<h3 class="anchored" data-anchor-id="两条链的名字">7.2.1 两条链的名字</h3>
+<p>基因要被读，第一步是把 DNA 上的一段信息抄成 RNA。这件事听起来像复制，实际有三处根本差别，而三处差别都可以从化学上找到原因。</p>
+<p>RNA 与 DNA 只差三样：核糖的 2′ 位是羟基而不是氢；用尿嘧啶代替胸腺嘧啶；通常以单链形式存在。5.2.1 已经指出磷酸二酯键的方向性”是此后所有复制、转录与校对规则的物理根源”，转录是这条根源的第二次兑现。2′-OH 使 RNA 的磷酸二酯键更容易水解，RNA 因此寿命短、更新快；同一个 2′-OH 又提供了额外的氢键供体与受体，使 RNA 能折叠出复杂的二级与三级结构。U 与 T 只差一个甲基，对配对没有影响，却让”DNA 用 T、RNA 用 U”成为区分两套分子的化学标记。单链则使 RNA 既能自我配对，也能与 DNA 模板短暂杂交。</p>
+<p>转录的方向与命名需要一次说清，因为初学者最常在这里出错。新链沿 5′→3′ 合成，与模板链反向互补；与模板链相对的那条链叫编码链（coding strand），转录本与它同序，只是把 T 换成 U。<strong>“编码链”这个名字具有误导性，它本身不编码，只是与 mRNA 同一条链</strong>，写基因序列时习惯报它，因为读起来就是蛋白的序列。模板链一定按 3′→5′ 被读，只有这样新链才是 5′→3′。同一段 DNA 的两条链都可能被转录，不同基因可以从不同链起始；此时两条 RNA 互为反向互补，信息也完全不同。第六章 6.7.2 强调过”外显子包含 UTR、不等于 CDS”，这里要强调一个同类的区分：<strong>“与 mRNA 同序”只描述一条链，不描述整段 DNA 的信息内容。</strong></p>
+</section>
+<section id="不需要引物的聚合酶" class="level3">
+<h3 class="anchored" data-anchor-id="不需要引物的聚合酶">7.2.2 不需要引物的聚合酶</h3>
+<p>RNA 聚合酶（RNA polymerase, RNAP）与 DNA 聚合酶有三处关键差别，每一处都对应转录这件事的特定要求。</p>
+<p>第一，它不需要引物。DNA 聚合酶只能把核苷酸接到已有的 3′-OH 上，因此复制必须靠引物酶先合成一段 RNA 引物（5.7.1 的极性难题正源于此）。RNA 聚合酶可以从头起始：两个核苷三磷酸直接配对、成键，第一枚核苷酸保留三磷酸。<strong>这一条决定了转录可以在基因的任意指定位置开始</strong>，不必先有一段现成的 3′-OH，也就不需要为每个基因设计一段引物。</p>
+<p>第二，它没有独立的校对结构域。DNA 聚合酶有 3′→5′ 外切酶活性，错误率可低到 10⁻⁹ 量级；RNA 聚合酶主要靠焦磷酸化编辑与回溯切割纠错，错误率约 10⁻⁴ 到 10⁻⁵，比复制高出四到五个数量级。</p>
+<p>第三，它可以反复起始。一个基因上能同时挂多个聚合酶，每个都从启动子重新开始；DNA 复制则必须整条染色体一次走完。</p>
+<p>第二处的代价为什么可以接受？因为转录的产物是多拷贝、短寿命的工作副本：一个细胞里同一基因的转录本可以有几十到几千份，个别分子写错不会遗传给子代，错了也能很快被降解替换；DNA 是唯一的存档，错一次就永久留下。<strong>保真度要与”错误能否被修正或稀释”匹配</strong>，这是贯穿分子生物学的一条经济学。若把 RNA 聚合酶的准确率提高到复制的水平，代价将是速度与启动灵活性，而这两样恰恰是转录最需要的。</p>
+</section>
+<section id="起点与终点都是序列元件" class="level3">
+<h3 class="anchored" data-anchor-id="起点与终点都是序列元件">7.2.3 起点与终点都是序列元件</h3>
+<p>转录必须在正确的位置开始，这要求 DNA 上有可被识别的标记。启动子（promoter）就是这样一个标记：DNA 上与 RNA 聚合酶及辅助因子结合、形成转录起始复合物并起始 RNA 合成所必需的保守序列。转录也必须在正确的位置结束，这要求另一个标记，即终止子（terminator）。</p>
+<p>两者有一个容易被忽略的区别，而它贯穿本章：<strong>启动子不被转录，终止子一定被转录。</strong> 聚合酶结合在启动子上、从它下游的 +1 位开始抄写，启动子本身不会出现在 RNA 里；终止子则必须被抄出来，因为它的作用要在 RNA 层面实现——7.3.4 会看到，内在终止子靠的是 RNA 折叠成的发卡，Rho 依赖终止子靠的是 RNA 上的 Rut 序列。一个是 DNA 上的蛋白结合位点，一个是 RNA 上的顺式作用元件。把这条判据记住，后面讨论”为什么真核的 3′ 端是切出来的”时就不会混乱。</p>
+</section>
+</section>
+<section id="细菌的解法一套核心酶一组识别模块" class="level2">
+<h2 class="anchored" data-anchor-id="细菌的解法一套核心酶一组识别模块">7.3 细菌的解法：一套核心酶，一组识别模块</h2>
+<section id="共有序列是统计结果" class="level3">
+<h3 class="anchored" data-anchor-id="共有序列是统计结果">7.3.1 共有序列是统计结果</h3>
+<p>细菌的启动子由两段短序列定义：约 −35 处的 TTGACA 与约 −10 处的 TATAAT，两者之间相隔约 17 个碱基对，+1 位是转录起始位点，常为嘌呤。部分强启动子还有一个位于更上游的 UP 元件，富含 A 与 T，由聚合酶 α 亚基的 C 端结构域识别。</p>
+<p>−35 与 −10 这两段序列都叫”共有序列”（consensus sequence），意思是从大量启动子比对出来的统计结果，而不是某一条具体的序列。单个启动子的实际序列总会有偏离：−10 区可以是 TATATT，也可以是 TATAGT。<strong>偏离的数目与位置决定了启动子的强度</strong>，因为聚合酶与 σ 因子要靠这些接触点获得结合能；接触点少一个，结合就弱一分，起始频率随之下降。所谓”强启动子”与”弱启动子”，差别常常就在这几个位置上。</p>
+<p>−10 与 −35 之间的间距同样重要。最优间距约 17 bp，改变几个碱基就会让两个元件无法同时被同一个 σ 因子抓住，启动子强度明显下降。<strong>启动子的功能单位由两个元件与它们之间的几何关系共同构成</strong>，单独一段共有序列并不构成启动子。</p>
+</section>
+<section id="σ-因子把识别与催化分开" class="level3">
+<h3 class="anchored" data-anchor-id="σ-因子把识别与催化分开">7.3.2 σ 因子：把识别与催化分开</h3>
+<p>细菌只有一个 RNA 聚合酶，核心酶由五种亚基组成：α₂ββ′ω。β′ 最大，与 β 共同构成催化中心；两个 α 组成二聚体，负责组装并与调控蛋白接触；ω 促进 β′ 与其他亚基结合、稳定全酶。五种亚基、六条多肽——α 是二聚体，这一点在计数时容易出错。</p>
+<p>核心酶自己不会识别启动子。它要与 σ 因子结合成具有转录活性的全酶（holoenzyme, Eσ）才具备起始能力。σ 因子按结构分成四个域：σ1.1 在游离的 σ 中遮蔽自身的 DNA 结合面，防止它到处乱结合；σ2 的 2.4 区识别 −10 元件并参与解链；σ3 参与识别 −10 下游的延伸区；σ4 的 4.2 区识别 −35 元件并与 β 亚基接触。<strong>把”识别”与”催化”分置在两个可以拆装的部分上，是细菌转录调控的核心设计</strong>：核心酶负责聚合，σ 负责找地方，换一个 σ 就等于换一套要找的地方。</p>
+<p>这套设计的调控含义很大。大肠杆菌有约七种 σ 因子，枯草芽孢杆菌近二十种。营养充足时用 σ70，热休克时换上 σ32，氮饥饿时换上 σ54，孢子形成时换上一整套 σ 系列。每一种 σ 识别一组特定的 −10 与 −35 组合，于是”换 σ 因子”等于”换一批基因被打开”。基因组序列没有改变，改变的是哪个识别模块与核心酶配对，这是转录程序的重排，不是某个基因的突变。</p>
+</section>
+<section id="从闭合到开放以及一次换岗" class="level3">
+<h3 class="anchored" data-anchor-id="从闭合到开放以及一次换岗">7.3.3 从闭合到开放，以及一次换岗</h3>
+<p>全酶与启动子结合之后，事情分三步发生。</p>
+<p>第一步是闭合复合物（closed complex）：全酶结合上去，DNA 仍是双链。全酶不是靠三维扩散盲目碰撞找到启动子的，它先在 DNA 附近做三维碰撞，再沿 DNA 滑行或跳跃，直到遇到匹配的 −35 与 −10 组合。这种”先降维再扫描”的策略把搜索时间从整个基因组的体积尺度压缩到一维路径上，是基因组尺寸变大之后仍能快速定位启动子的物理基础。</p>
+<p>第二步是开放复合物（open complex）：σ2.4 参与把 −10 附近的双链撬开，形成约 12 到 14 bp 的转录泡（transcription bubble），模板链暴露出来。这一步常伴随流产起始（abortive initiation）：聚合酶反复合成 2 到 10 个核苷酸的短片段又释出，直到成功脱离启动子。</p>
+<p>第三步是启动子逃逸（promoter escape）：σ 因子解离，聚合酶失去对启动子的高亲和力，转入延伸。这里有一处表述必须精确——<strong>离开的是 σ 因子，ω 亚基始终与 β′ 结合</strong>。ω 参与全酶的组装与稳定，若它随 σ 一起掉下来，核心酶就散了。许多示意图把两者画在一起离开，是简化过度的结果。</p>
+<p>逃逸之后，启动子立刻空出来，下一个全酶可以再结合、再起始。于是同一个基因上可以同时有多个聚合酶在转录，越靠近启动子的转录本越短，越靠下游的越长。电子显微镜下的细菌转录正是这个景象：一条 DNA 轴上挂着一串长度递增的 RNA，形似圣诞树。延伸阶段的速度约每秒数十个核苷酸，聚合酶前进时在前方引入正超螺旋、在后方留下负超螺旋，需要拓扑异构酶不断释放这些张力。</p>
+</section>
+<section id="两种终止抢走末端或者拉走-rna" class="level3">
+<h3 class="anchored" data-anchor-id="两种终止抢走末端或者拉走-rna">7.3.4 两种终止：抢走末端，或者拉走 RNA</h3>
+<p>细菌用两套完全不同的机制终止转录，差别在于”谁使聚合酶停下来”。</p>
+<p>内在终止子（intrinsic terminator）不需要任何蛋白帮助。它由两个部件构成：一段富含 GC 的序列，转录后能自身配对形成发卡（hairpin），茎部有 GC 富集区；紧随其后的是一段 7 到 8 个核苷酸的 U-tract。机制分四步：聚合酶在 U-tract 处因 rU–dA 配对不稳定而减速甚至暂停；暂停给了发卡折叠的时间；发卡完成时，驱动新生 RNA 的 3′ 端与 DNA 模板之间的碱基配对解开，延伸复合物失活；失活的复合物从 DNA 上解离，释放 RNA。</p>
+<p>第二步到第三步的因果是这套机制的核心。发卡并没有”挡住”聚合酶，它把 RNA 的 3′ 端从杂交区里抢走了。RNA 的 3′ 端本来与 DNA 模板配对、构成转录泡内的杂交区；发卡一形成，这段配对就被拉走，杂交区崩溃，复合物随之散架。这也解释了 U-tract 为什么必须是 U：rU–dA 是最弱的碱基对之一，两个氢键、几何也不利，换成一串 G 就停不下来。</p>
+<p>Rho 依赖终止子（Rho-dependent terminator）需要蛋白协助。Rho 是一个同源六聚体，结合刚转录出来的 Rut 序列（特征是 C 多 G 少、缺乏稳定二级结构），形成环状闭合的活跃六聚体，依赖 ATP 水解沿 RNA 向 3′ 方向移动；追上仍在转录的聚合酶后接触其出口通道，靠 ATP 提供的动力把新生 RNA 往外拉，使聚合酶”不合成新碱基也往下游走”（超转位，hypertranslocation），RNA–DNA 杂交被强行扯断，复合物解离。</p>
+<p>两套机制的分工留下了调控空间。同一个终止子，在 Rho 活性下降或 Rut 被掩盖时可以”读通”（readthrough），下游基因因此得以表达。这与第六章 6.7 讲的可变剪接在逻辑上是同一类设计：用”是否终止”来产生不同的产物。<strong>终止不只是结束，它同时是一个可以被调节的决定。</strong></p>
+</section>
+</section>
+<section id="真核的解法三套聚合酶与一层染色质" class="level2">
+<h2 class="anchored" data-anchor-id="真核的解法三套聚合酶与一层染色质">7.4 真核的解法：三套聚合酶与一层染色质</h2>
+<section id="分工与一份药理学判据" class="level3">
+<h3 class="anchored" data-anchor-id="分工与一份药理学判据">7.4.1 分工与一份药理学判据</h3>
+<p>真核细胞有三个 RNA 聚合酶，各自负责一类基因。Pol I 转录大多数 rRNA 基因，产物是 45S 前体，加工成 18S、5.8S 与 28S；Pol II 转录所有蛋白编码基因、miRNA 基因以及部分非编码 RNA 基因，包括剪接体的 snRNA；Pol III 转录 tRNA 基因、5S rRNA 基因与其他小 RNA 基因。</p>
+<p>分工还可以用一份药理学判据来区分：α-鹅膏蕈碱（α-amanitin）对三者抑制强度不同，Pol II 最敏感，Pol III 居中，Pol I 几乎不敏感。早期正是靠这个差异把三种活性分开的。每个真核聚合酶都含十个以上亚基，比细菌的五种复杂得多，多出来的亚基多数承担调控与组装功能。</p>
+<p>三套聚合酶的启动子组织也不相同，这一点常被”真核启动子”这个笼统说法掩盖。Pol I 只认一类启动子，核心元件位于起始位点上游，靠一组专属因子（包括 TBP 在内的选择性复合物）装配；Pol III 的启动子多数落在转录区内部，由 A 框与 B 框之类的元件组成，因子先结合到基因内部、再把聚合酶招募过来，这与 Pol II 的”元件在上游”正好相反。<strong>启动子的位置可以落在基因内部，说明”启动子在上游”只是 Pol II 的习惯，不是通则。</strong></p>
+<p>这里与第六章的注释口径有一个呼应。6.7.1 说过结构注释以蛋白编码基因为主线，rRNA 基因往往不在那张统计表里；原因就在这里——它们由另一套聚合酶转录、走另一条加工路线、在基因组上以串联重复的形式成百上千份存在。<strong>“基因”这个词在不同语境下数的东西并不相同，讨论数量时必须说明是哪一类。</strong></p>
+</section>
+<section id="核心启动子是一组模块" class="level3">
+<h3 class="anchored" data-anchor-id="核心启动子是一组模块">7.4.2 核心启动子是一组模块</h3>
+<p>真核 Pol II 的启动子分两段：核心启动子覆盖转录起始位点附近约 −40 到 +40，负责”在哪里、以多高的基础频率起始”；上游与远端的调控元件负责”在什么条件下、以多高的效率起始”。</p>
+<p>核心启动子最著名的元件是 TATA 盒，位于约 −25 到 −30，被 TBP 识别。它也是教科书里最常被当作”真核启动子”代表的元件。但统计给出的是另一个图景：<strong>具有 TATA 盒核心启动子的基因不到 10%。</strong> 按启动子类型可以把基因分成三类。组织特异、终末分化的基因，起始位点”聚焦”，常有一个 TATA 盒加一个起始子（initiator, Inr），核小体在两侧整齐排布；管家基因的起始”分散”，哺乳动物中常由 CpG 岛（CGI）驱动，果蝇中则是 Ohler 6、Ohler 1、DRE 等元件的组合；发育调控转录因子基因同样分散，哺乳动物靠 CpG 岛，果蝇靠 Inr 加下游启动子元件（downstream promoter element, DPE）。</p>
+<p>这个图景改变了”启动子”这个概念的含义。它是一组可以互换的模块，共同功能是招募 TFIID 并把聚合酶定位到起始位点，而 TATA 盒只是其中一种模块。多数基因的启动子”弱而分散”：起始位点不唯一，基础转录效率低，高度依赖增强子。把 TATA 盒当作通例，是学转录时最容易犯的错误。</p>
+</section>
+<section id="前起始复合物与一条会变身的尾巴" class="level3">
+<h3 class="anchored" data-anchor-id="前起始复合物与一条会变身的尾巴">7.4.3 前起始复合物与一条会变身的尾巴</h3>
+<p>Pol II 的起始需要一组通用转录因子（general transcription factor, GTF）。组装顺序相当固定：TFIID 的 TBP 亚基识别 TATA 盒等核心元件，使 DNA 发生约 80° 的弯曲；TFIIA 稳定 TBP 与 DNA 的复合物；TFIIB 结合上来，把聚合酶准确定位在起始位点；TFIIF 随 Pol II 一起进入，TFIIE 与 TFIIH 相继结合，形成前起始复合物（pre-initiation complex, PIC）。</p>
+<p>TFIIH 在这一步做两件事。它用 ATP 水解的能量（XPB 与 XPD 的螺旋酶活性）撬开 DNA 双链、暴露模板链；它同时用 CDK7 激酶把 Pol II 的 C 端结构域（C-terminal domain, CTD）磷酸化，使聚合酶与通用转录因子分离，转入延伸。TFIIH 因此成为”起始”与”延伸”之间的开关：解链决定能不能开始，磷酸化决定什么时候走。</p>
+<p>CTD 是 Pol II 最大的特点，也是真核转录与加工耦合的枢纽。人类的 CTD 由 52 个 Tyr-Ser-Pro-Thr-Ser-Pro-Ser 七肽重复组成，酵母有 26 个。磷酸化状态随转录进程改变：Ser5 磷酸化出现在起始与早期延伸，招募加帽酶；Ser2 磷酸化出现在中后期延伸，招募剪接因子与 3′ 加工因子。<strong>CTD 相当于一张行程表，加工机器按表上车。</strong> 这也解释了为什么把 CTD 删掉，加帽、剪接与 3′ 加工都会受损——不是酶坏了，是酶找不到工作台。</p>
+<p>还有一个细节值得记住：逃逸之后，多数通用转录因子解离，但 TFIID 往往留在启动子上，继续招募下一个聚合酶。这被称为”启动子记忆”，也是同一基因能被连续多轮转录的原因。</p>
+</section>
+<section id="远距离的增强子" class="level3">
+<h3 class="anchored" data-anchor-id="远距离的增强子">7.4.4 远距离的增强子</h3>
+<p>多数核心启动子的基础效率很低，高效转录要靠增强子（enhancer）。增强子的定义有两处反常：作用与距离无关，可以在一千个碱基之外，也可以在几十万碱基之外；作用与方向无关，正插反插都有效。</p>
+<p>这两处”无关”恰好排除了几种机制。若增强子靠”沿 DNA 传递某种状态”起作用，方向与距离就会有影响；它能隔着几十万碱基起作用，说明作用方式是空间接触——增强子上结合的转录因子通过辅激活因子（如 Mediator 复合物）与启动子上的 PIC 接触，DNA 在此期间形成环，两个原本相距很远的区域在空间上贴到一起。<strong>距离无关性与方向无关性，是”接触模型”最直接的证据。</strong></p>
+<p>增强子促进转录的环节有三层：促进 PIC 组装；促进已结合的聚合酶激活；以及最关键的一层——解除启动子近端暂停。第三层解释了为什么增强子缺失常常表现为”转录启动了却走不远”，而不是”转录完全不启动”。</p>
+</section>
+<section id="暂停把调控点前移" class="level3">
+<h3 class="anchored" data-anchor-id="暂停把调控点前移">7.4.5 暂停：把调控点前移</h3>
+<p>多细胞动物中，Pol II 起始后往往并不一路向前。它会在转录起始位点下游 20 到 60 bp 处停下，这个位置对应转录本上约 30 到 50 个核苷酸（转录泡与杂交区的长度差造成了两个数字的差别，说的是同一件事）。</p>
+<p>暂停状态由两个负延伸因子维持。DSIF（由 SPT4 与 SPT5 组成）与 NELF（negative elongation factor）结合 Pol II，稳定其暂停构象，并阻碍关键延伸因子 TFIIS、SPT6 与 PAF1 的结合，使高效延伸复合物装不起来。解除暂停靠 P-TEFb（positive transcription elongation factor b）：其 CDK9 亚基磷酸化 NELF 与 DSIF 的 SPT5，NELF 脱离，DSIF 转为正延伸因子，转录进入高效延伸。</p>
+<p>为什么要暂停？至少三个理由。响应速度是第一层：暂停的聚合酶处于”已起始、待释放”的状态，信号一到只需招募 P-TEFb 就能全速转录，省去染色质开放、因子招募与 PIC 组装的慢步骤。对需要秒级到分钟级响应的基因，这是决定性的。染色质环境是第二层：暂停的聚合酶与染色质重塑因子协作，在启动子下游形成核小体缺失区（nucleosome-free region, NFR），为延伸与新起始留出通道。时序是第三层：加帽在转录本长约 25 到 30 个核苷酸时完成（7.5.2），暂停把”起始”与”延伸”在时间上分开，未加帽的转录本不至于被当成废品。</p>
+<blockquote class="blockquote">
+<p><strong>暂停让基因保持在”待发”状态：调控点从”是否招募聚合酶”前移到”是否释放聚合酶”，换来的是响应速度。</strong></p>
+</blockquote>
+</section>
+</section>
+<section id="端与加工切加帽剪接" class="level2">
+<h2 class="anchored" data-anchor-id="端与加工切加帽剪接">7.5 3′ 端与加工：切、加帽、剪接</h2>
+<section id="切出来的-3-端" class="level3">
+<h3 class="anchored" data-anchor-id="切出来的-3-端">7.5.1 切出来的 3′ 端</h3>
+<p>7.2.3 立下的判据在这里兑现。原核的 3′ 端由终止子决定，聚合酶停在哪里，末端就在哪里。真核不是这样：聚合酶往往在切割位点下游继续转录几百到几千个碱基才真正解离，被切下来的那段才是成熟 mRNA 的 3′ 端，剩下那段随即被外切酶降解。<strong>真核的”终止”首先是”切割”，其次才是”聚合酶停下”。</strong></p>
+<p>过程可以分成六步。CPSF 模块中的 WDR33 与 CPSF30 识别多聚腺苷酸化信号（poly(A) signal, PAS），核心基序是 AAUAAA；辅助因子 CFIm 结合 PAS 上游的 UGUA 基序，共同促进 CPSF 招募。PNUTS–PP1 使 SPT5 去磷酸化、SSU72 使 CTD 的 Ser5 去磷酸化，聚合酶减速并进入易终止状态；SPT5 去磷酸化还使 PAF1C 解离、招募终止因子 PCF11。随后由 CPSF73–CPSF100 内切酶异二聚体与支架蛋白 Symplekin 构成的模块催化切割，下游的 GU 富集序列与 CstF、CFIIm 的结合促使 CPSF 构象重排进入催化状态。切割之后，FIP1 招募多聚腺苷酸聚合酶（PAP）在上游产物上合成 poly(A) 尾；5′→3′ 外切酶 XRN2 从新生 RNA 的 5′ 端开始降解仍在聚合酶后面的那段 RNA，追上聚合酶后促其解离；最后磷酸酶 FCP1 去除 CTD 的 Ser2 磷酸化，聚合酶复位，进入下一轮循环。</p>
+<p>酵母的版本参与者不同、逻辑相同：CPF-CF 复合物识别 PAS，切割并加尾，Rat1 外切酶水解聚合酶仍在转录的那段 RNA（小于 150 个核苷酸），追上后终止转录。围绕这套机制有两个模型：鱼雷模型强调外切酶”追上撞下”，变构模型强调 PAS 结合引起的构象变化本身足以使聚合酶失活。现有证据支持二者共同作用。</p>
+</section>
+<section id="帽与尾" class="level3">
+<h3 class="anchored" data-anchor-id="帽与尾">7.5.2 帽与尾</h3>
+<p>加帽分三步：RNA 三磷酸酶切掉 5′ 端的 γ-磷酸；鸟苷酸转移酶把 GTP 的鸟苷酸以 5′-5′ 三磷酸桥接到 5′ 端；鸟嘌呤 N7 甲基转移酶再加一个甲基，形成 m⁷G。这个 5′-5′ 键是常规外切酶不认识的连接方式，帽子因此天然抗降解。加帽是共转录的，在转录本长约 25 到 30 个核苷酸时完成。</p>
+<p>加尾与终止共用一套机器：CPSF 识别 AAUAAA，在切割位点切开，PAP 以无模板方式加上腺苷酸，PABPN1 控制长度。哺乳动物的 poly(A) 尾通常为 150 到 250 个腺苷酸，酵母通常短得多，约 50 到 70 个；引用这个数字必须带物种与口径。</p>
+<p>帽与尾解决四类问题。抗外切酶是第一类：5′ 帽挡住 5′→3′ 外切酶，poly(A) 尾与 PABP 的结合挡住 3′→5′ 外切酶。出核许可是第二类：帽结合复合物与 poly(A) 结合蛋白是 mRNA 被识别为”合格货物”的标签。翻译起始是第三类：eIF4E 识别帽，PABP 结合尾，两者通过 eIF4G 互作使 mRNA 环化，显著提高再起始效率。寿命计时是第四类：poly(A) 尾的长度本身就是计时器，去腺苷化是 mRNA 降解的第一步。<strong>帽与尾合起来是一份合格证：证明这条 RNA 是完整的、可以出核、可以翻译，同时规定了它的保质期。</strong></p>
+</section>
+<section id="两步转酯" class="level3">
+<h3 class="anchored" data-anchor-id="两步转酯">7.5.3 两步转酯</h3>
+<p>真核基因的外显子与内含子交错排列，内含子必须被切除。第六章 6.7.2 已经把外显子、内含子、CDS 与 UTR 的边界划清，这里补的是切除的化学。</p>
+<p>剪接只有两步转酯反应。分支点（branch point）上那个保守腺苷酸的 2′-OH 攻击 5′ 剪接位点的磷酸二酯键，上游外显子的 3′-OH 被释放，内含子的 5′ 端与该腺苷酸形成 2′-5′ 磷酸二酯键，内含子成一个环，即套索（lariat）。随后上游外显子的 3′-OH 攻击 3′ 剪接位点，两个外显子接上，内含子以套索形式释放。</p>
+<p>两步都是转酯，净能量变化接近于零：一个磷酸二酯键换另一个。剪接体却要消耗大量 ATP。这些能量不用于成键，而用于 RNA 的重排、解旋与校对：每一步构象变化都要靠 ATP 驱动的解旋酶把错误的配对拆开重来。这与核糖体的肽键形成、DNA 聚合酶的校对是同一种思路——<strong>化学上不需要能量，保真性需要</strong>。</p>
+<p>剪接并非从一开始就由剪接体完成。某些内含子能在体外、在没有任何蛋白的条件下自我剪接：I 类内含子借助一个游离鸟苷酸的 3′-OH 发起攻击，II 类内含子的两步化学与剪接体催化的反应几乎一致，只是没有 snRNA 参与。这两类自剪接内含子的存在，为 7.5.4 的”催化核心是 RNA”提供了独立支持；反过来看，剪接体更像是在 II 类内含子的化学之上，叠加了一层由 snRNA 与蛋白构成的调控与校对装置。<strong>催化能力可以来自 RNA 本身，蛋白的作用是把这件事做得更准、更可控。</strong></p>
+</section>
+<section id="剪接体与一次换岗" class="level3">
+<h3 class="anchored" data-anchor-id="剪接体与一次换岗">7.5.4 剪接体与一次换岗</h3>
+<p>剪接信号写在序列里。5′ 剪接位点（供体位点）在内含子 5′ 端几乎总是 GU，共有序列为 GURAGU；3′ 剪接位点（受体位点）在内含子 3′ 端几乎总是 AG；两者之间有一个分支点，共有序列为 YURAC，其中那个 A 就是发起攻击的碱基；分支点下游是一段富含嘧啶的多聚嘧啶区，为 YYYYYYYYYYCAG。图中的 Y、R、N 不是碱基，而是 IUPAC 简并符号：R 表示嘌呤（A 或 G），Y 表示嘧啶（C 或 U），N 表示任意碱基，此外还有 S、W、M、K、B、D、H、V 分别表示”强配对”“弱配对”“氨基”“酮基”“非 A”“非 C”“非 G”“非 U”。<strong>这套符号在剪接位点、启动子与转录因子结合位点的表示里天天出现，把 Y 当成某个具体碱基照抄，读者就无法判断指的是 C 还是 U。</strong></p>
+<p>执行剪接的是剪接体，核心是五个 snRNP：U1、U2、U4、U5、U6，外加 NTC 与 NTR 等蛋白复合物。分工很明确：U1 识别 5′ 剪接位点，靠 snRNA 与 GU 配对；U2 识别分支点，使那个 A 突出出来、便于攻击；U6 替换 U1，重新与 5′ 剪接位点配对，验证位点是否正确。装配顺序是：U1 结合 5′ 位点，U2 结合分支点，U4／U6·U5 三联体进入，U4 与 U6 解离，U6 取代 U1，U2 与 U6 共同构成活性中心，第一次转酯形成套索，第二次转酯连接外显子，剪接体解聚、组分回收。</p>
+<p>这里有一个值得强调的事实：剪接的催化核心是 RNA。U2 与 U6 的 snRNA 在活性中心里直接参与催化金属离子的配位，蛋白主要承担结构支撑与调控。这与 7.6.3 要讲的核糖体互相呼应——细胞里两台最核心的信息处理机器，都用 RNA 做催化。</p>
+<p>剪接完成后，一组蛋白结合在剪接点上，形成外显子连接复合物（exon junction complex, EJC）。它标记”这段已经剪好”，参与出核，并在翻译时被核糖体清除。若核糖体在 EJC 上游就遇到终止密码子，说明这是提前终止，这条 mRNA 会被无义介导的降解（nonsense-mediated decay, NMD）清除。<strong>剪接与翻译因此不是两个先后独立的步骤，剪接留下的标记要在翻译时被核验。</strong></p>
+</section>
+<section id="可变剪接一个基因多个产物" class="level3">
+<h3 class="anchored" data-anchor-id="可变剪接一个基因多个产物">7.5.5 可变剪接：一个基因，多个产物</h3>
+<p>同一个前体 RNA 通过不同方式剪接，可以得到序列不同的成熟 RNA，这些由不同外显子组合而成的产物叫转录本亚型（transcript isoform）。常见模式有五种：外显子跳跃（最常见）、可变 5′ 位点、可变 3′ 位点、内含子滞留、互斥外显子。调控靠剪接因子（SR 蛋白与 hnRNP）的相对丰度在特定位点上竞争：同一份前体，在不同组织、不同发育阶段、不同信号下可以剪出不同的组合。</p>
+<p>这正好接上第六章程 6.8.2 的数字。GENCODE v49 记录人类蛋白编码基因 19 433 个，蛋白编码转录本 211 446 条，平均一个基因对应十条左右；若按全部转录本计，则是 507 365 条。<strong>两个数字数的是不同的东西：前者只数能编码蛋白的转录本，后者包含各类非编码转录本。</strong> 多出来的部分，主要来自可变剪接。极端例子如果蝇的 <em>Dscam1</em>，理论上可产生 38 016 种亚型，超过果蝇基因组里基因总数的两倍。</p>
+<p>不过这里要有一处分寸。亚型数目不等于功能多样性：多数可变剪接产物是低丰度的”噪声”，或会被 NMD 降解的异常转录本；真正具有不同功能、且在不同条件下被调控的亚型，只是其中一部分。<strong>“五十万条转录本”是注释的产物，不是”五十万种功能蛋白”的同义词。</strong> 这句话在下一章讨论调控时会反复用到，因为调控的精细程度常被这类数字夸大。</p>
+</section>
+</section>
+<section id="翻译三层保真与一台核酶" class="level2">
+<h2 class="anchored" data-anchor-id="翻译三层保真与一台核酶">7.6 翻译：三层保真与一台核酶</h2>
+<section id="摆动四十多种反密码子怎么读六十一个密码子" class="level3">
+<h3 class="anchored" data-anchor-id="摆动四十多种反密码子怎么读六十一个密码子">7.6.1 摆动：四十多种反密码子怎么读六十一个密码子</h3>
+<p>一种生物编码的 tRNA 所含的反密码子一般只有四十多种，而密码子有 61 个。缺口靠摆动（wobble）补上：反密码子的第 1 位与密码子的第 3 位配对时几何约束较松，允许非沃森-克里克配对。</p>
+<p>规则可以列成四行。密码子第 3 位为 U 时，反密码子第 1 位可以是 A、G 或 I；为 C 时可以是 G 或 I；为 A 时细菌中可以是 U 或 I，真核中只能 U；为 G 时细菌中可以是 C 或 U，真核中只能 C。两点值得注意：摆动只发生在这一对位置上，密码子前两位仍是严格的沃森-克里克配对，这正好解释了 7.1.2 说的”简并主要落在第三位”；次黄嘌呤（I）是关键，反密码子摆动位的 A 往往被脱氨修饰成 I，而 I 能读 U、C、A 三种，一个 tRNA 因此覆盖三个密码子。</p>
+<p>摆动还有个副产品。线粒体只需 22 种 tRNA 就能读完全部 61 个密码子，靠的是把摆动推到极限（反密码子 U 读全部四种）。代价是识别精度下降，且密码指派随之松动——7.1.4 讲的线粒体密码例外，与这件事是同一现象的两面。<strong>tRNA 种类的下限与密码的严格程度之间存在交换关系</strong>：种类越少，误读越多，密码表越容易在演化中漂移。</p>
+</section>
+<section id="合成酶的校对" class="level3">
+<h3 class="anchored" data-anchor-id="合成酶的校对">7.6.2 合成酶的校对</h3>
+<p>7.1.3 说过，真正”认识”氨基酸与 tRNA 的是合成酶。这种认识并不完美：异亮氨酸与缬氨酸只差一个亚甲基，活性位点难以完全区分。若只靠一次识别，蛋白质里会系统性掺入”差一个碳”的错误。</p>
+<p>许多合成酶因此带有一个编辑结构域（editing domain）：先把错误氨酰化产生的氨酰-tRNA 水解掉，再重新装载。异亮氨酰-tRNA 合成酶对 Val-tRNA^Ile 的校正就是经典例子。校对被安排在氨酰化之后而非之前，这个顺序有讲究：识别在前、校对在后，构成两级串联的过滤，前一级宽松以提高速度，后一级严格以保真；若把严格性全放在第一级，速度会低到无法维持翻译通量。</p>
+</section>
+<section id="核糖体一台-rna-催化的机器" class="level3">
+<h3 class="anchored" data-anchor-id="核糖体一台-rna-催化的机器">7.6.3 核糖体：一台 RNA 催化的机器</h3>
+<p>核糖体的组成可以用两组数字记住。细菌 70S 约 2 500 kDa：50S 大亚基（1 600 kDa）含 23S rRNA（约 2 900 nt）、5S rRNA（120 nt）与 34 种蛋白；30S 小亚基（900 kDa）含 16S rRNA（约 1 540 nt）与 21 种蛋白。真核 80S 约 4 200 kDa：60S 大亚基（2 800 kDa）含 28S rRNA（约 4 700 nt）、5.8S rRNA（160 nt）、5S rRNA（120 nt）与约 49 种蛋白；40S 小亚基（1 400 kDa）含 18S rRNA（约 1 900 nt）与约 33 种蛋白。</p>
+<p>三个要点。rRNA 是骨架，也是催化剂：肽基转移酶中心位于大亚基，核心全部由 rRNA 构成，最近的蛋白距离催化位点也有十几个埃，肽键形成是核酶催化的反应。三个位点的顺序是 E、P、A：A 位接收氨酰-tRNA，P 位持有肽链，E 位释放空载 tRNA。量的比例也值得一提：rRNA 约占细胞总 RNA 的 80%，tRNA 约 15%，mRNA 只有百分之几——细胞把绝大部分转录资源投在翻译机器本身，而不是图纸上。<strong>这条比例说明”表达”的成本主要不在信息，而在执行信息的装置。</strong></p>
+</section>
+<section id="两种起点识别" class="level3">
+<h3 class="anchored" data-anchor-id="两种起点识别">7.6.4 两种起点识别</h3>
+<p>细菌的 mRNA 常是多顺反子：一条 mRNA 上有多个开放阅读框，各自独立起始。起始位点的识别靠序列配对：mRNA 上 AUG 上游约 5 到 9 个核苷酸处有一段富含嘌呤的 Shine-Dalgarno（SD）序列，共有序列为 AGGAGG，也称核糖体结合位点；小亚基 16S rRNA 的 3′ 端有一段与之互补的抗 SD 序列（UCCUCC）；两者配对，把 AUG 精确送到 P 位。起始氨基酸是甲酰甲硫氨酸（fMet），甲酰化使 fMet-tRNA 只能进入 P 位、不被延伸因子识别，从而保证起始氨基酸不会被误用到肽链中间。</p>
+<p>真核 mRNA 通常是单顺反子：一个 5′ 帽、一个主要开放阅读框、一个 3′ poly(A) 尾。起始因此不能靠内部配对，要靠”从头上找”。43S 前起始复合物由 40S 与 eIF1、eIF1A、eIF3、eIF2–GTP–Met-tRNA 组成；eIF4F（eIF4E 结合帽、eIF4G 作支架、eIF4A 解旋）结合 5′ 帽并与 PABP 互作，使 mRNA 环化；复合物沿 5′→3′ 扫描，消耗 ATP 解开 5′UTR 的二级结构，寻找第一个合适的 AUG；起始密码子前后的 Kozak 序列影响识别效率，最关键是 −3 位的嘌呤与 +4 位的 G；eIF5 促使 eIF2 水解 GTP，eIF5B 促使 60S 加入，形成 80S 起始复合物。</p>
+<p>两种策略的分工可以用一个反证看清。假如细菌改用帽子依赖的方式起始，核糖体翻译完第一个开放阅读框就会从 mRNA 上脱落，后面的阅读框基本没有机会被翻译，多顺反子结构将只剩第一个产物。<strong>多顺反子的结构在逻辑上要求内部起始</strong>；SD 序列的存在是这个要求的解，而不是”细菌没有帽子”的替代品。反过来，真核的 5′UTR 里如果有一个看起来很像 AUG 的上游开放阅读框，扫描核糖体可能停在它上面，主开放阅读框的翻译效率就会下降——这类上游开放阅读框是翻译调控的常见元件。</p>
+</section>
+<section id="延伸与终止的能量账" class="level3">
+<h3 class="anchored" data-anchor-id="延伸与终止的能量账">7.6.5 延伸与终止的能量账</h3>
+<p>每一轮延伸包含三步。进位：EF-Tu 与 GTP 携带氨酰-tRNA 进入 A 位，密码子与反密码子配对，配对正确时 GTP 水解被触发，EF-Tu 释放。成肽：P 位肽链的 C 端转移到 A 位氨酰-tRNA 的氨基上，肽链延长一个残基，催化由 23S rRNA 完成。移位：EF-G 与 GTP 驱动核糖体沿 mRNA 前移一个密码子，A 位 tRNA 进入 P 位、P 位空载 tRNA 进入 E 位并释放。</p>
+<p>保真性来自两次校对：初始选择要求配对正确才触发 GTP 水解；动力学校对利用”错误的氨酰-tRNA 在被共价固定前更容易解离”这一时间差。加上 7.6.2 的编辑结构域，一共三道过滤。每一道都要消耗能量，所以翻译是细胞里最耗能的合成过程之一；这也解释了为什么翻译速率受营养与能量状态严格调控。</p>
+<p>终止时，终止密码子没有对应 tRNA，核糖体在 A 位空等。释放因子（release factor）的形状与 tRNA 相似，能进入 A 位并识别终止密码子：细菌中 RF1 识别 UAA 与 UAG，RF2 识别 UAA 与 UGA，RF3 协助二者释放；真核中 eRF1 识别三个终止密码子，eRF3 协助。肽链释放后，ABCE1 与核糖体再循环因子把 70S 或 80S 拆成亚基。</p>
+<p>一条 mRNA 上可以同时挂多个核糖体，形成多聚核糖体；加上 mRNA 环化，终止后核糖体可以就近再起始。折叠也在此时开始：肽链从出口通道出来时逐步延伸，先出来的 N 端可以先折叠，这种共翻译折叠减少了错误折叠的机会。<strong>翻译的终点不是一条自由漂浮的肽链，而是一条已经带着部分结构的链。</strong></p>
+</section>
+<section id="抗生素用药物反推步骤" class="level3">
+<h3 class="anchored" data-anchor-id="抗生素用药物反推步骤">7.6.6 抗生素：用药物反推步骤</h3>
+<p>抗生素是翻译研究中最锋利的工具之一，因为它们把”某一步”变成了可以单独关闭的开关。四环素阻止氨酰-tRNA 进入 A 位，卡住进位；链霉素阻止起始复合物向延伸转变，并引起误读；氯霉素抑制肽基转移酶反应，卡住成肽；放线菌酮阻止移位，但它作用于真核核糖体，对细菌无效；利福霉素结合并抑制细菌 RNA 聚合酶，卡住的是转录而不是翻译。</p>
+<p>后两条常被并列进”抑制细菌蛋白质翻译”的清单，需要纠正。放线菌酮是真核核糖体的移位抑制剂，正因为它只作用于真核，才被用作”抑制宿主、放过细菌”或反之的判别工具。利福霉素抑的是转录，把它放进翻译抑制剂的表里，只能说明一件事：基因表达的任何一个环节都可以被药物卡住。</p>
+<p>选择性的来源是结构差异。细菌 70S 与真核 80S 在 rRNA 序列与蛋白组成上不同，药物结合口袋的形状随之不同，四环素因此能抑菌而不直接抑制人的胞质核糖体。线粒体核糖体更接近细菌型，这解释了一部分抗生素的副作用。<strong>药物选择性不是”细菌有、人没有”这么简单，而是同一个靶点在两套结构里形状略有不同。</strong></p>
+</section>
+</section>
+<section id="肽链之后折叠修饰与降解" class="level2">
+<h2 class="anchored" data-anchor-id="肽链之后折叠修饰与降解">7.7 肽链之后：折叠、修饰与降解</h2>
+<section id="两种伴侣策略" class="level3">
+<h3 class="anchored" data-anchor-id="两种伴侣策略">7.7.1 两种伴侣策略</h3>
+<p>肽链合成出来只完成了一半工作。它需要正确折叠、修饰、加工、组装，才能成为成熟的功能蛋白。</p>
+<p>Hsp70 家族走”夹持—释放”路线：识别新生蛋白或错误折叠蛋白上暴露的疏水片段，用 ATP 依赖的循环反复结合与释放，防止蛋白聚集、给底物留出折叠窗口。ATP 水解使 Hsp70 夹紧底物，ATP 再结合使其松开；多轮循环让底物保持在可折叠的延展构象。部分 Hsp70 就在核糖体附近工作，从新生肽链一出来就接管。</p>
+<p>Hsp60 家族（chaperonin）走”封闭腔室”路线：底物先通过疏水作用被捕获并去折叠，随后 ATP 与盖帽结合，把底物关进封闭腔体里重试折叠；约十秒后 ATP 水解削弱盖帽结合，新的 ATP 结合把盖帽顶出，释放已折叠的蛋白。这一类在细菌中叫 GroEL／GroES，在线粒体中叫 Hsp60／Hsp10，在脊椎动物胞质中叫 TRiC。</p>
+<p>两者的分工很清楚：Hsp70 防聚集、争取时间；Hsp60 提供隔离环境、强制重折。前者解决”别抱团”，后者解决”关起来想清楚”。<strong>安芬森（Christian Anfinsen）说序列决定结构，分子伴侣说体内没那么多时间与运气</strong>，两者并不矛盾：前者是热力学终点，后者是动力学保障。体外许多小蛋白可以自行折叠，体内几乎不可或缺，差别在于浓度、拥挤与新生链的暴露时间。</p>
+<p>这套系统还构成一个可调节的反馈环。未折叠蛋白积累时，分子伴侣被底物占据、缓冲能力下降，热休克因子随之被激活，Hsp 基因的转录上调；伴侣数量上升之后，游离的因子重新被抑制，转录回落。细菌把这一环挂在 σ 因子上——7.3.2 说过热休克时换上 σ32，等于换一批基因被打开；真核则用热休克因子直接结合启动子上的热休克元件。<strong>同一套逻辑在两类生物里用不同的接线方式实现</strong>，这是本章反复出现的一种模式：机制不同，要解决的问题相同。</p>
+</section>
+<section id="切割与修饰" class="level3">
+<h3 class="anchored" data-anchor-id="切割与修饰">7.7.2 切割与修饰</h3>
+<p>翻译后加工分两类。一类是酶促切割：N 端甲硫氨酸常被切掉，露出真正的 N 端；一条多蛋白前体可以被切成多个小肽（胰岛素由一条前体切出 A、B 链）；酶原要切掉前导序列才有活性（胰蛋白酶原）。另一类是共价添加：磷酸化在 Ser、Thr（以及 Tyr）上加磷酸基，改变构象与活性，是可逆的开关；糖基化在 Thr 或 Ser 上接 O-连接糖链、在 Asn 上接 N-连接糖链，影响折叠、稳定性与细胞表面识别；脂修饰如 N 端甘氨酸上接豆蔻酸，把蛋白锚到膜上。</p>
+<p>这些修饰解释了为什么”一个基因一个蛋白”的说法只在最粗的层面上成立。同一个基因产物，经过不同的切割与修饰，可以变成几种化学性质不同的分子；第六章 6.8.2 说”15 498 个基因有多种不同翻译产物”，讲的是转录本层面的多样性，蛋白层面的多样性还要再叠一层。</p>
+</section>
+<section id="泛素与蛋白酶体" class="level3">
+<h3 class="anchored" data-anchor-id="泛素与蛋白酶体">7.7.3 泛素与蛋白酶体</h3>
+<p>未能正确折叠的、积累损伤的、或完成使命需要清除的蛋白，被泛素连接酶识别，接上多聚泛素链，送入蛋白酶体降解。</p>
+<p>泛素是一个高度保守的 76 氨基酸小蛋白，通过 E1（激活，消耗 ATP）、E2（结合）、E3（连接酶）的级联共价连到靶蛋白的赖氨酸上。特异性主要由 E3 决定：人类有六百多个 E3，每一种识别一组特定的底物降解决定子。</p>
+<p>这里有一处常见误解要澄清。泛素化不等于降解。泛素链的连接方式决定命运：K48 连接的多聚泛素链主要导向蛋白酶体，K63 连接更多参与信号转导、DNA 修复与自噬，单泛素化常改变定位。所谓泛素密码，指的就是这套链的语法。<strong>同一个标签，写成不同的链，读出的意思完全不同。</strong></p>
+</section>
+<section id="表达是流量不是存量" class="level3">
+<h3 class="anchored" data-anchor-id="表达是流量不是存量">7.7.4 表达是流量，不是存量</h3>
+<p>到这里可以把本章的各个步骤合成一个数量概念。细胞里某蛋白的稳态水平，由合成速率与降解速率共同决定：合成速率取决于转录起始频率、mRNA 稳定性与翻译效率，降解速率取决于 mRNA 与蛋白各自的半衰期。</p>
+<p>两类生物的差别在这里最明显。细菌 mRNA 的半衰期通常只有一到五分钟，真核 mRNA 可以是几小时；蛋白的半衰期从几分钟到几天不等。<strong>半衰期短意味着”关掉开关”能迅速见效，半衰期长意味着信号会被记住。</strong> 这也解释了为什么细菌的调控可以快而粗——转录本几分钟就 turnover 一遍，改变产量只需改变起始频率；真核必须靠加工、出核、翻译起始与降解多层设卡，才能在数小时的窗口里做出精细的调节。</p>
+</section>
+</section>
+<section id="表达是一条有六道关的流水线" class="level2">
+<h2 class="anchored" data-anchor-id="表达是一条有六道关的流水线">7.8 表达是一条有六道关的流水线</h2>
+<section id="两类生物的全局对照" class="level3">
+<h3 class="anchored" data-anchor-id="两类生物的全局对照">7.8.1 两类生物的全局对照</h3>
+<p>把前面各节的差别收进一张表，可以看到它们并非零散的技术差异，而是同一个结构事实的后果：真核有核膜，转录与翻译在时空上被分开。</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">维度</th>
+<th style="text-align: left;">原核生物</th>
+<th style="text-align: left;">真核生物</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">转录与翻译的空间关系</td>
+<td style="text-align: left;">无核膜，同一位置同时进行</td>
+<td style="text-align: left;">转录在核内、翻译在胞质，时空分开</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">RNA 聚合酶</td>
+<td style="text-align: left;">一种（α₂ββ′ω 加 σ）</td>
+<td style="text-align: left;">三种，各含十个以上亚基</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">启动子组织</td>
+<td style="text-align: left;">元件紧邻起始位点（−35／−10）</td>
+<td style="text-align: left;">核心元件多样，增强子可在数百至数千 bp 外</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">染色质</td>
+<td style="text-align: left;">无核小体</td>
+<td style="text-align: left;">核小体阻挡，起始需先开放染色质</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">初级转录本</td>
+<td style="text-align: left;">即 mRNA，5′ 端三磷酸、3′ 端无尾</td>
+<td style="text-align: left;">需加帽、剪接、加 poly(A) 尾</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">mRNA 结构</td>
+<td style="text-align: left;">常为多顺反子，多个核糖体结合位点</td>
+<td style="text-align: left;">一般为单顺反子，一个帽、一个主要开放阅读框</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">起始机制</td>
+<td style="text-align: left;">SD 序列内部配对</td>
+<td style="text-align: left;">帽子依赖加 5′→3′ 扫描（Kozak 上下文）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">起始氨基酸</td>
+<td style="text-align: left;">fMet</td>
+<td style="text-align: left;">Met</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">mRNA 半衰期</td>
+<td style="text-align: left;">分钟级</td>
+<td style="text-align: left;">小时级</td>
+</tr>
+</tbody>
+</table>
+<p>表 7-2　原核与真核基因表达过程的主要差别。</p>
+<p>这张表的最后一行常被忽略，却是理解调控风格的关键。半衰期短，系统对扰动的响应快、噪声大；半衰期长，响应慢、但信号可以被积分。转录与翻译是否偶联，则决定了”边转录边翻译”能否发生：细菌的核糖体可以直接结合到尚未转录完的 mRNA 上，因此翻译对转录的抑制极其敏感；真核的 mRNA 必须先加工、出核，才有机会被翻译，中间每一步都是潜在的调控点。</p>
+</section>
+<section id="六道关" class="level3">
+<h3 class="anchored" data-anchor-id="六道关">7.8.2 六道关</h3>
+<p>一条基因要真正”表现出来”，至少要过六道关：转录是否起始、转录是否走完、RNA 是否被正确加工、是否被运出核、是否被翻译、蛋白是否折叠与修饰到位。</p>
+<p>这六道关的实用价值在于排查。若某细胞中某基因的 mRNA 丰度正常、但蛋白几乎检测不到，问题可能出在：转录本虽多但未被正确剪接（滞留核内或被 NMD 清除）；5′UTR 有上游开放阅读框或强二级结构，翻译起始受阻；缺少对应的 tRNA 或氨酰化不足；蛋白被迅速泛素化降解；或者折叠失败被质量控制扣押。<strong>“有 mRNA”与”有功能蛋白”之间隔着五道可能失败的关口</strong>，这是本章最应该带走的一条操作性结论。</p>
+</section>
+<section id="回到主线" class="level3">
+<h3 class="anchored" data-anchor-id="回到主线">7.8.3 回到主线</h3>
+<p>第五章 5.4.4 指出，基因组大小与基因数目不能预测复杂度，复杂度更多来自同一套基因如何被调控、如何被剪接、如何组合。第六章 6.8.2 用计数给了这个判断一个侧面：基因不到两万，转录本逾五十万。本章补上的是机制：转录本之所以远多于基因，因为剪接可以把同一份前体组合成不同产物；转录本之所以不能一一对应功能蛋白，因为表达是一条有六道关的流水线，每一道关都能把产物拦下或改写。</p>
+<p>这也把全书的两条主线接在了一起。第一条主线问”什么是基因”，到第六章已经答完：基因是基因组上一段有坐标的序列，它的边界由转录本与开放阅读框定义。第二条主线问”基因如何决定表型”，本章给出的是中间那一段——从碱基到氨基酸，从转录本到蛋白，从蛋白到性状。答案本身又提出了新问题：同一套基因组，为什么在不同细胞、不同时刻表达出不同的组合？为什么有些基因在所有细胞里都开着，有些只在特定信号下开几分钟？这就是调控要处理的事。</p>
+<blockquote class="blockquote">
+<p><strong>从 DNA 到性状，中间是一条有六道关卡的流水线；理解了这条流水线，才谈得上理解调控是在调控什么。</strong></p>
+</blockquote>
+</section>
+</section>
+<section id="本章小结" class="level2">
+<h2 class="anchored" data-anchor-id="本章小结">本章小结</h2>
+<p>本章从一个自指结构出发。前六章已把基因落实为序列、把基因组标注成清单，但清单只说明”这里有一个编码基因”，没有说明它怎样变成一件能干活的分子。读的过程需要一套本身也要被读出来的工具：遗传密码把三个碱基指派给一个氨基酸，这个指派关系没有化学必然性，必须由同时认识两边的分子执行，而执行者又由基因编码。<strong>读取遗传信息需要一台由遗传信息编码的机器</strong>，这一结构决定了全章的组织方式：不能先讲密码再讲机器，只能讲两边如何互相支撑。密码的性质先由算术划定边界，再由实验确定取值。四种碱基、二十种氨基酸，二联体只有十六种组合，故”至少三个”；但四联体同样够用，所以”恰好三个”必须靠证据。共线性说明基因上的顺序与肽链上的顺序对应；trpA 的 211 位与 234 位各有两个突变，改变同一氨基酸却给出不同替换，又能重组出野生型，说明一个氨基酸由若干碱基共同决定，而这些碱基占据一段可被交换切开的长度（基因约 1 个图距单位，密码子内约 0.001）。二氨基吖啶造成的单碱基插入与缺失进一步给出读框：两个错位、三个恢复，于是密码子连续、不重叠、三个一组，起点决定读法。64 个密码子分给 20 种氨基酸，简并因此是算术的直接后果。</p>
+<p>密码表填出来之后，适配器的问题浮出水面。UUU 与苯丙氨酸之间没有可供识别的化学关系，克里克在 1958 年提出必须有一个中间分子；tRNA 就是这个适配器，反密码子在一端，3′ CCA 在另一端，倒 L 形的几何使两端相距约 7 纳米，恰好跨过核糖体上密码子与肽基转移酶中心的距离。真正”认识”氨基酸与 tRNA 的是氨酰-tRNA 合成酶，它同时识别反密码子与接受臂上的身份元件，构成第二遗传密码。密码表本身由三条互补路线填出：均聚 RNA、三核苷酸加滤膜结合、重复序列定相位；霍利测出第一个 tRNA 序列，为适配器提供了实物。表有 64 格，61 个编码氨基酸、3 个终止，AUG 兼作起始；其普适性由跨物种表达证明，但必须限定为”近乎通用”——脊椎动物线粒体的 UGA、AUA、AGA／AGG，支原体与纤毛虫的偏差，以及硒代半胱氨酸一类的重编码，都是明确的例外。</p>
+<p>转录把 DNA 上的一段信息抄成 RNA，三处化学差别决定了三件事：2′-OH 使 RNA 易水解、也能折叠；U 与 T 只差一个甲基，成为区分两套分子的标记；单链使 RNA 既能自我配对，也能与模板短暂杂交。链的命名需要一次说清：转录本与模板链反向互补、与编码链同序（T 换成 U），模板链按 3′→5′ 被读，同一段 DNA 的两条链可以分别是不同基因的模板。RNA 聚合酶不需要引物、可以反复起始、没有独立的校对结构域，错误率约 10⁻⁴ 到 10⁻⁵；这个代价可以接受，因为转录本是多拷贝、短寿命的工作副本，而 DNA 是唯一的存档。启动子不被转录、终止子一定被转录，这条判据贯穿全章：前者是 DNA 上的蛋白结合位点，后者是 RNA 上的顺式作用元件。细菌用一套核心酶加一组识别模块解决起始。−35 的 TTGACA 与 −10 的 TATAAT 之间相隔约 17 bp，部分强启动子还有 UP 元件；这些共有序列是统计结果，单个启动子的偏离量决定其强度。核心酶为 α₂ββ′ω，五种亚基、六条多肽；σ 因子的 2.4 区认 −10、4.2 区认 −35，σ1.1 遮蔽游离 σ 的 DNA 结合面。把识别与催化分置在可拆装的两部分上，使细菌能用一套催化机器配若干套识别模块，换 σ 即换基因程序（大肠杆菌约七种，枯草芽孢杆菌近二十种）。起始经过闭合复合物、开放复合物（转录泡约 12 到 14 bp，常伴流产起始）与启动子逃逸；逃逸时离开的是 σ 因子，ω 始终与 β′ 结合。终止有两套机制：内在终止子靠 GC 富集的发卡抢走 RNA 的 3′ 端，使 RNA–DNA 杂交区崩溃，其前提是 7 到 8 个核苷酸的 U-tract 因 rU–dA 不稳定而使聚合酶暂停；Rho 依赖终止子靠六聚体结合 Rut 序列、消耗 ATP 沿 RNA 移动，把新生链往外拉，造成超转位与杂交撕裂。终止子可以被读通，因此终止本身就是一个可调控的决定。</p>
+<p>真核把这件工作拆成三套聚合酶、一层染色质与远距离元件。Pol I 作 rRNA，Pol II 作 mRNA 与多数 snRNA、lncRNA，Pol III 作 tRNA 与 5S rRNA；α-鹅膏蕈碱的敏感性差异是最早的判据。核心启动子是一组可互换的模块：具有 TATA 盒的基因不到 10%，多数基因靠 CpG 岛、Inr、DPE 等元件，起始分散、基础效率低、高度依赖增强子；组织特异基因多为”聚焦”起始，管家基因多为”分散”起始。PIC 的组装顺序是 TBP 使 DNA 弯曲约 80°、TFIIA 与 TFIIB 定位聚合酶、TFIIF／TFIIE／TFIIH 依次进入；TFIIH 既解链又磷酸化 CTD，成为起始与延伸之间的开关。CTD 的七肽重复（人类 52 个、酵母 26 个）以 Ser5 与 Ser2 的磷酸化状态充当行程表，按表招募加帽、剪接与 3′ 加工机器。增强子的作用与距离、方向无关，这两处”无关”正是接触模型的证据：通过环化与辅激活因子，远端的因子与启动子上的 PIC 接触，其关键作用之一是解除暂停。Pol II 在起始位点下游 20 到 60 bp 处暂停，由 DSIF 与 NELF 维持、由 P-TEFb 的 CDK9 磷酸化解除；暂停换来三样东西：快速响应、核小体缺失区、以及给 5′ 加帽留出的时间。</p>
+<p>真核的 3′ 端是切出来的。CPSF 识别 AAUAAA，CFIm 结合上游 UGUA，mCF 模块催化切割，PAP 加 poly(A) 尾，XRN2 从 5′ 端追尾促使聚合酶解离，FCP1 去磷酸化使聚合酶复位；酵母用 CPF-CF 与 Rat1，追尾底物小于 150 个核苷酸。围绕这套机制有鱼雷模型与变构模型，证据支持二者共同作用。加帽形成 m⁷G 与 5′-5′ 三磷酸桥，在转录本 25 到 30 个核苷酸时完成；加尾在哺乳动物为 150 到 250 个腺苷酸，酵母约 50 到 70 个。帽与尾提供抗外切酶、出核许可、翻译起始与寿命计时四重功能。剪接是两步转酯：分支点腺苷酸的 2′-OH 攻击 5′ 位点形成套索，上游外显子的 3′-OH 再攻击 3′ 位点；净能量变化接近于零，ATP 用于重排与校对。5′ 位点几乎总是 GU、3′ 位点几乎总是 AG、分支点为 YURAC、其下游是多聚嘧啶区；五个 snRNP 中 U1 认 5′ 位点、U2 认分支点、U6 替换 U1 验证位点，催化核心是 RNA。剪接后 EJC 标记剪接点，其位置成为判断”是否提前终止”的依据，NMD 由此启动。可变剪接产生转录本亚型，是”基因不到两万、转录本逾五十万”的主因；但亚型数不等于功能数，多数产物低丰度或被清除。</p>
+<p>翻译的保真由三层机制叠加。摆动配对让四十多种反密码子读完全部 61 个密码子：反密码子第 1 位与密码子第 3 位允许非沃森-克里克配对，I 可读 U、C、A；真核的摆动范围略窄，线粒体推到极限后只需 22 种 tRNA，代价是精度下降与密码指派松动。合成酶的编辑结构域提供第二层校对，异亮氨酰-tRNA 合成酶水解 Val-tRNA^Ile 是经典例子。核糖体提供第三层：70S 与 80S 的 rRNA 长度与蛋白数目构成明确的数量关系，肽基转移酶中心由 rRNA 构成，E、P、A 三位点依次接收、持有与释放 tRNA。起始有两种策略：细菌靠 SD 序列（AGGAGG）与 16S 抗 SD（UCCUCC）内部配对，起始氨基酸为 fMet；真核靠帽子依赖的 43S／48S 扫描，Kozak 上下文（−3 位嘌呤、+4 位 G）影响效率，起始氨基酸为 Met。多顺反子结构在逻辑上排除了帽子依赖方式。延伸靠 EF-Tu 进位、23S rRNA 成肽、EF-G 移位，终止靠释放因子与 ABCE1，多聚核糖体与 mRNA 环化提高效率，折叠自翻译中即开始。抗生素把这些步骤变成了可单独关闭的开关：四环素阻进位、链霉素阻起始并引起误读、氯霉素阻成肽、放线菌酮阻真核核糖体移位、利福霉素阻细菌转录；放线菌酮只作用于真核、利福霉素抑的是转录，这两点必须说清。</p>
+<p>肽链之后还有三道工序。Hsp70 以 ATP 依赖的夹持—释放防聚集、争时间；Hsp60／GroEL 以封闭腔室强制重折，约十秒一个周期；折叠自翻译中即开始。修饰分切割与添加两类，前者包括 N 端甲硫氨酸切除、多蛋白加工与酶原激活，后者包括磷酸化、糖基化与脂修饰；泛素化既是修饰也是标签。泛素是 76 个氨基酸的小蛋白，经 E1–E2–E3 级联连接，E3 决定特异性；K48 链导向蛋白酶体，K63 链参与信号，泛素化不等于降解。把这些放在一起，表达的正确图像是流量而非存量：稳态水平由合成速率与降解速率共同决定，细菌 mRNA 半衰期以分钟计、真核以小时计，这决定了两种生物调控风格的差异。全章的落点回到第五章 5.4.4 与第六章 6.8.2 的那个判断。基因不到两万个而转录本逾五十万条，差额主要来自可变剪接；转录本不能一一对应功能蛋白，因为表达是一条有六道关的流水线：转录起始、转录完成、RNA 加工、出核、翻译、折叠与修饰。任何一个环节都能把”有 mRNA”与”有功能蛋白”分开，这既是本章最实用的排查框架，也是下一章调控的着力点。贯穿全章的方法论可以压成一句：<strong>遗传信息的每一次搬运都要付出代价，而每一次代价都留下了可以被调控的位置。</strong></p>
+</section>
+<section id="思考题" class="level2">
+<h2 class="anchored" data-anchor-id="思考题">思考题</h2>
+<ol type="1">
+<li><p>“四个碱基、二十种氨基酸，所以密码子必须是三个”这句话在逻辑上缺了什么？请分别给出一个支持”三个”的实验证据与一个支持”不重叠”的证据，并说明后者的证据强度为何弱于前者。</p></li>
+<li><p>trpA 第 211 位的两个突变都改变同一个氨基酸，却能重组出野生型。请说明这一观察如何排除”一个碱基决定一个氨基酸”，并解释为什么基因内 1 个图距单位与密码子内 0.001 个图距单位的比值，能为”密码子有长度”提供定量支持。</p></li>
+<li><p>若一个基因的起始密码子上游插入一个碱基、下游再缺失一个碱基，读框会怎样？请分”两处相距很近”“两处相距很远且中间有终止密码子”两种情形讨论表型后果。</p></li>
+<li><p>遗传密码近乎通用，却存在线粒体、支原体与纤毛虫等例外。请从 tRNA 种类、基因组 AT 含量与摆动配对三个角度，解释这些例外为什么不是随机分布的。</p></li>
+<li><p>启动子不被转录，终止子一定被转录。请用这条判据解释：为什么原核的 3′ 端由”停在哪里”决定，而真核的 3′ 端由”切在哪里”决定？两种策略各自适合什么样的基因组组织？</p></li>
+<li><p>细菌用有限的 σ 因子应对多变环境，真核用大量通用转录因子与远距离增强子实现精细调控。请比较两种方案在”响应速度”“调控精度”“基因组开销”三个维度上的取舍。</p></li>
+<li><p>增强子的作用与距离、方向都无关。请说明这一事实如何排除”沿 DNA 传递状态”的模型，并解释为什么增强子的关键作用之一被归结为”解除暂停”。</p></li>
+<li><p>真核的转录本数量远多于基因数量。请统一以下四个数字的口径：基因 19 433 个、蛋白编码转录本 211 446 条、全部转录本 507 365 条、人类基因组约 20 000 个蛋白编码基因。它们分别在数什么？为什么”五十万条转录本”不能读作”五十万种功能蛋白”？</p></li>
+<li><p>摆动配对使四十多种反密码子足以解读 61 个密码子，而线粒体只需 22 种 tRNA。请说明”tRNA 种类减少”与”密码表漂移”之间的因果关系，并判断这种因果关系能否反过来用于推断某一物种的 tRNA 基因数。</p></li>
+<li><p>剪接的两步都是转酯，净能量变化接近于零，剪接体却消耗大量 ATP。请说明这些 ATP 用在哪些环节，并与核糖体的动力学校对、DNA 聚合酶的校对作一类比。</p></li>
+<li><p>一个基因的 mRNA 丰度正常，蛋白却几乎检测不到。请按本章的六道关列出可能的环节，并为每一环节给出一个可以区分其他环节的判别实验思路。</p></li>
+<li><p>细菌 mRNA 的半衰期以分钟计，真核以小时计。请从”响应速度”“噪声”“能量开销”三个角度讨论这一差别对两类生物调控策略的影响，并说明为什么真核需要出核与翻译起始这两层额外的调控点。</p></li>
+</ol>
+</section>
+<section id="参考文献" class="level2">
+<h2 class="anchored" data-anchor-id="参考文献">参考文献</h2>
+<ol type="1">
+<li>Goldberg M L, Fischer J, Hood L, Hartwell D. <em>Genetics: From Genes to Genomes</em>. 7th ed.&nbsp;New York: McGraw Hill, 2021.</li>
+<li>Alberts B, Heald R, Johnson A, et al.&nbsp;<em>Molecular Biology of the Cell</em>. 7th ed.&nbsp;New York: W. W. Norton, 2022.</li>
+<li>许田, 金力. 遗传学和发育生物学. 北京: 高等教育出版社. 第 7 章.</li>
+<li>Crick F H C. On protein synthesis. <em>Symposia of the Society for Experimental Biology</em>, 1958, 12: 138–163.</li>
+<li>Crick F H C, Barnett L, Brenner S, Watts-Tobin R J. General nature of the genetic code for proteins. <em>Nature</em>, 1961, 192(4809): 1227–1232.</li>
+<li>Yanofsky C. Establishing the triplet nature of the genetic code. <em>Cell</em>, 2007, 128(5): 815–818.</li>
+<li>Nirenberg M W, Matthaei J H. The dependence of cell-free protein synthesis in <em>E. coli</em> upon naturally occurring or synthetic polyribonucleotides. <em>Proceedings of the National Academy of Sciences</em>, 1961, 47(10): 1588–1602.</li>
+<li>Nirenberg M, Leder P. RNA codewords and protein synthesis: the effect of trinucleotides upon the binding of sRNA to ribosomes. <em>Science</em>, 1964, 145(3639): 1399–1407.</li>
+<li>Khorana H G. Nucleic acid synthesis in the study of the genetic code. <em>Nobel Lecture</em>, 1968.</li>
+<li>Holley R W, Apgar J, Everett G A, et al.&nbsp;Structure of a ribonucleic acid. <em>Science</em>, 1965, 147(3664): 1462–1465.</li>
+<li>Crick F H C. Codon–anticodon pairing: the wobble hypothesis. <em>Journal of Molecular Biology</em>, 1966, 19(2): 548–555.</li>
+<li>Roberts J W. Termination factor for RNA synthesis. <em>Nature</em>, 1969, 224(5225): 1168–1174.</li>
+<li>Adhya S, Gottesman M. Control of transcription termination. <em>Annual Review of Biochemistry</em>, 1978, 47: 967–996.</li>
+<li>Ray-Soni A, Bellecourt M J, Landick R. Mechanisms of bacterial transcription termination: all good things must end. <em>Annual Review of Biochemistry</em>, 2016, 85: 319–347.</li>
+<li>Paget M S. Bacterial sigma factors and anti-sigma factors: structure, function and distribution. <em>Biomolecules</em>, 2015, 5(3): 1245–1265.</li>
+<li>Feklistov A, Sharon B D, Darst S A, Gross C A. Bacterial sigma factors: a historical, structural, and genomic perspective. <em>Annual Review of Microbiology</em>, 2014, 68: 357–376.</li>
+<li>Mejía-Almonte C, Busby S J W, Wade J T, et al.&nbsp;Redefining fundamental concepts of transcription initiation in bacteria. <em>Nature Reviews Genetics</em>, 2020, 21(11): 699–714.</li>
+<li>Roeder R G, Rutter W J. Multiple forms of DNA-dependent RNA polymerase in eukaryotic organisms. <em>Nature</em>, 1969, 224(5216): 234–237.</li>
+<li>Kornberg R D. The molecular basis of eukaryotic transcription. <em>Proceedings of the National Academy of Sciences</em>, 2007, 104(32): 12955–12961.</li>
+<li>Sainsbury S, Bernecky C, Cramer P. Structural basis of transcription initiation by RNA polymerase II. <em>Nature Reviews Molecular Cell Biology</em>, 2015, 16(3): 129–143.</li>
+<li>Haberle V, Stark A. Eukaryotic core promoters and the functional basis of transcription initiation. <em>Nature Reviews Molecular Cell Biology</em>, 2018, 19(10): 621–637.</li>
+<li>Levine M, Cattoglio C, Tjian R. Looping back to leap forward: transcription enters a new era. <em>Cell</em>, 2014, 157(1): 13–25.</li>
+<li>Jonkers I, Lis J T. Getting up to speed with transcription elongation by RNA polymerase II. <em>Nature Reviews Molecular Cell Biology</em>, 2015, 16(3): 167–177.</li>
+<li>Core L, Adelman K. Promoter-proximal pausing of RNA polymerase II: a nexus of gene regulation. <em>Genes &amp; Development</em>, 2019, 33(15–16): 960–982.</li>
+<li>Hsin J P, Manley J L. The RNA polymerase II CTD coordinates transcription and RNA processing. <em>Genes &amp; Development</em>, 2012, 26(19): 2119–2137.</li>
+<li>McCracken S, Fong N, Yankulov K, et al.&nbsp;5′-Capping enzymes are targeted to pre-mRNA by binding to the phosphorylated carboxy-terminal domain of RNA polymerase II. <em>Genes &amp; Development</em>, 1997, 11(24): 3306–3318.</li>
+<li>Proudfoot N J. Ending the message: poly(A) signals then and now. <em>Genes &amp; Development</em>, 2011, 25(17): 1770–1782.</li>
+<li>Porrua O, Libri D. Transcription termination and the control of the transcriptome: why, where and how to stop. <em>Nature Reviews Molecular Cell Biology</em>, 2015, 16(3): 190–202.</li>
+<li>Shatkin A J, Manley J L. The ends of the affair: capping and polyadenylation. <em>Nature Structural Biology</em>, 2000, 7(10): 838–842.</li>
+<li>Ramanathan A, Robb G B, Chan S H. mRNA capping: biological functions and applications. <em>Nucleic Acids Research</em>, 2016, 44(16): 7511–7526.</li>
+<li>Sibley C R, Blazquez L, Ule J. Lessons from non-canonical splicing. <em>Nature Reviews Genetics</em>, 2016, 17(7): 407–421.</li>
+<li>Wahl M C, Will C L, Lührmann R. The spliceosome: design principles of a dynamic RNP machine. <em>Cell</em>, 2009, 136(4): 701–718.</li>
+<li>Will C L, Lührmann R. Spliceosome structure and function. <em>Cold Spring Harbor Perspectives in Biology</em>, 2011, 3(7): a003707.</li>
+<li>Black D L. Mechanisms of alternative pre-messenger RNA splicing. <em>Annual Review of Biochemistry</em>, 2003, 72: 291–336.</li>
+<li>Nilsen T W, Graveley B R. Expansion of the eukaryotic proteome by alternative splicing. <em>Nature</em>, 2010, 463(7280): 457–463.</li>
+<li>Le Hir H, Izaurralde E, Maquat L E, Moore M J. The spliceosome deposits multiple proteins 20–24 nucleotides upstream of mRNA exon–exon junctions. <em>The EMBO Journal</em>, 2000, 19(24): 6860–6869.</li>
+<li>Maquat L E. Nonsense-mediated mRNA decay: splicing, translation and mRNP dynamics. <em>Nature Reviews Molecular Cell Biology</em>, 2004, 5(2): 89–99.</li>
+<li>Köhler A, Hurt E. Exporting RNA from the nucleus to the cytoplasm. <em>Nature Reviews Molecular Cell Biology</em>, 2007, 8(10): 761–773.</li>
+<li>Ibba M, Söll D. Aminoacyl-tRNA synthesis. <em>Annual Review of Biochemistry</em>, 2000, 69: 617–650.</li>
+<li>Agris P F, Vendeix F A P, Graham W D. tRNA’s wobble decoding of the genome: 40 years of modification. <em>Journal of Molecular Biology</em>, 2007, 366(1): 1–13.</li>
+<li>Chan P P, Lowe T M. GtRNAdb 2.0: an expanded database of transfer RNA genes identified in complete and draft genomes. <em>Nucleic Acids Research</em>, 2016, 44(D1): D184–D189.</li>
+<li>Nissen P, Hansen J, Ban N, Moore P B, Steitz T A. The structural basis of ribosome activity in peptide bond synthesis. <em>Science</em>, 2000, 289(5481): 920–930.</li>
+<li>Ramakrishnan V. Ribosome structure and the mechanism of translation. <em>Cell</em>, 2002, 108(4): 557–572.</li>
+<li>Steitz T A. A structural understanding of the dynamic ribosome machine. <em>Nature Reviews Molecular Cell Biology</em>, 2008, 9(3): 242–253.</li>
+<li>Rodnina M V. Translation in prokaryotes. <em>Cold Spring Harbor Perspectives in Biology</em>, 2018, 10(9): a032664.</li>
+<li>Zaher H S, Green R. Fidelity at the molecular level: lessons from protein synthesis. <em>Cell</em>, 2009, 136(4): 746–762.</li>
+<li>Hinnebusch A G. The scanning mechanism of eukaryotic translation initiation. <em>Annual Review of Biochemistry</em>, 2014, 83: 779–812.</li>
+<li>Jackson R J, Hellen C U T, Pestova T V. The mechanism of eukaryotic translation initiation and principles of its regulation. <em>Nature Reviews Molecular Cell Biology</em>, 2010, 11(2): 113–127.</li>
+<li>Shine J, Dalgarno L. The 3′-terminal sequence of <em>Escherichia coli</em> 16S ribosomal RNA: complementarity to nonsense triplets and ribosome binding sites. <em>Proceedings of the National Academy of Sciences</em>, 1974, 71(4): 1342–1346.</li>
+<li>Kozak M. Point mutations define a sequence flanking the AUG initiator codon that modulates translation by eukaryotic ribosomes. <em>Cell</em>, 1986, 44(2): 283–292.</li>
+<li>Dever T E, Green R. The elongation, termination, and recycling phases of translation in eukaryotes. <em>Cold Spring Harbor Perspectives in Biology</em>, 2012, 4(7): a013706.</li>
+<li>Wilson D N. Ribosome-targeting antibiotics and mechanisms of bacterial resistance. <em>Nature Reviews Microbiology</em>, 2014, 12(1): 35–48.</li>
+<li>Anfinsen C B. Principles that govern the folding of protein chains. <em>Science</em>, 1973, 181(4096): 223–230.</li>
+<li>Hartl F U, Bracher A, Hayer-Hartl M. Molecular chaperones in protein folding and proteostasis. <em>Nature</em>, 2011, 475(7356): 324–332.</li>
+<li>Balchin D, Hayer-Hartl M, Hartl F U. In vivo aspects of protein folding and quality control. <em>Science</em>, 2016, 353(6294): aac4354.</li>
+<li>Hershko A, Ciechanover A. The ubiquitin system. <em>Annual Review of Biochemistry</em>, 1998, 67: 425–479.</li>
+<li>Komander D, Rape M. The ubiquitin code. <em>Annual Review of Biochemistry</em>, 2012, 81: 203–229.</li>
+<li>GENCODE. Release 49 human gene annotation statistics. https://www.gencodegenes.org/human/stats_49.html</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
