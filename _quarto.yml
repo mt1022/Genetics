@@ -13,7 +13,7 @@ project:
     - ch08_gene_regulation.qmd
 
 website:
-  title: "book"
+  title: "遗传学"
   navbar:
     left:
       - href: index.qmd
@@ -22,7 +22,7 @@ website:
   sidebar:
     style: docked
     contents:
-      - section: "Chapter"
+      - section: "章节"
         contents:
           - ch01_introduction.qmd
           - ch02_mendel_law.qmd
@@ -40,3 +40,6 @@ format:
       - brand
     css: styles.css
     toc: true
+
+execute:
+  freeze: auto
