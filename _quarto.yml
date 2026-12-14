@@ -21,6 +21,9 @@ book:
         - ch07_gene_expression.qmd
         - ch08_gene_regulation.qmd
         - ch09_epigenetics.qmd
+        - ch10_mutation.qmd
+        - ch11_popgen.qmd
+        - ch12_quantitative_traits.qmd
   appendices:
     - part: "概率统计"
       chapters:
