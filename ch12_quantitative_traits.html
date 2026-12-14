@@ -1,0 +1,1757 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第十二章 数量性状遗传学 – 遗传学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./appendices/mean_var_cov.html" rel="next">
+<link href="./ch11_popgen.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-28da8f14bab7ae7df02c79d9e42405d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch12_quantitative_traits.html"><span class="chapter-title">第十二章 数量性状遗传学</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">遗传学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./preface.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">正文</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01_introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第一章 绪论</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02_mendel_law.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第二章 孟德尔式遗传分析</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03_chromosome_theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第三章 遗传的染色体学说</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04_linkage_recomb.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第四章 连锁与重组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05_DNA_genome.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第五章 DNA 与基因组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06_sequencing_and_genomics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第六章 测序技术与基因组学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07_gene_expression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第七章 基因表达</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第八章 基因表达调控</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09_epigenetics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第九章 表观遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10_mutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十章 突变</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11_popgen.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十一章 群体遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12_quantitative_traits.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第十二章 数量性状遗传学</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">附录</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">概率统计</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/mean_var_cov.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">均值、方差与协方差</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">群体遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/wright_fisher.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Wright–Fisher 模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">数量遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/twins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">双生子法估计遗传率</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/substitution_model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">碱基替换模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#sec-12-1" id="toc-sec-12-1" class="nav-link active" data-scroll-target="#sec-12-1">数量性状与连续变异</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-1-1" id="toc-sec-12-1-1" class="nav-link" data-scroll-target="#sec-12-1-1">质量性状与数量性状</a></li>
+  <li><a href="#sec-12-1-2" id="toc-sec-12-1-2" class="nav-link" data-scroll-target="#sec-12-1-2">表型值与正态分布</a></li>
+  <li><a href="#sec-12-1-3" id="toc-sec-12-1-3" class="nav-link" data-scroll-target="#sec-12-1-3">阈值性状</a></li>
+  <li><a href="#sec-12-1-4" id="toc-sec-12-1-4" class="nav-link" data-scroll-target="#sec-12-1-4">数量性状遗传学的两个问题</a></li>
+  </ul></li>
+  <li><a href="#sec-12-2" id="toc-sec-12-2" class="nav-link" data-scroll-target="#sec-12-2">连续变异的遗传基础</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-2-1" id="toc-sec-12-2-1" class="nav-link" data-scroll-target="#sec-12-2-1">生物计量学派与孟德尔学派的分歧</a></li>
+  <li><a href="#sec-12-2-2" id="toc-sec-12-2-2" class="nav-link" data-scroll-target="#sec-12-2-2">亲子相关与回归平均</a></li>
+  <li><a href="#sec-12-2-3" id="toc-sec-12-2-3" class="nav-link" data-scroll-target="#sec-12-2-3">回归平均的遗传学解释</a></li>
+  <li><a href="#sec-12-2-4" id="toc-sec-12-2-4" class="nav-link" data-scroll-target="#sec-12-2-4">Fisher 的调和与无穷小模型</a></li>
+  <li><a href="#sec-12-2-5" id="toc-sec-12-2-5" class="nav-link" data-scroll-target="#sec-12-2-5">基因型值、平均效应与加性效应</a></li>
+  <li><a href="#sec-12-2-6" id="toc-sec-12-2-6" class="nav-link" data-scroll-target="#sec-12-2-6">身高遗传的实证</a></li>
+  </ul></li>
+  <li><a href="#sec-12-3" id="toc-sec-12-3" class="nav-link" data-scroll-target="#sec-12-3">表型方差的分解</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-3-1" id="toc-sec-12-3-1" class="nav-link" data-scroll-target="#sec-12-3-1">均值、方差与标准差</a></li>
+  <li><a href="#sec-12-3-2" id="toc-sec-12-3-2" class="nav-link" data-scroll-target="#sec-12-3-2">基因型方差与环境方差</a></li>
+  <li><a href="#sec-12-3-3" id="toc-sec-12-3-3" class="nav-link" data-scroll-target="#sec-12-3-3">基因型—环境相关与基因型—环境交互</a></li>
+  <li><a href="#sec-12-3-4" id="toc-sec-12-3-4" class="nav-link" data-scroll-target="#sec-12-3-4">表型可塑性与反应规范</a></li>
+  </ul></li>
+  <li><a href="#sec-12-4" id="toc-sec-12-4" class="nav-link" data-scroll-target="#sec-12-4">遗传率</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-4-1" id="toc-sec-12-4-1" class="nav-link" data-scroll-target="#sec-12-4-1">广义遗传率</a></li>
+  <li><a href="#sec-12-4-2" id="toc-sec-12-4-2" class="nav-link" data-scroll-target="#sec-12-4-2">狭义遗传率</a></li>
+  <li><a href="#sec-12-4-3" id="toc-sec-12-4-3" class="nav-link" data-scroll-target="#sec-12-4-3">为什么遗传的是加性部分</a></li>
+  <li><a href="#sec-12-4-4" id="toc-sec-12-4-4" class="nav-link" data-scroll-target="#sec-12-4-4">遗传率的含义与常见误读</a></li>
+  <li><a href="#sec-12-4-5" id="toc-sec-12-4-5" class="nav-link" data-scroll-target="#sec-12-4-5">遗传率不是一个常数</a></li>
+  </ul></li>
+  <li><a href="#sec-12-5" id="toc-sec-12-5" class="nav-link" data-scroll-target="#sec-12-5">遗传率的估计</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-5-1" id="toc-sec-12-5-1" class="nav-link" data-scroll-target="#sec-12-5-1">亲子回归</a></li>
+  <li><a href="#sec-12-5-2" id="toc-sec-12-5-2" class="nav-link" data-scroll-target="#sec-12-5-2">中亲值回归</a></li>
+  <li><a href="#sec-12-5-3" id="toc-sec-12-5-3" class="nav-link" data-scroll-target="#sec-12-5-3">假设被破坏时的偏差</a></li>
+  <li><a href="#sec-12-5-4" id="toc-sec-12-5-4" class="nav-link" data-scroll-target="#sec-12-5-4">家系设计与动物模型</a></li>
+  <li><a href="#sec-12-5-5" id="toc-sec-12-5-5" class="nav-link" data-scroll-target="#sec-12-5-5">双生子研究</a></li>
+  <li><a href="#sec-12-5-6" id="toc-sec-12-5-6" class="nav-link" data-scroll-target="#sec-12-5-6">基因组亲缘矩阵</a></li>
+  </ul></li>
+  <li><a href="#sec-12-6" id="toc-sec-12-6" class="nav-link" data-scroll-target="#sec-12-6">选择反应与育种</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-6-1" id="toc-sec-12-6-1" class="nav-link" data-scroll-target="#sec-12-6-1">选择差与选择反应</a></li>
+  <li><a href="#sec-12-6-2" id="toc-sec-12-6-2" class="nav-link" data-scroll-target="#sec-12-6-2">育种者方程</a></li>
+  <li><a href="#sec-12-6-3" id="toc-sec-12-6-3" class="nav-link" data-scroll-target="#sec-12-6-3">现实遗传率</a></li>
+  <li><a href="#sec-12-6-4" id="toc-sec-12-6-4" class="nav-link" data-scroll-target="#sec-12-6-4">自然群体中的选择</a></li>
+  </ul></li>
+  <li><a href="#sec-12-7" id="toc-sec-12-7" class="nav-link" data-scroll-target="#sec-12-7">数量性状位点与连锁作图</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-7-1" id="toc-sec-12-7-1" class="nav-link" data-scroll-target="#sec-12-7-1">数量性状位点</a></li>
+  <li><a href="#sec-12-7-2" id="toc-sec-12-7-2" class="nav-link" data-scroll-target="#sec-12-7-2">作图群体</a></li>
+  <li><a href="#sec-12-7-3" id="toc-sec-12-7-3" class="nav-link" data-scroll-target="#sec-12-7-3">番茄果重的粗定位</a></li>
+  <li><a href="#sec-12-7-4" id="toc-sec-12-7-4" class="nav-link" data-scroll-target="#sec-12-7-4">区间作图与 LOD 值</a></li>
+  <li><a href="#sec-12-7-5" id="toc-sec-12-7-5" class="nav-link" data-scroll-target="#sec-12-7-5">加性效应与显性效应的估计</a></li>
+  <li><a href="#sec-12-7-6" id="toc-sec-12-7-6" class="nav-link" data-scroll-target="#sec-12-7-6">精细定位与近等基因系</a></li>
+  <li><a href="#sec-12-7-7" id="toc-sec-12-7-7" class="nav-link" data-scroll-target="#sec-12-7-7">从 QTL 到基因：fw2.2</a></li>
+  <li><a href="#sec-12-7-8" id="toc-sec-12-7-8" class="nav-link" data-scroll-target="#sec-12-7-8">连锁作图的分辨率上限</a></li>
+  </ul></li>
+  <li><a href="#sec-12-8" id="toc-sec-12-8" class="nav-link" data-scroll-target="#sec-12-8">连锁不平衡</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-8-1" id="toc-sec-12-8-1" class="nav-link" data-scroll-target="#sec-12-8-1">单倍型与配子频率</a></li>
+  <li><a href="#sec-12-8-2" id="toc-sec-12-8-2" class="nav-link" data-scroll-target="#sec-12-8-2">D 的定义</a></li>
+  <li><a href="#sec-12-8-3" id="toc-sec-12-8-3" class="nav-link" data-scroll-target="#sec-12-8-3">D 的几种等价写法</a></li>
+  <li><a href="#sec-12-8-4" id="toc-sec-12-8-4" class="nav-link" data-scroll-target="#sec-12-8-4">归一化：D′ 与 r²</a></li>
+  <li><a href="#sec-12-8-5" id="toc-sec-12-8-5" class="nav-link" data-scroll-target="#sec-12-8-5">LD 的衰减</a></li>
+  <li><a href="#sec-12-8-6" id="toc-sec-12-8-6" class="nav-link" data-scroll-target="#sec-12-8-6">LD 区块与重组热点</a></li>
+  </ul></li>
+  <li><a href="#sec-12-9" id="toc-sec-12-9" class="nav-link" data-scroll-target="#sec-12-9">全基因组关联研究</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-9-1" id="toc-sec-12-9-1" class="nav-link" data-scroll-target="#sec-12-9-1">关联作图与连锁作图的差别</a></li>
+  <li><a href="#sec-12-9-2" id="toc-sec-12-9-2" class="nav-link" data-scroll-target="#sec-12-9-2">病例—对照设计</a></li>
+  <li><a href="#sec-12-9-3" id="toc-sec-12-9-3" class="nav-link" data-scroll-target="#sec-12-9-3">比值比</a></li>
+  <li><a href="#sec-12-9-4" id="toc-sec-12-9-4" class="nav-link" data-scroll-target="#sec-12-9-4">多重检验与基因组显著性</a></li>
+  <li><a href="#sec-12-9-5" id="toc-sec-12-9-5" class="nav-link" data-scroll-target="#sec-12-9-5">曼哈顿图与 QQ 图</a></li>
+  <li><a href="#sec-12-9-6" id="toc-sec-12-9-6" class="nav-link" data-scroll-target="#sec-12-9-6">混杂因素与主成分校正</a></li>
+  <li><a href="#sec-12-9-7" id="toc-sec-12-9-7" class="nav-link" data-scroll-target="#sec-12-9-7">现代 GWAS 的线性模型</a></li>
+  <li><a href="#sec-12-9-8" id="toc-sec-12-9-8" class="nav-link" data-scroll-target="#sec-12-9-8">第一个大规模 GWAS</a></li>
+  <li><a href="#sec-12-9-9" id="toc-sec-12-9-9" class="nav-link" data-scroll-target="#sec-12-9-9">GWAS 的应用</a></li>
+  </ul></li>
+  <li><a href="#sec-12-10" id="toc-sec-12-10" class="nav-link" data-scroll-target="#sec-12-10">从关联到预测：多基因风险评分</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-10-1" id="toc-sec-12-10-1" class="nav-link" data-scroll-target="#sec-12-10-1">从关联到风险</a></li>
+  <li><a href="#sec-12-10-2" id="toc-sec-12-10-2" class="nav-link" data-scroll-target="#sec-12-10-2">评分的统计性质</a></li>
+  <li><a href="#sec-12-10-3" id="toc-sec-12-10-3" class="nav-link" data-scroll-target="#sec-12-10-3">效应量的解释</a></li>
+  <li><a href="#sec-12-10-4" id="toc-sec-12-10-4" class="nav-link" data-scroll-target="#sec-12-10-4">训练样本与过拟合</a></li>
+  <li><a href="#sec-12-10-5" id="toc-sec-12-10-5" class="nav-link" data-scroll-target="#sec-12-10-5">可迁移性与祖源差异</a></li>
+  <li><a href="#sec-12-10-6" id="toc-sec-12-10-6" class="nav-link" data-scroll-target="#sec-12-10-6">身高的预测精度</a></li>
+  </ul></li>
+  <li><a href="#sec-12-11" id="toc-sec-12-11" class="nav-link" data-scroll-target="#sec-12-11">遗传结构的新图景</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-11-1" id="toc-sec-12-11-1" class="nav-link" data-scroll-target="#sec-12-11-1">缺失的遗传力</a></li>
+  <li><a href="#sec-12-11-2" id="toc-sec-12-11-2" class="nav-link" data-scroll-target="#sec-12-11-2">缺失遗传力的可能来源</a></li>
+  <li><a href="#sec-12-11-3" id="toc-sec-12-11-3" class="nav-link" data-scroll-target="#sec-12-11-3">多基因模型</a></li>
+  <li><a href="#sec-12-11-4" id="toc-sec-12-11-4" class="nav-link" data-scroll-target="#sec-12-11-4">全基因模型</a></li>
+  <li><a href="#sec-12-11-5" id="toc-sec-12-11-5" class="nav-link" data-scroll-target="#sec-12-11-5">核心基因与外围基因</a></li>
+  <li><a href="#sec-12-11-6" id="toc-sec-12-11-6" class="nav-link" data-scroll-target="#sec-12-11-6">调控网络与 trans 效应</a></li>
+  <li><a href="#sec-12-11-7" id="toc-sec-12-11-7" class="nav-link" data-scroll-target="#sec-12-11-7">全基因模型的含义</a></li>
+  </ul></li>
+  <li><a href="#sec-12-12" id="toc-sec-12-12" class="nav-link" data-scroll-target="#sec-12-12">分子表型与分子数量性状位点</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-12-1" id="toc-sec-12-12-1" class="nav-link" data-scroll-target="#sec-12-12-1">分子表型作为中间表型</a></li>
+  <li><a href="#sec-12-12-2" id="toc-sec-12-12-2" class="nav-link" data-scroll-target="#sec-12-12-2">分子数量性状位点</a></li>
+  <li><a href="#sec-12-12-3" id="toc-sec-12-12-3" class="nav-link" data-scroll-target="#sec-12-12-3">顺式与反式</a></li>
+  <li><a href="#sec-12-12-4" id="toc-sec-12-12-4" class="nav-link" data-scroll-target="#sec-12-12-4">分子表型的优势</a></li>
+  <li><a href="#sec-12-12-5" id="toc-sec-12-12-5" class="nav-link" data-scroll-target="#sec-12-12-5">分子 QTL 的局限</a></li>
+  </ul></li>
+  <li><a href="#sec-12-13" id="toc-sec-12-13" class="nav-link" data-scroll-target="#sec-12-13">从关联到机制：性状因果模型</a>
+  <ul class="collapse">
+  <li><a href="#sec-12-13-1" id="toc-sec-12-13-1" class="nav-link" data-scroll-target="#sec-12-13-1">GWAS 说明了什么</a></li>
+  <li><a href="#sec-12-13-2" id="toc-sec-12-13-2" class="nav-link" data-scroll-target="#sec-12-13-2">信息流的层次</a></li>
+  <li><a href="#sec-12-13-3" id="toc-sec-12-13-3" class="nav-link" data-scroll-target="#sec-12-13-3">三类数据</a></li>
+  <li><a href="#sec-12-13-4" id="toc-sec-12-13-4" class="nav-link" data-scroll-target="#sec-12-13-4">从关联到因果推断</a></li>
+  <li><a href="#sec-12-13-5" id="toc-sec-12-13-5" class="nav-link" data-scroll-target="#sec-12-13-5">一个具体的例子</a></li>
+  <li><a href="#sec-12-13-6" id="toc-sec-12-13-6" class="nav-link" data-scroll-target="#sec-12-13-6">展望</a></li>
+  </ul></li>
+  <li><a href="#本章小结" id="toc-本章小结" class="nav-link" data-scroll-target="#本章小结">本章小结</a></li>
+  <li><a href="#思考题" id="toc-思考题" class="nav-link" data-scroll-target="#思考题">思考题</a></li>
+  <li><a href="#参考文献" id="toc-参考文献" class="nav-link" data-scroll-target="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch12_quantitative_traits.html"><span class="chapter-title">第十二章 数量性状遗传学</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第十二章 数量性状遗传学</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>豌豆的种子是圆的或皱的，果蝇的眼睛是红的或白的，ABO 血型只有四种。这些性状在群体里可以逐个归类，一个个体落在哪一类由它的基因型决定，前面各章处理的几乎都是这一类性状。但更多的性状并不如此：成年人的身高可以是 150 厘米也可以是 183 厘米，奶牛的产奶量、玉米的籽粒重量、血压、血糖、某个人一生中患冠心病的概率，都落在一个连续的数值区间里。把一个群体里所有个体的测量值画成直方图，得到的往往是一条钟形曲线，而不是几根彼此分开的柱子。</p>
+<p>这类性状称为数量性状（quantitative trait），其测量结果称为表型值（phenotypic value，也称 trait value）。数量性状遗传学（quantitative genetics）要回答的问题有两个。第一个是”群体里观察到的变异有多少是可遗传的”：一个性状在群体中的差异可以由基因差异造成，也可以由环境差异造成，两者的相对大小决定了性状对选择作出响应的速度，也决定了育种能把它推向多远。第二个是”可遗传的那部分由哪些基因座承担”：这个问题无法从分布形状里读出来，只能靠把分子标记与表型关联起来。</p>
+<p>两个问题对应两条技术路线。第一条路线不关心具体的基因，只利用亲缘关系：父母与子女、同卵与异卵双生子、同一窝的兄弟姐妹之间表型的相似程度，可以用来把表型方差拆成遗传与环境两部分。第二条路线则直接寻找标记：先用家系中的重组把数量性状位点定位到染色体区段，再利用群体中积累的历史重组把定位精度提高到单个变异。第十一章处理的是”变异在群体里怎样分布”，这里处理的是”变异怎样变成表型”。</p>
+<p>这一章比前面各章更依赖统计量，也更依赖对统计量含义的准确把握。遗传率、比值比、连锁不平衡这些词都容易被误读，而误读往往不是技术细节上的偏差，而是把一个群体层面的比例读成了个体层面的决定。</p>
+<section id="sec-12-1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-1">数量性状与连续变异</h2>
+<section id="sec-12-1-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-1-1">质量性状与数量性状</h3>
+<p><strong>质量性状</strong>（qualitative trait）在群体中表现为若干种彼此区分的类别，一个个体必然落在其中一类。豌豆种子的形状、果蝇的眼色、人类的 ABO 血型都属于这一类。类别的划分不依赖测量手段的精细程度：只要放大倍数足够，就能把圆粒与皱粒分开。</p>
+<p><strong>数量性状</strong>（quantitative trait）的表型值则可以在一个连续区间上取值，个体之间的差异是”多与少”而不是”是与否”。身高、体重、产奶量、籽粒重量、血压、血清胆固醇浓度、某一生育季节的产仔数都属于这一类。数量性状有三个可操作的特点。第一，它必须通过测量获得，测量工具的精度直接决定表型值的分辨率。第二，它在群体中的分布通常是连续的，中间值多、两端少。第三，个体之间的差异难以归因于单个基因，因为遗传分析得到的往往是”贡献的大小”而不是”是否起作用”。</p>
+<p>区分两者时有一个容易忽略的层次问题。质量性状与数量性状的差别是<strong>表型分布层面</strong>的差别，而不是遗传机制层面的差别。孟德尔式遗传分析的对象之所以都是质量性状，是因为只有离散分布才能直接与基因型的分离比例对应；这并不意味着质量性状由单个基因决定，更不意味着数量性状不服从孟德尔规律。第十章讨论的许多单基因性状同样具有可变的外显率与表现度，而那些”一个基因决定一个酶”的例子所对应的表型，也常常是连续的。</p>
+</section>
+<section id="sec-12-1-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-1-2">表型值与正态分布</h3>
+<p>一个数量性状在一个群体中的全部表型值构成一个分布，最常见的形状是近似正态（normal）分布：在均值附近个体最多，偏离均值越多个体越少，两侧对称。</p>
+<p>正态分布由两个参数完全决定。均值（mean）给出分布的中心：</p>
+<p><span class="math display">\[\bar{x}=\frac{1}{N}\sum_{i=1}^{N}x_i\]</span></p>
+<p>方差（variance）给出个体围绕均值的离散程度：</p>
+<p><span class="math display">\[s^2=\frac{1}{N-1}\sum_{i=1}^{N}(x_i-\bar{x})^2\]</span></p>
+<p>标准差（standard deviation）<span class="math inline">\(s\)</span> 是方差的平方根，它与表型值使用同样的单位，因此更容易解释：“典型个体偏离均值多少”。附录 A 给出了均值、方差与协方差的定义及性质。</p>
+<p>分布形状本身携带信息。如果一个性状由少数几个效应较大的基因座决定，群体的表型分布会出现若干可以分辨的峰；如果由许多效应微小的基因座共同决定，分布就会平滑地趋向正态。这是后面 <a href="#sec-12-2-4" class="quarto-xref"><span>Fisher 的调和与无穷小模型</span></a> 讨论无穷小模型时最重要的经验依据。</p>
+</section>
+<section id="sec-12-1-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-1-3">阈值性状</h3>
+<p>有一类性状表面上看起来是质量性状：个体要么患病，要么不患病；要么存活，要么死亡。但如果把患病风险看成一个连续变量，这类性状其实建立在连续变异之上。</p>
+<p>经典的处理方式是<strong>阈值模型</strong>（threshold model）。设每个个体有一个潜在的连续变量，称为<strong>易感性</strong>（liability），它在群体中近似正态分布，由基因与环境共同决定。当易感性超过某个阈值时个体表现出该性状，否则不表现。这个模型解释了为什么这类性状会”家族聚集但不符合孟德尔比例”：阈值只是把连续的易感性截成两类，亲属之间的相似性来自易感性分布上的相似，而不是来自某个显性或隐性等位基因。</p>
+<p>阈值模型的实际意义在于，它让”二分类性状”可以借用数量遗传学的全部工具。患病与否可以看作一个阈值性状，而患病风险、疾病严重程度等连续指标则可以直接作为数量性状分析。人类复杂疾病的研究通常两条腿走路：一方面用病例—对照设计找风险位点，另一方面用相关的连续指标（如血压、血脂）做数量性状分析以提高统计功效。</p>
+</section>
+<section id="sec-12-1-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-1-4">数量性状遗传学的两个问题</h3>
+<p>数量性状遗传学的内容可以整理成一个递进的问题链。</p>
+<p>首先，群体中的表型变异可以分解成哪些成分，各自占多大比例。这是方差分解与遗传率的问题，答案决定了性状对选择的响应能力。</p>
+<p>其次，如果可遗传的部分确实存在，它由多少个基因座、每个基因座贡献多少、这些基因座在基因组上在哪里。这是数量性状位点作图的问题，最初用家系中的重组完成，随后转向利用群体中的连锁不平衡。</p>
+<p>再次，定位到基因座之后，如何从统计关联走向因果机制。关联分析能指出”哪个区域与性状相关”，但不能直接说明”通过什么机制起作用”。这一步需要分子表型、基因调控网络与扰动实验的配合。</p>
+<p>最后，当一个性状由成千上万个基因座共同影响时，“多基因”这个概念本身需要重新界定：核心基因与外围基因的区分，把基因调控网络推到了中心位置。</p>
+</section>
+</section>
+<section id="sec-12-2" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-2">连续变异的遗传基础</h2>
+<section id="sec-12-2-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-1">生物计量学派与孟德尔学派的分歧</h3>
+<p>十九世纪末，生物学家面对的性状大多是连续变异的。达尔文的表兄弟 Francis Galton 是这一传统的代表人物。生物计量学派（biometric school）主张通过定量方法研究生物性状的表型变异及其遗传规律，强调对连续性状及其变异程度的测量与统计分析，而不是去追究遗传物质传递的具体机制。他们的核心主张是：进化主要由表型的微小、连续变化驱动，而不是由性状的大幅度、离散变化驱动。</p>
+<p>这一主张在 1900 年孟德尔遗传规律重新受到关注之后遭遇了正面挑战。孟德尔学派的证据是离散的性状与离散的等位基因：豌豆的高茎与矮茎、果蝇的红眼与白眼，杂种后代的分离比例清晰可辨。生物计量学派对此并不买账，他们认为孟德尔观察到的离散性状属于某种极端情况，难以反映自然界中普遍存在的遗传与变异过程。</p>
+<p>这场论战的关键不在于谁对谁错，而在于两个学派处理的问题不同。孟德尔学派处理的是”性状如何传递”，并且找到了可操作的实验对象；生物计量学派处理的是”性状在群体中如何变异”，并且掌握了可操作的统计工具。真正的问题是这两套工具能否在一个框架里共存。</p>
+</section>
+<section id="sec-12-2-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-2">亲子相关与回归平均</h3>
+<p>Galton 用人类身高做过的分析，是这场争论中最重要的一组经验事实。他测量了大量父母与子女的身高，发现了两条规律。</p>
+<p>第一条是<strong>亲子正相关</strong>：后代的身高与父母的身高正相关，高个子父母的子女平均更高，矮个子父母的子女平均更矮。这说明身高确实可以遗传。</p>
+<p>第二条是<strong>回归平均</strong>（regression toward the mean）：后代的身高倾向于回归到群体平均水平。偏高父母的后代平均比父母稍微矮一些，偏低父母的后代平均比父母稍微高一些。Galton 用”回归到平庸”来描述这一现象，并用<strong>回归系数</strong>（regression coefficient）度量它——在一张以亲代表型为横轴、子代表型为纵轴的散点图上，回归线的斜率就是回归系数。</p>
+<p>回归平均的含义必须读准。它不是说高个子父母的子女会变成矮个子，也不意味着遗传不够稳定。它描述的是<strong>预测</strong>：用父母的身高去预测子女的身高，最优的预测值总是介于父母的身高与群体均值之间。偏离越大，回归越明显。</p>
+</section>
+<section id="sec-12-2-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-3">回归平均的遗传学解释</h3>
+<p>为什么预测值会向均值收缩？用孟德尔遗传的语言可以给出直接的解释。</p>
+<p>把一个个体的表型值写成群体均值加上个体偏离量：</p>
+<p><span class="math display">\[Y_i=\bar{y}+G_i+E_i\]</span></p>
+<p>其中 <span class="math inline">\(G_i\)</span> 是个体基因型的贡献，<span class="math inline">\(E_i\)</span> 是环境因素的贡献，<span class="math inline">\(\bar{y}\)</span> 是群体平均。子女的基因型是从父母那里各取一个单倍体基因组重组而成，并不是父母基因型的复制。因此，即使基因型完全决定表型，子女的基因型值也只会部分地继承父母的偏离量，其余部分来自重组与配子抽样带来的新组合。</p>
+<p>用加性效应描述这一点最清楚。设个体的加性遗传值（breeding value）为 <span class="math inline">\(A\)</span>，它度量的是”把个体的等位基因传给后代时，后代平均偏离群体均值多少”。子女的加性遗传值可以写成</p>
+<p><span class="math display">\[A_c=\frac{A_m+A_f}{2}+M\]</span></p>
+<p>其中 <span class="math inline">\(M\)</span> 称为<strong>孟德尔抽样</strong>（Mendelian sampling）偏离，它的均值为零，方差为 <span class="math inline">\(V_A/2\)</span>。第一项是父母各自贡献的一半，第二项是重组带来的随机偏离，正是它让子女的遗传值围绕父母的中值散开。</p>
+<p>于是，子女与父母的相关性取决于两件事：一是加性遗传方差 <span class="math inline">\(V_A\)</span> 占表型方差 <span class="math inline">\(V_P\)</span> 的比例，二是亲缘关系本身提供的共享比例。如果遗传率接近 1、亲缘关系提供一半的共享基因，那么预测值就几乎等于父母的中值；如果遗传率接近 0，无论亲缘关系多近，子女与父母之间都没有可预测的关系。回归平均的幅度，正好由遗传率决定。这是 <a href="#sec-12-5" class="quarto-xref"><span>遗传率的估计</span></a> 要处理的定量问题。</p>
+</section>
+<section id="sec-12-2-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-4">Fisher 的调和与无穷小模型</h3>
+<p>1918 年，Ronald Fisher 证明了一个关键结论：如果假设性状不是由一个基因控制，而是由很多个作用微小的位点共同控制，那么生物计量学派的主要发现都可以由孟德尔遗传解释。</p>
+<p>这个结论的数学基础是中心极限定理。若性状由 <span class="math inline">\(L\)</span> 个相互独立、效应相近的位点控制，每个位点的贡献可加，那么个体表型值是 <span class="math inline">\(L\)</span> 个随机变量之和。当 <span class="math inline">\(L\)</span> 足够大时，这个和的分布趋于正态——无论每个位点本身的分布是什么形状。位点数越多，分布越接近正态；每个位点的效应越小，分布越平滑。</p>
+<p>由此得到的模型称为<strong>无穷小模型</strong>（infinitesimal model）。它并不真的假设有无穷多个位点，而是假设<strong>效应微小且近似可加</strong>的位点足够多，以至于单个位点的贡献无法从表型分布中分辨出来。在这个模型下，孟德尔的分离规律仍然逐位点成立，只是它们在表型层面的后果被平均掉了。</p>
+<p>Fisher 的工作把两个学派统一起来：离散遗传的机制与连续变异的表型之间没有矛盾，矛盾只存在于把”表型分布的连续性”误当作”遗传机制的非孟德尔性”。</p>
+</section>
+<section id="sec-12-2-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-5">基因型值、平均效应与加性效应</h3>
+<p>要把无穷小模型变成可以计算的东西，需要把”基因型的贡献”拆开。</p>
+<p><strong>基因型值</strong>（genotypic value）<span class="math inline">\(G\)</span> 是个体所携带的基因型在群体平均环境下产生的表型偏离。一个基因座上的三种基因型 <span class="math inline">\(AA\)</span>、<span class="math inline">\(Aa\)</span>、<span class="math inline">\(aa\)</span> 各有一个基因型值，分别记作 <span class="math inline">\(a\)</span>、<span class="math inline">\(d\)</span>、<span class="math inline">\(-a\)</span>（以 <span class="math inline">\(Aa\)</span> 为零点），其中 <span class="math inline">\(a\)</span> 是<strong>加性效应</strong>的一半，<span class="math inline">\(d\)</span> 是<strong>显性偏离</strong>。之所以取一半，是因为把杂合子放在零点后，两种纯合子的偏离幅度对称。</p>
+<p>但真正与传递有关的不是基因型值，而是<strong>平均效应</strong>（average effect）。平均效应的定义是：把个体的一个等位基因替换成另一个等位基因时，后代基因型值的平均变化量。一个等位基因的平均效应等于它与群体中其他等位基因随机组合后产生的平均基因型值。</p>
+<p>把个体的两个等位基因的平均效应相加，就得到<strong>加性遗传值</strong>（additive genetic value，也称 breeding value）<span class="math inline">\(A\)</span>。同一个基因型的个体可以有相同的基因型值，但如果群体中的等位基因频率不同，它们的加性遗传值也会不同——因为平均效应依赖频率。这是数量遗传学里最容易忽略的层次：<strong>加性不是一个基因的属性，而是一个基因在特定群体中的属性。</strong></p>
+<p>个体基因型值与加性遗传值之差，就是<strong>显性偏离</strong>（dominance deviation）<span class="math inline">\(D\)</span>。<span class="math inline">\(G=A+D\)</span>。把这一分解推广到多个位点，还会多出一项位点之间的互作，即<strong>上位性</strong>（epistasis）偏离 <span class="math inline">\(I\)</span>。</p>
+</section>
+<section id="sec-12-2-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-2-6">身高遗传的实证</h3>
+<p>人类身高是检验多基因模型的经典材料。身高在群体中的分布近似正态，遗传率在多数人群中估计为 0.7–0.8。</p>
+<p>分子层面的证据与这一估计一致。2008 年的首个身高全基因组关联分析只找到 20 个位点，2010 年的分析已经能用约 30 万个常见 SNP 解释身高表型方差的约 45%。2022 年对约 500 万人的分析报告了约 1.2 万个彼此独立的显著位点，覆盖约 20% 的基因组，合计解释几乎全部可遗传的身高变异。</p>
+<p>这组数字传达了两件事。第一，身高确实是多基因性状，而且基因座数量远超早期的想象。第二，“找到的位点能解释多少”高度依赖样本量：样本量足够大时，显著性阈值之下的位点逐渐浮出水面，遗传力的缺口随之缩小。</p>
+</section>
+</section>
+<section id="sec-12-3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-3">表型方差的分解</h2>
+<section id="sec-12-3-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-3-1">均值、方差与标准差</h3>
+<p>设群体中有 <span class="math inline">\(N\)</span> 个个体，第 <span class="math inline">\(i\)</span> 个个体的表型值为 <span class="math inline">\(Y_i\)</span>。群体均值与表型方差为</p>
+<p><span class="math display">\[\bar{Y}=\frac{1}{N}\sum_{i=1}^{N}Y_i,\qquad V_P=\frac{1}{N-1}\sum_{i=1}^{N}(Y_i-\bar{Y})^2\]</span></p>
+<p>表型方差的定义里已经隐含了研究的对象：<strong>变异</strong>。数量性状遗传学不关心某个个体的身高是多少，而关心群体中个体的身高相差多少。方差正是这个”相差多少”的度量。</p>
+</section>
+<section id="sec-12-3-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-3-2">基因型方差与环境方差</h3>
+<p>在 <span class="math inline">\(Y_i=\bar{y}+G_i+E_i\)</span> 的框架下，如果基因型贡献与环境贡献相互独立，表型方差可以分解为</p>
+<p><span class="math display">\[V_P=V_G+V_E\]</span></p>
+<p>其中 <span class="math inline">\(V_G\)</span> 是<strong>基因型方差</strong>（genetic variance），<span class="math inline">\(V_E\)</span> 是<strong>环境方差</strong>（environmental variance）。这个分解是全部数量遗传学分析的起点。</p>
+<p>但它的前提是”相互独立”。真实情况往往不满足这个前提，需要更一般化的写法。</p>
+</section>
+<section id="sec-12-3-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-3-3">基因型—环境相关与基因型—环境交互</h3>
+<p><strong>基因型—环境相关</strong>（genotype–environment correlation）指个体的基因型影响它所处的环境。高产的奶牛被安排到更好的饲料配方，热爱运动的人更可能居住在适合户外活动的环境，这类情形都会使 <span class="math inline">\(G\)</span> 与 <span class="math inline">\(E\)</span> 正相关。此时</p>
+<p><span class="math display">\[V_P=V_G+V_E+2\,\mathrm{Cov}(G,E)\]</span></p>
+<p>如果相关为正，表型方差会大于两部分之和；如果为负，则小于两者之和。忽略这一项会把环境的影响算进遗传。</p>
+<p><strong>基因型—环境交互</strong>（genotype–environment interaction，<span class="math inline">\(G\times E\)</span>）指基因型的效应随环境而变。同一组基因型在环境 A 中的表现排序，与在环境 B 中的排序不同。此时表型方差可以写成</p>
+<p><span class="math display">\[V_P=V_G+V_E+V_{G\times E}\]</span></p>
+<p>其中 <span class="math inline">\(V_{G\times E}\)</span> 是交互项的方差。</p>
+<p>“交互”这个词在统计与生物学中的含义并不完全相同，值得单独澄清。统计上的交互指<strong>两个因素共同作用时，效应不能由各自效应相加得到</strong>。如果没有任何交互，基因型 A 的效应在所有环境下都一样，可以用一条平行的直线表示；如果存在交互，直线不再平行甚至交叉，说明”哪个基因型更好”取决于环境。</p>
+</section>
+<section id="sec-12-3-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-3-4">表型可塑性与反应规范</h3>
+<p><span class="math inline">\(G\times E\)</span> 在生物学上的对应概念是<strong>表型可塑性</strong>（phenotypic plasticity）：同一个基因型在不同环境中产生不同的表型。把一个基因型在不同环境下的表型值连成一条曲线，就得到<strong>反应规范</strong>（reaction norm）。反应规范的形状与斜率本身就是遗传的性状，群体中存在反应规范的遗传变异。</p>
+<p>一个经典例证来自对蓍草（<em>Achillea millefolium</em>）的移植实验。研究者把来自低海拔、中海拔与高海拔的三个种群的无性系植株，分别种植在三个海拔的试验站中。结果是：同一个无性系在不同海拔的株高差异很大，而不同来源的无性系在同一海拔的排序也不一致——来自高海拔的植株在低海拔环境下反而长得更高，说明”高海拔基因型”并不是”矮”的基因型，而是”在高海拔环境下矮”的基因型。</p>
+<p>这个实验的结论有两层。第一，环境与基因型在决定表型时是并列的两个因素，不是”基因决定上限、环境决定实现”的关系。第二，<span class="math inline">\(G\times E\)</span> 意味着在一种环境下测得的遗传率与遗传方差，不能直接外推到另一种环境。对农业育种来说，这一点直接决定了品种的适用范围。</p>
+</section>
+</section>
+<section id="sec-12-4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-4">遗传率</h2>
+<section id="sec-12-4-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-4-1">广义遗传率</h3>
+<p><strong>广义遗传率</strong>（broad-sense heritability）定义为基因型方差占表型方差的比例：</p>
+<p><span class="math display">\[H^2=\frac{V_G}{V_P}\]</span></p>
+<p>它回答的问题是：在所研究的群体与环境中，表型变异有多少比例与基因型差异有关。<span class="math inline">\(H^2\)</span> 大意味着”基因型不同的个体，表型差异也大”，但它<strong>不保证这些差异能传给下一代</strong>。</p>
+</section>
+<section id="sec-12-4-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-4-2">狭义遗传率</h3>
+<p><strong>狭义遗传率</strong>（narrow-sense heritability）定义为加性遗传方差占表型方差的比例：</p>
+<p><span class="math display">\[h^2=\frac{V_A}{V_P}\]</span></p>
+<p>它回答的问题是：表型变异中有多少比例是由基因的加性效应造成的，也即能稳定传给下一代的部分。</p>
+<p>广义遗传率与狭义遗传率的关系，取决于基因型方差中加性部分的占比：</p>
+<p><span class="math display">\[V_G=V_A+V_D+V_I,\qquad H^2=h^2+\frac{V_D+V_I}{V_P}\]</span></p>
+<p>什么时候该用哪一个？广义遗传率更适合回答”基因型在这个群体里对表型变异有多重要”，例如评估一个无性繁殖作物的品种差异；狭义遗传率则用于与传递有关的问题，例如预测选择反应、预测亲缘个体之间的相似性。</p>
+</section>
+<section id="sec-12-4-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-4-3">为什么遗传的是加性部分</h3>
+<p>狭义遗传率之所以在育种与演化中更为关键，根源在于<strong>传递的单位</strong>。父母传给子女的是重组后的单倍体基因组，而不是二倍体基因型。因此，上位性效应难以稳定传递——它需要特定的等位基因组合，而这个组合在减数分裂中会被重组打散。</p>
+<p>显性偏离的情况类似。显性偏离描述的是”杂合子与两种纯合子中点的差距”，它依赖于个体同时携带哪两个等位基因。子女得到的等位基因组合与父母不同，因此显性偏离无法原样传递。</p>
+<p>加性效应则不同。它描述的是单个等位基因的平均效应，等位基因传给下一代时，这个效应原封不动地跟着走。因此，亲缘个体之间的表型相似性主要由加性方差决定，选择对下一代的响应也主要由加性方差决定。</p>
+</section>
+<section id="sec-12-4-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-4-4">遗传率的含义与常见误读</h3>
+<p>遗传率是一个<strong>群体统计量</strong>，它描述的是特定群体在特定环境中表型方差的构成比例。它不是某个个体的”遗传决定度”，也不是性状的”固定属性”。以下几种误读特别常见。</p>
+<p><strong>误读一：把遗传率读成个体的决定比例。</strong> “身高的遗传率是 0.8”并不意味着”某个人的身高有 80% 由基因决定”。遗传率描述的是群体中个体之间差异的来源比例，对单一个体没有意义。</p>
+<p><strong>误读二：把遗传率读成群体之间的差异。</strong> 如果两个群体的平均身高不同，这不能由遗传率推出。遗传率只描述群体内部的方差分解，群体之间的差异可能完全由环境差异造成。经典的例子是：两个群体内部的遗传率都很高，但群体之间的平均差异完全来自营养水平。</p>
+<p><strong>误读三：把高遗传率读成不可改变。</strong> 遗传率描述的是”在当前环境范围内，变异有多少来自遗传”，并不限制环境干预的效果。苯丙酮尿症的单基因型在未治疗时表型差异几乎完全由基因型决定，但在饮食干预下表型差异大幅缩小，遗传率随之下降。</p>
+<p><strong>误读四：把不同群体的遗传率直接比较。</strong> 遗传率依赖群体与环境的组合。同一个性状在两个群体中的遗传率不同，可能只是因为两个群体的环境方差不同，而不是因为遗传方差不同。</p>
+</section>
+<section id="sec-12-4-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-4-5">遗传率不是一个常数</h3>
+<p>遗传率的取值依赖三个因素：群体的遗传构成、群体所处的环境范围，以及测量性状的方式。</p>
+<p>群体构成方面，如果一个群体在某个基因座上完全固定，那么这个基因座对遗传方差没有贡献，遗传率会偏低；反之，遗传多样性高的群体遗传率可能更高。环境方面，环境越均一，<span class="math inline">\(V_E\)</span> 越小，遗传率越高；环境异质性越大，遗传率越低。</p>
+<p>一个有用的推论是：遗传率随环境而变，这本身就是环境干预有效性的证据。某个性状的遗传率在不同环境下差别很大，说明环境对它的影响确实存在，遗传率并不是”基因说了算”的证明。</p>
+</section>
+</section>
+<section id="sec-12-5" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-5">遗传率的估计</h2>
+<section id="sec-12-5-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-1">亲子回归</h3>
+<p>估计遗传率最直接的方法，是利用亲缘关系已知个体之间的表型相似性。<strong>亲子回归</strong>（parent–offspring regression）的做法是：以亲代表型值为横轴、子代表型值为纵轴作散点图，拟合回归线，回归线的斜率就是遗传率的估计。</p>
+<p>设母亲的表型值为 <span class="math inline">\(Y_m\)</span>、父亲的为 <span class="math inline">\(Y_f\)</span>、子女的为 <span class="math inline">\(Y_c\)</span>。在随机交配、无共享环境、基因型与环境独立这几个假设下，</p>
+<p><span class="math display">\[\mathrm{Cov}(Y_m,Y_c)=\frac{V_A}{2},\qquad \mathrm{Cov}(Y_f,Y_c)=\frac{V_A}{2}\]</span></p>
+<p>原因是子女与任一亲本共享一半的加性遗传值。进一步得到</p>
+<p><span class="math display">\[\mathrm{Corr}(Y_m,Y_c)=\frac{h^2}{2}\]</span></p>
+<p>也就是说，子女对<strong>单亲</strong>表型的回归斜率是 <span class="math inline">\(h^2/2\)</span>。</p>
+</section>
+<section id="sec-12-5-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-2">中亲值回归</h3>
+<p>更常用的是<strong>中亲值回归</strong>：取父母表型值的平均 <span class="math inline">\(Y_{mid}=(Y_m+Y_f)/2\)</span> 作为横轴。在父母表型相互独立时，<span class="math inline">\(\mathrm{Var}(Y_{mid})=V_P/2\)</span>，而 <span class="math inline">\(\mathrm{Cov}(Y_c,Y_{mid})=V_A/2\)</span>，于是</p>
+<p><span class="math display">\[b_{Y_c\mid Y_{mid}}=\frac{\mathrm{Cov}(Y_c,Y_{mid})}{\mathrm{Var}(Y_{mid})}=\frac{V_A}{V_P}=h^2\]</span></p>
+<p><strong>中亲值回归的斜率就是狭义遗传率。</strong> 这是数量遗传学中最常用的一条估计式。</p>
+<p>两种回归的差异值得记牢：单亲回归的斜率是 <span class="math inline">\(h^2/2\)</span>，中亲值回归的斜率是 <span class="math inline">\(h^2\)</span>。混用两者会直接产生两倍的偏差。</p>
+<p>一个具体例子：野生蓝山雀（<em>Cyanistes caeruleus</em>）的喙深性状，用中亲值对子代作回归，估计的狭义遗传率约为 0.29。这个数值意味着该群体中喙深的表型方差约有 29% 来自加性遗传效应。</p>
+</section>
+<section id="sec-12-5-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-3">假设被破坏时的偏差</h3>
+<p>亲子回归得到的斜率等于 <span class="math inline">\(h^2\)</span>，依赖四条假设。任何一条被破坏，斜率就带上偏差。</p>
+<p><strong>共享环境。</strong> 父母与子女往往生活在相似的环境中。食物、疾病、社会地位都可能同时影响亲代与子代，使协方差中混入环境协方差，<span class="math inline">\(b\)</span> 被高估。</p>
+<p><strong>选型交配。</strong> 如果性状相近的个体更倾向于交配，父母的表型不再是独立的，<span class="math inline">\(\mathrm{Var}(Y_{mid})\)</span> 的估计会偏低，斜率被高估。</p>
+<p><strong>基因型—环境相关与交互。</strong> 前者使表型方差不再等于两部分之和，后者使估计出的”遗传率”只适用于所测量的环境范围。</p>
+<p><strong>测量误差与抽样误差。</strong> 亲代表型值的测量误差会使横轴的方差偏大、斜率偏低；样本量不足则使置信区间很宽。报告遗传率时应当给出标准误或置信区间。</p>
+</section>
+<section id="sec-12-5-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-4">家系设计与动物模型</h3>
+<p>亲子回归只利用了一部分亲缘关系。当数据包含多代谱系、同胞、半同胞时，需要更系统的统计框架。</p>
+<p><strong>全同胞</strong>共享 1/2 的加性遗传值，<strong>半同胞</strong>共享 1/4。因此同窝个体的表型协方差包含 <span class="math inline">\(\frac12V_A+\frac14V_D\)</span> 加上共享环境方差，而半同胞之间只有 <span class="math inline">\(\frac14V_A\)</span> 加上较弱的共享环境。通过比较不同亲缘关系的组内协方差，可以把 <span class="math inline">\(V_A\)</span>、<span class="math inline">\(V_D\)</span> 与共享环境方差分开。</p>
+<p>现代的做法是把全部谱系信息放进一个混合效应模型，通常称为<strong>动物模型</strong>（animal model）：</p>
+<p><span class="math display">\[Y=X\beta+Za+e\]</span></p>
+<p>其中 <span class="math inline">\(\beta\)</span> 是固定效应（性别、年龄、批次等），<span class="math inline">\(a\)</span> 是个体的加性遗传值，<span class="math inline">\(Z\)</span> 把个体与观测对应起来，<span class="math inline">\(e\)</span> 是残差。加性遗传值的协方差结构由谱系中的亲缘关系矩阵决定，可以用限制性最大似然法（REML）估计方差组分。这种框架的优点是把所有亲缘关系、所有固定效应与所有共享环境因素放进同一个模型里同时估计。</p>
+</section>
+<section id="sec-12-5-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-5">双生子研究</h3>
+<p>人类研究中无法设计交配，也难以得到谱系完整的大家系，双生子因此成为估计遗传率的主要工具。</p>
+<p><strong>同卵双生子</strong>（monozygotic twins，MZ）来自同一个受精卵，在每一个基因座上两个个体携带的等位基因都相同；<strong>异卵双生子</strong>（dizygotic twins，DZ）在遗传上等同于同时出生的全同胞，平均共享一半的基因。</p>
+<p>如果同卵双生子与异卵双生子的共享环境相同，那么两者组内相关的差异只能来自遗传相似度的差异。经典的 Falconer 估计式为</p>
+<p><span class="math display">\[\hat{h}^2=2\left(r_{MZ}-r_{DZ}\right)\]</span></p>
+<p>完整的推导、共享环境与非共享环境的分离，以及这个方法无法分开显性方差与共享环境方差的原因，见附录 C。双生子研究的一个重要结论是：人类多数性状的遗传率在 0.3–0.7 之间，而环境中的<strong>非共享部分</strong>（个体独有的经历）往往比共享部分更重要。</p>
+</section>
+<section id="sec-12-5-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-5-6">基因组亲缘矩阵</h3>
+<p>谱系记录的是<strong>期望</strong>亲缘关系，实际上任何两个个体之间的基因共享比例都因重组而偏离期望值。第十一章讨论的同源相同（IBD）比例在个体之间是随机变量，这正是遗传率估计中”谱系噪声”的来源。</p>
+<p>高密度 SNP 分型提供了一个直接的办法：从全基因组 SNP 估计个体之间的<strong>实际</strong>亲缘系数，构造<strong>基因组亲缘矩阵</strong>（genomic relationship matrix，GRM）。表型相似度对亲缘系数的回归斜率就是遗传率的估计，这个方法不依赖谱系，也不依赖任何关于传递的假设。</p>
+<p>该方法在人类身高上的应用得出了一个重要结论：常见 SNP 可以解释身高表型方差的约 45%，与全基因组遗传率的差值远小于早期 GWAS 的估计。GCTA 等工具使这类分析成为常规。</p>
+</section>
+</section>
+<section id="sec-12-6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-6">选择反应与育种</h2>
+<section id="sec-12-6-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-6-1">选择差与选择反应</h3>
+<p>设一个群体某性状的均值为 <span class="math inline">\(\bar{y}\)</span>。从中选出表型值较高的一部分个体作为亲本，这些被选个体的均值记为 <span class="math inline">\(\bar{y}_{sel}\)</span>。<strong>选择差</strong>（selection differential）定义为</p>
+<p><span class="math display">\[S=\bar{y}_{sel}-\bar{y}\]</span></p>
+<p>它度量的是这一代里选择把亲本群体推离群体均值多远。</p>
+<p>下一代的群体均值与这一代均值之差称为<strong>选择反应</strong>（response to selection），记为 <span class="math inline">\(R\)</span>。选择差是”这一代发生了什么”，选择反应是”下一代得到了什么”，两者不是一回事。</p>
+</section>
+<section id="sec-12-6-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-6-2">育种者方程</h3>
+<p>选择反应与选择差之间的关系由<strong>育种者方程</strong>（breeder’s equation）给出：</p>
+<p><span class="math display">\[R=h^2S\]</span></p>
+<p>它的含义是：选择造成的表型偏移中，只有 <span class="math inline">\(h^2\)</span> 的部分能传给下一代。直观推导是这样的：被选亲本比群体均值高出 <span class="math inline">\(S\)</span>，而亲本之间表型差异中属于加性遗传的部分占 <span class="math inline">\(h^2\)</span>，因此亲本传给子代的加性遗传值平均比群体均值高出 <span class="math inline">\(h^2S\)</span>。</p>
+<p>这个方程的实用价值在于把两件事分开了：选择差 <span class="math inline">\(S\)</span> 由<strong>育种者的选择强度</strong>决定（留种比例越小，选择差越大），遗传率 <span class="math inline">\(h^2\)</span> 由<strong>性状的遗传结构</strong>决定。育种者能控制前者，不能控制后者。</p>
+<p>三个极端情形说明了方程的行为。如果 <span class="math inline">\(h^2=1\)</span>，子代均值等于被选亲本的均值，选择完全有效。如果 <span class="math inline">\(h^2=0\)</span>，子代均值等于亲代群体均值，选择完全无效。如果 <span class="math inline">\(h^2=0.25\)</span>，子代均值等于亲代群体均值与被选亲本均值之差的四分之一。</p>
+</section>
+<section id="sec-12-6-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-6-3">现实遗传率</h3>
+<p>把方程反过来，可以从选育实践中估计遗传率：</p>
+<p><span class="math display">\[h_R^2=\frac{R}{S}\]</span></p>
+<p>这称为<strong>现实遗传率</strong>（realized heritability）。它与谱系估计的一致性是检验数量遗传学理论的重要方式。</p>
+<p>选择多代之后，选择反应会逐渐变小。原因有两个。第一，有利等位基因逐渐固定，加性遗传方差被消耗；第二，<strong>Bulmer 效应</strong>——选择本身会改变等位基因之间的连锁不平衡，产生负的连锁不平衡，从而降低加性遗传方差。因此 <span class="math inline">\(h^2\)</span> 在选择过程中不是一个常数。</p>
+<p>选择反应还会因为<strong>遗传相关</strong>（genetic correlation）而偏离预期。如果被选性状与另一个性状之间存在遗传相关，选择会同时改变另一个性状，即使育种者并不希望如此。杂种优势、近交衰退等因素也都会影响实际的选育效果。</p>
+</section>
+<section id="sec-12-6-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-6-4">自然群体中的选择</h3>
+<p>育种者方程同样适用于自然选择。在自然群体中，选择差来自存活与繁殖成功率的差异，而不是人工留种。</p>
+<p>加拉帕戈斯群岛的地雀是这类研究最系统的对象。1977 年的大旱之后，小种子资源枯竭，只有喙深较大的个体能够处理大而硬的种子，幸存者的平均喙深显著大于干旱前的群体均值。研究者同时测量了选择差与下一代的选择反应，验证了 <span class="math inline">\(R=h^2S\)</span> 的预测。长期监测还显示，选择方向会随环境变化而反复改变，这正是”可预测的演化速率”与”不可预测的演化方向”之间的区别所在。</p>
+<p>这条研究路线的重要意义在于：它把数量遗传学的预测能力放到了自然群体中检验。方程本身没有变，变的只是选择差的来源与环境的稳定性。</p>
+</section>
+</section>
+<section id="sec-12-7" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-7">数量性状位点与连锁作图</h2>
+<section id="sec-12-7-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-1">数量性状位点</h3>
+<p>影响数量性状的基因座称为<strong>数量性状位点</strong>（quantitative trait locus，QTL）。这个术语本身不预设某个基因座是”主效”还是”微效”，只表示它的等位基因差异会造成表型值的可测量差异。</p>
+<p>从作图的角度看，QTL 与孟德尔基因座的处理方式完全相同：减数分裂时与它连锁的标记会倾向于共同传递，重组会把它们分开。差别在于，QTL 的基因型不能直接由表型读出来——因为表型是许多位点与环境共同作用的结果。因此 QTL 作图必须借助<strong>分子标记</strong>（molecular marker），通过标记基因型与表型值的统计关联来推断 QTL 的位置。</p>
+</section>
+<section id="sec-12-7-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-2">作图群体</h3>
+<p>QTL 作图需要一个在目标基因座上分离、同时表型可测量的群体。常用的有几类。</p>
+<p><strong>F₂ 群体</strong>由两个纯合亲本杂交得到 F₁ 后自交产生，每个位点有三种基因型，可以同时估计加性效应与显性效应。<strong>回交群体</strong>（backcross，BC）由 F₁ 与亲本之一回交产生，每个位点只有两种基因型，适合估计加性效应与显性效应中的显性部分。<strong>重组自交系</strong>（recombinant inbred lines，RIL）由 F₂ 连续自交多代得到，个体在几乎所有位点上纯合，可以长期保存、重复测量，是植物作图的主力材料。<strong>近等基因系</strong>（nearly isogenic line，NIL）则是在同一背景基因组上只在一小段染色体区域存在差异的品系，用于精细定位。</p>
+</section>
+<section id="sec-12-7-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-3">番茄果重的粗定位</h3>
+<p>一个经典的例子是番茄果重。栽培番茄的果实很大，野生种 <em>Solanum pennellii</em> 的果实很小。两者杂交得到的 F₁ 果实大小介于双亲之间，F₁ 与栽培亲本回交后，后代的果重呈现连续分布——这正是数量性状的典型表现。</p>
+<p>研究者对回交后代逐个进行标记分型与果重测量，发现某些标记基因型与果重显著相关：携带野生种等位基因的个体果实偏小。这类标记所在的位置，就是一个 QTL 所在的染色体区段。</p>
+<p>粗定位得到的不是一个基因，而是一个区段，区段的边界由最近的连锁标记限定。区段的宽度取决于两点：作图群体中的重组事件数量，以及标记密度。番茄的粗定位精度一般在几个厘摩（cM）到十几厘摩之间，对应几十到几百个基因。</p>
+</section>
+<section id="sec-12-7-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-4">区间作图与 LOD 值</h3>
+<p>早期 QTL 作图逐个标记做检验，只能定位到标记本身，无法判断 QTL 在标记的哪一侧。<strong>区间作图</strong>（interval mapping）改进了这一点：在相邻两个标记之间的区间内，按固定步长逐点假设 QTL 存在，计算似然值。</p>
+<p>对每个假设位置，比较两个模型的对数似然比：</p>
+<p><span class="math display">\[\mathrm{LOD}=\log_{10}\frac{P(\text{数据}\mid \text{该位置存在 QTL})}{P(\text{数据}\mid \text{该位置不存在 QTL})}\]</span></p>
+<p>直观上，比较的是两种预期下数据出现的概率。若标记（或区间内某点）确实是 QTL，那么该位置的基因型会把表型分布分成两个（或三个）不同的组，整条分布是两个正态分布的混合；若该位置与 QTL 无关，那么表型分布就是单一的正态分布。LOD 值越大，支持”这里有 QTL”的证据越强。</p>
+<p>把 LOD 值沿染色体位置画成曲线，峰值位置即 QTL 的最可能位置，峰值高度即证据强度。通常需要用置换检验（permutation test）确定显著性阈值，因为区间作图的检验统计量不服从标准分布，且多个位置同时检验。</p>
+</section>
+<section id="sec-12-7-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-5">加性效应与显性效应的估计</h3>
+<p>区间作图同时给出效应估计。对 F₂ 群体，设 QTL 三种基因型的平均表型值分别为 <span class="math inline">\(\mu_{QQ}\)</span>、<span class="math inline">\(\mu_{Qq}\)</span>、<span class="math inline">\(\mu_{qq}\)</span>，则</p>
+<p><span class="math display">\[a=\frac{\mu_{QQ}-\mu_{qq}}{2},\qquad d=\mu_{Qq}-\frac{\mu_{QQ}+\mu_{qq}}{2}\]</span></p>
+<p><span class="math inline">\(a\)</span> 是加性效应，<span class="math inline">\(d\)</span> 是显性效应。<span class="math inline">\(d=0\)</span> 表示完全加性；<span class="math inline">\(d=a\)</span> 表示完全显性；<span class="math inline">\(d&gt;a\)</span> 表示超显性；<span class="math inline">\(d&lt;0\)</span> 表示 QTL 的杂合子比中点还低，说明显性方向与加性方向相反。</p>
+<p>这一步也揭示了一个重要事实：<strong>QTL 的效应估计依赖作图群体</strong>。在不同亲本组合、不同遗传背景中，同一个基因座的等位基因效应可以差别很大，因为背景基因型会改变它的表现。</p>
+</section>
+<section id="sec-12-7-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-6">精细定位与近等基因系</h3>
+<p>粗定位的区段太宽，无法确定因果基因。<strong>精细定位</strong>的思路是进一步增加重组事件，把区段切细。</p>
+<p>经典做法是从 BC₁ 后代出发，连续多代回交并结合自交，构建近等基因系。NIL 的基因组绝大部分（通常超过 99.9%）完全相同，只在目标区域携带不同来源的渗入片段。对每一株 NIL 同时做基因分型与表型测量，考察哪些渗入片段携带时才表现出性状差异，就可以把 QTL 的边界收窄到更小的范围。</p>
+<p>渗入系群体的优点在于：背景基因组一致，使 QTL 效应不再被背景基因型的差异掩盖；同时每一株系的渗入片段边界各不相同，可以互相比较。这套策略在番茄中建立了成熟的体系，也是植物功能基因组学的重要工具。</p>
+</section>
+<section id="sec-12-7-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-7">从 QTL 到基因：fw2.2</h3>
+<p>把 QTL 定位到单个基因，称为 QTL 的克隆。番茄果重的 <strong>fw2.2</strong> 是最早的例子之一。</p>
+<p>fw2.2 是栽培番茄与野生番茄果重差异的主效 QTL，约解释两者果重差异的 30%。研究者通过图位克隆把它定位到一个编码未知功能蛋白的基因（<em>ORFX</em>），该基因在花前的心皮中表达，起负调控细胞分裂的作用。小果等位基因的转录本水平更高，心皮细胞数更少；栽培番茄携带的等位基因表达量较低，细胞分裂期延长，果实变大。同一基因家族在辣椒、茄子等其他茄科植物中也影响果实大小，说明这个调控细胞分裂的机制在演化中被反复利用。</p>
+<p>这个例子澄清了一个常见误解：<strong>QTL 不是”效果不明显的基因”，而是”表型效应是数量性的基因”</strong>。一旦被克隆，它就变成一个可以按孟德尔方式研究的具体基因。</p>
+</section>
+<section id="sec-12-7-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-7-8">连锁作图的分辨率上限</h3>
+<p>连锁作图的分辨率由作图群体中的重组事件数量决定。一条染色体上只有有限次数的减数分裂，QTL 区段的下限取决于”最少需要多少次重组才能把相邻的两个基因分开”。</p>
+<p>在实验物种中，可以通过扩大群体或增加世代来提高分辨率。但人类无法设计交配，家系规模小，标记数量也有限，因此人类性状的连锁作图只能得到很宽的区间。而且人类家系中的标记与因果变异之间的重组只发生在少数几代之内，历史重组无法利用。</p>
+<p>这个限制直接导致了研究策略的转变：在人类中，定位复杂性状的主要工具不再是连锁作图，而是利用群体中积累的历史重组的关联分析。</p>
+</section>
+</section>
+<section id="sec-12-8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-8">连锁不平衡</h2>
+<section id="sec-12-8-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-1">单倍型与配子频率</h3>
+<p>第十一章把<strong>单倍型</strong>（haplotype）定义为同一条染色体上紧密连锁的一组等位基因的特定组合。现在把注意力放在两个位点 <span class="math inline">\(A/a\)</span> 与 <span class="math inline">\(B/b\)</span> 上。它们在群体中的单倍型有四种：<span class="math inline">\(AB\)</span>、<span class="math inline">\(Ab\)</span>、<span class="math inline">\(aB\)</span>、<span class="math inline">\(ab\)</span>，对应的频率记作 <span class="math inline">\(x_{AB}\)</span>、<span class="math inline">\(x_{Ab}\)</span>、<span class="math inline">\(x_{aB}\)</span>、<span class="math inline">\(x_{ab}\)</span>，四者之和为 1。</p>
+<p>位点的等位基因频率由单倍型频率决定：</p>
+<p><span class="math display">\[p_A=x_{AB}+x_{Ab},\qquad p_a=x_{aB}+x_{ab},\qquad p_B=x_{AB}+x_{aB},\qquad p_b=x_{Ab}+x_{ab}\]</span></p>
+<p>如果两个位点之间完全独立，那么四种单倍型的频率就是两个等位基因频率的乘积：</p>
+<p><span class="math display">\[x_{AB}=p_Ap_B,\qquad x_{Ab}=p_Ap_b,\qquad x_{aB}=p_ap_B,\qquad x_{ab}=p_ap_b\]</span></p>
+<p>此时称两个位点处于<strong>连锁平衡</strong>（linkage equilibrium，LE）。注意连锁平衡与连锁完全不是一回事：连锁是染色体上的物理关系，连锁平衡是群体中单倍型频率的统计关系。相互独立分配的两个位点也处于连锁平衡。</p>
+</section>
+<section id="sec-12-8-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-2">D 的定义</h3>
+<p>真实群体中的单倍型频率往往偏离乘积。<strong>连锁不平衡</strong>（linkage disequilibrium，LD）度量这种偏离：</p>
+<p><span class="math display">\[D=x_{AB}-p_Ap_B\]</span></p>
+<p><span class="math inline">\(D=0\)</span> 表示连锁平衡，<span class="math inline">\(D\neq0\)</span> 表示某个单倍型比随机组合预期的更多或更少。</p>
+<p><span class="math inline">\(D\)</span> 的取值范围受等位基因频率限制，不是任意实数。它的最大值与最小值为</p>
+<p><span class="math display">\[D_{\max}=\min(p_Ap_b,\,p_ap_B),\qquad D_{\min}=\max(-p_Ap_B,\,-p_ap_b)\]</span></p>
+<p><span class="math inline">\(D\)</span> 的符号也有含义。<span class="math inline">\(D&gt;0\)</span> 表示 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(B\)</span> 倾向于出现在同一条染色体上（也即 <span class="math inline">\(a\)</span> 与 <span class="math inline">\(b\)</span> 倾向于一起出现）；<span class="math inline">\(D&lt;0\)</span> 表示 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(b\)</span> 倾向于一起出现。<span class="math inline">\(D\)</span> 的符号取决于等位基因的命名方式，因此在比较不同研究时必须先统一命名。</p>
+</section>
+<section id="sec-12-8-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-3">D 的几种等价写法</h3>
+<p>同一个 <span class="math inline">\(D\)</span> 可以用多种方式表达：</p>
+<p><span class="math display">\[D=x_{AB}-p_Ap_B=x_{ab}-p_ap_b=x_{AB}x_{ab}-x_{Ab}x_{aB}\]</span></p>
+<p>前两种形式需要先算出等位基因频率，第三种形式则可以直接从单倍型频率读出：两种”耦合”单倍型（<span class="math inline">\(AB\)</span> 与 <span class="math inline">\(ab\)</span>）频率之积，减去两种”互斥”单倍型（<span class="math inline">\(Ab\)</span> 与 <span class="math inline">\(aB\)</span>）频率之积。在只有单倍型计数、没有等位基因频率的情况下，这个式子最方便。</p>
+<p>需要强调的是，三种写法给出的是同一个数值，不是三个不同的统计量。差别只在计算的起点。</p>
+</section>
+<section id="sec-12-8-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-4">归一化：D′ 与 r²</h3>
+<p><span class="math inline">\(D\)</span> 的绝对值依赖等位基因频率，跨位点比较时需要归一化。</p>
+<p><strong>D′</strong> 是 <span class="math inline">\(D\)</span> 除以其在给定频率下可能达到的最大绝对值：</p>
+<p><span class="math display">\[D'=\frac{D}{D_{\max}}\quad(\text{若 }D&gt;0),\qquad D'=\frac{D}{D_{\min}}\quad(\text{若 }D&lt;0)\]</span></p>
+<p><span class="math inline">\(|D'|\)</span> 在 0 到 1 之间。<span class="math inline">\(|D'|=1\)</span> 表示至少有一个单倍型在群体中完全缺失，即两个位点之间没有发生任何重组。</p>
+<p><strong>r²</strong> 是 <span class="math inline">\(D\)</span> 的平方除以四个等位基因频率之积：</p>
+<p><span class="math display">\[r^2=\frac{D^2}{p_Ap_ap_Bp_b}\]</span></p>
+<p><span class="math inline">\(r^2\)</span> 的含义是<strong>相关系数的平方</strong>：把两个位点的等位基因状态编码成 0/1 变量后，它们之间的相关系数的平方就是 <span class="math inline">\(r^2\)</span>。<span class="math inline">\(r^2\)</span> 有一个直接的实际意义——如果两个位点的 <span class="math inline">\(r^2=1\)</span>，知道其中一个位点的基因型就完全知道另一个位点的基因型。<span class="math inline">\(r^2=0.8\)</span> 意味着用一个位点可以解释另一个位点 80% 的变异。</p>
+<p>两个统计量的性质不同。<span class="math inline">\(D'\)</span> 对等位基因频率不敏感，在低频变异中容易达到 1；<span class="math inline">\(r^2\)</span> 对频率敏感，只有当两个等位基因频率相近时才可能接近 1。因此 <span class="math inline">\(D'\)</span> 更适合描述”是否发生过重组”，<span class="math inline">\(r^2\)</span> 更适合回答”一个标记能否作为另一个的代理”——这正是关联作图关心的问题。</p>
+</section>
+<section id="sec-12-8-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-5">LD 的衰减</h3>
+<p>LD 会随世代衰减。设两个位点之间的重组率为 <span class="math inline">\(c\)</span>。每经过一代，重组会把一部分非亲本型染色单体随机化，因此</p>
+<p><span class="math display">\[D_{t+1}=(1-c)D_t\]</span></p>
+<p>递推得到</p>
+<p><span class="math display">\[D_t=(1-c)^tD_0\]</span></p>
+<p><span class="math inline">\(D\)</span> 每代按 <span class="math inline">\((1-c)\)</span> 的比例衰减。衰减的速度由三个因素决定。</p>
+<p><strong>重组率。</strong> <span class="math inline">\(c\)</span> 越大，衰减越快；<span class="math inline">\(c=0\)</span> 时 <span class="math inline">\(D\)</span> 完全不衰减；<span class="math inline">\(c=0.5\)</span>（两个位点不连锁）时，<span class="math inline">\(D\)</span> 一代减半。</p>
+<p><strong>距离。</strong> 两个位点在染色体上的距离越近，重组率越低，LD 维持越久。人类基因组中，LD 在几 kb 到几十 kb 的尺度上通常较强，超过这个范围迅速衰减。</p>
+<p><strong>时间。</strong> 衰减是世代数的函数。一个新产生的突变与它所在染色体的背景之间存在完全的 LD，随着世代推移，重组不断打断这种关联。</p>
+<p>此外，<strong>遗传漂变</strong>会在有限群体中随机产生 LD，<strong>选择</strong>会维持或产生特定单倍型的 LD，<strong>群体结构</strong>与<strong>选型交配</strong>也会造成非随机的等位基因关联。这些因素使 LD 的实际图景比”按重组率衰减”复杂得多。</p>
+</section>
+<section id="sec-12-8-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-8-6">LD 区块与重组热点</h3>
+<p>人类基因组中的 LD 并非均匀衰减，而是呈现明显的区块结构：某些区域内许多 SNP 彼此高度相关，构成<strong>LD 区块</strong>（LD block），区块之间则是重组率很高的<strong>重组热点</strong>（recombination hotspot）。</p>
+<p>区块结构的存在有直接的实用后果。区块内的 SNP 高度相关，用少数几个<strong>标签 SNP</strong>（tag SNP）就可以代表整个区块的常见变异，这正是全基因组关联研究能用几十万 SNP 覆盖全基因组常见变异的原因。代价是：区块内难以区分真正的因果变异与仅因 LD 而显著的”搭车”变异。</p>
+<p>LD 区块的另一个含义是<strong>基因组的有效大小小于它的物理大小</strong>。人类基因组约 30 亿碱基对，但由于区块内的高度相关性，常见变异的”独立自由度”远小于碱基对数目。</p>
+</section>
+</section>
+<section id="sec-12-9" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-9">全基因组关联研究</h2>
+<section id="sec-12-9-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-1">关联作图与连锁作图的差别</h3>
+<p>两种作图都利用”标记与因果变异共同传递”这一点，但利用的重组来源不同。</p>
+<p><strong>连锁作图</strong>利用的是<strong>家系内</strong>最近几代发生的重组。研究者在已知亲缘关系的家系中，观察标记与性状是否随染色体区段共同传递。它的分辨率取决于家系中重组事件的数量，通常较粗。</p>
+<p><strong>关联作图</strong>利用的是<strong>群体中</strong>许多祖先世代积累的重组。这些重组已经把染色体切得很碎，因此定位精度远高于连锁作图。同时，关联分析不需要家系，只需要一个（理想情况下）随机抽取的群体样本与足够密集的标记。</p>
+<p>两者的逻辑起点不同：连锁作图要问”在这几个世代里，哪些染色体区段与性状共同传递”，关联作图要问”在许多世代的历史重组之后，哪些等位基因在表型不同的个体之间频率不同”。</p>
+</section>
+<section id="sec-12-9-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-2">病例—对照设计</h3>
+<p>对于疾病这类阈值性状，最常用的设计是<strong>病例—对照</strong>（case–control）：收集一批患病个体与一批健康对照，比较两组在各个 SNP 上的等位基因频率。</p>
+<p>设某个 SNP 有两个等位基因 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(G\)</span>。在一个 2×2 列联表中，行是病例与对照，列是等位基因 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(G\)</span> 的拷贝数。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th><span class="math inline">\(A\)</span></th>
+<th><span class="math inline">\(G\)</span></th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>病例</td>
+<td><span class="math inline">\(a\)</span></td>
+<td><span class="math inline">\(b\)</span></td>
+<td><span class="math inline">\(a+b\)</span></td>
+</tr>
+<tr class="even">
+<td>对照</td>
+<td><span class="math inline">\(c\)</span></td>
+<td><span class="math inline">\(d\)</span></td>
+<td><span class="math inline">\(c+d\)</span></td>
+</tr>
+<tr class="odd">
+<td>合计</td>
+<td><span class="math inline">\(a+c\)</span></td>
+<td><span class="math inline">\(b+d\)</span></td>
+<td><span class="math inline">\(a+b+c+d\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>无效假设</strong>是两组之间没有关联，即 <span class="math inline">\(A\)</span> 的频率在病例与对照中相同。此时病例中 <span class="math inline">\(A\)</span> 的期望拷贝数由总体频率与病例组的等位基因总数决定：</p>
+<p><span class="math display">\[E(a)=(a+c)\times\frac{a+b}{a+b+c+d}\]</span></p>
+<p>同理得到其余三个格子的期望值。观测值与期望值的偏离用卡方统计量度量，自由度为 1：</p>
+<p><span class="math display">\[\chi^2=\sum_{i}\frac{(O_i-E_i)^2}{E_i}\]</span></p>
+<p>举一个数字例子。假设 1000 名病例与 1000 名对照中，病例携带 1200 个 <span class="math inline">\(A\)</span> 等位基因、800 个 <span class="math inline">\(G\)</span>；对照携带 1000 个 <span class="math inline">\(A\)</span>、1000 个 <span class="math inline">\(G\)</span>。总体 <span class="math inline">\(A\)</span> 频率为 0.55。病例中 <span class="math inline">\(A\)</span> 的期望拷贝数为 <span class="math inline">\(2000\times0.55=1100\)</span>，观测 1200；四个格子的贡献分别是</p>
+<p><span class="math display">\[\frac{(1200-1100)^2}{1100}+\frac{(800-900)^2}{900}+\frac{(1000-1100)^2}{1100}+\frac{(1000-900)^2}{900}\approx40.4\]</span></p>
+<p><span class="math inline">\(\chi^2\approx40.4\)</span>，自由度为 1，对应的 <span class="math inline">\(p\)</span> 值远小于 <span class="math inline">\(10^{-8}\)</span>。这个例子说明：即使只差 10 个百分点（0.60 对 0.50），在两千人的样本中也能给出很强的统计证据——但这也提醒我们，样本量越大越容易检出微小的频率差异。</p>
+</section>
+<section id="sec-12-9-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-3">比值比</h3>
+<p>卡方检验回答”是否有差异”，<strong>比值比</strong>（odds ratio，OR）回答”差异有多大”。</p>
+<p><strong>比值</strong>（odds）是某事件发生的概率与不发生概率之比。<span class="math inline">\(p=0.2\)</span> 时，比值为 <span class="math inline">\(0.2/0.8=0.25\)</span>；<span class="math inline">\(p=0.5\)</span> 时比值为 1。比值比是两个比值之比：</p>
+<p><span class="math display">\[\mathrm{OR}=\frac{a/b}{c/d}=\frac{ad}{bc}\]</span></p>
+<p>在上面的例子中，<span class="math inline">\(\mathrm{OR}=(1200\times1000)/(800\times1000)=1.5\)</span>，即病例携带 <span class="math inline">\(A\)</span> 的比值是对照组的 1.5 倍。</p>
+<p>比值比必须读准三点。第一，OR 不是相对风险。当疾病罕见时，OR 近似相对风险；当疾病常见时，OR 会夸大相对风险。第二，OR 描述的是群体层面的关联强度，不是某个个体的患病概率。第三，OR 的置信区间通常不关于点估计对称，报告时应给出区间。</p>
+</section>
+<section id="sec-12-9-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-4">多重检验与基因组显著性</h3>
+<p>一次 GWAS 通常检验几十万个到几百万个 SNP。如果仍按 <span class="math inline">\(p&lt;0.05\)</span> 判断显著性，即使全部 SNP 都是噪声，也会期望出现几万个假阳性。</p>
+<p><strong>多重检验校正</strong>就是为解决这个问题。Bonferroni 校正把显著性阈值除以检验次数：<span class="math inline">\(p&lt;0.05/n\)</span>。人类 GWAS 中检验约 100 万个独立常见变异，因此基因组显著性的经验阈值通常取 <span class="math inline">\(5\times10^{-8}\)</span>。</p>
+<p>校正并非唯一策略。<strong>错误发现率</strong>（false discovery rate，FDR）控制的是”被判定为显著的位点中假阳性所占比例”，在样本量较大、信号较多时比 Bonferroni 更灵敏。实际分析中两者常同时报告。</p>
+<p>另一个重要问题是<strong>统计功效</strong>（statistical power）。检验一个 SNP 的功效取决于样本量、效应量与等位基因频率。常见 SNP 的效应通常很小，需要很大的样本量才能检出；稀有变异即使效应较大，也因为携带者太少而难以检出。样本量不足时，检出的位点往往效应被高估，这称为<strong>赢家诅咒</strong>（winner’s curse），在后续验证中会明显缩水。</p>
+</section>
+<section id="sec-12-9-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-5">曼哈顿图与 QQ 图</h3>
+<p>GWAS 结果的标准呈现方式有两张图。</p>
+<p><strong>曼哈顿图</strong>（Manhattan plot）以染色体位置为横轴、以 <span class="math inline">\(-\log_{10}(p)\)</span> 为纵轴，每条染色体用不同颜色交替显示。达到基因组显著性的位点会形成明显的”峰”，因为 LD 的存在，一个真正的关联通常对应一簇相邻 SNP 同时升高。图上通常画一条水平线标示显著性阈值。</p>
+<p><strong>分位数—分位数图</strong>（quantile–quantile plot，QQ 图）以期望的 <span class="math inline">\(-\log_{10}(p)\)</span> 为横轴、以观测值为纵轴。如果检验统计量符合无效假设，点应落在对角线上；如果整条曲线系统性上抬，说明存在<strong>膨胀</strong>（inflation）——可能是真实的关联信号，也可能是混杂因素造成的假关联。因此 QQ 图是判断 GWAS 结果是否可信的第一步。</p>
+</section>
+<section id="sec-12-9-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-6">混杂因素与主成分校正</h3>
+<p>关联分析最危险的混杂来自<strong>群体结构</strong>（population stratification）。如果病例与对照在祖源上存在差异，那么任何在两组之间频率不同的等位基因都会显得”与疾病相关”，即使它与疾病毫无因果关系。</p>
+<p>第十一章讨论的群体结构在这里变成了一个必须处理的问题。最常用的做法是<strong>主成分分析</strong>（principal component analysis，PCA）：从全基因组 SNP 中提取前几个主成分作为协变量加入回归模型，用来代表个体的祖源背景。</p>
+<p>其他需要控制的因素包括：年龄、性别、批次、研究中心、疾病严重程度，以及隐性亲缘关系（cryptic relatedness）。后者指的是样本中实际存在的亲缘关系，谱系记录往往不完整。混合模型可以在回归中把亲缘关系矩阵作为随机效应放入。</p>
+<p>这里有一个值得警惕的地方：控制混杂因素的目的，是让”病例与对照的差异”只反映疾病状态而不是其他任何东西。一旦混杂控制不足，假阳性会成批出现；控制过度（把真实信号也当作协变量放进模型），则会损失功效。</p>
+</section>
+<section id="sec-12-9-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-7">现代 GWAS 的线性模型</h3>
+<p>现代 GWAS 通常用一个统一的线性模型框架处理：</p>
+<p><span class="math display">\[Y=W\alpha+X_s\beta_s+g+e\]</span></p>
+<p>其中：</p>
+<ul>
+<li><span class="math inline">\(Y\)</span> 是表型值向量。连续表型用线性回归，二分类表型用逻辑斯蒂回归。</li>
+<li><span class="math inline">\(W\)</span> 是协变量矩阵，包含截距项、祖源主成分、年龄、性别等，<span class="math inline">\(\alpha\)</span> 是对应的效应量。</li>
+<li><span class="math inline">\(X_s\)</span> 是所有个体在第 <span class="math inline">\(s\)</span> 个 SNP 上的基因型向量，二倍体编码为 0、1、2。</li>
+<li><span class="math inline">\(\beta_s\)</span> 是该 SNP 的固定效应量，即它的效应估计。</li>
+<li><span class="math inline">\(g\)</span> 是随机效应，捕捉其他 SNP 的多基因效应。</li>
+<li><span class="math inline">\(e\)</span> 是残差随机效应。</li>
+</ul>
+<p>这个框架把前面讨论的混杂控制、多基因背景与单 SNP 检验统一起来。对每个 SNP 拟合一次，得到 <span class="math inline">\(\hat\beta_s\)</span> 与对应的 <span class="math inline">\(p\)</span> 值，全部结果汇总成曼哈顿图。</p>
+<p>线性模型的另一个重要优点是：<span class="math inline">\(\hat\beta_s\)</span> 的含义明确——“每增加一个 <span class="math inline">\(A\)</span> 等位基因拷贝，表型值平均变化多少”。这使不同研究的效应量可以直接比较，也为多基因评分的构造提供了权重。</p>
+</section>
+<section id="sec-12-9-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-8">第一个大规模 GWAS</h3>
+<p>2007 年发表的 Wellcome Trust Case Control Consortium 研究是第一个大规模人类 GWAS。该研究对七种常见疾病（冠心病、2 型糖尿病、类风湿关节炎、炎症性肠病、躁郁症、高血压、哮喘）共约 1.4 万名病例与 3000 名共享对照，在约 50 万个 SNP 上做关联分析。</p>
+<p>研究最重要的发现之一，是冠心病与 9p21 区域的关联。包含 <em>CDKN2A</em> 与 <em>CDKN2B</em> 的这段区域此前并未被怀疑与冠心病有关，关联信号跨越了约 100 kb 的范围，包含多个高度相关的 SNP。</p>
+<p>这个结果的意义在于：关联分析不依赖已有假设。研究者并不需要事先猜测 <em>CDKN2A</em> 参与冠心病，信号来自全基因组范围的系统检验。同时，结果也暴露了解释上的困难——关联信号覆盖多个基因与多个相关变异，从统计信号到因果基因需要额外的工作。</p>
+</section>
+<section id="sec-12-9-9" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-9-9">GWAS 的应用</h3>
+<p>GWAS 的产出远不止”哪些位点与哪些性状相关”。</p>
+<p><strong>药物靶点发现。</strong> 遗传关联可以提供因果证据：如果某个基因的变异与疾病风险相关，那么这个基因的产物可能是一个药物靶点。PCSK9 是最著名的例子——携带降低 PCSK9 功能的等位基因的人 LDL 胆固醇水平更低、冠心病风险更低，随后针对 PCSK9 的药物开发成功。</p>
+<p><strong>细胞类型与组织定位。</strong> 通过检验某个性状相关的位点是否在特定细胞类型中富集，可以推断该性状涉及哪些细胞类型。</p>
+<p><strong>遗传相关与多效性。</strong> 同一组变异可能同时影响多个性状，这称为<strong>多效性</strong>（pleiotropy）。利用这一现象可以估计性状之间的遗传相关，也可以提高对低功效性状的检出能力。</p>
+<p><strong>风险预测。</strong> 关联结果可以直接转化为个体的遗传风险评分，这是下一节的主题。</p>
+</section>
+</section>
+<section id="sec-12-10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-10">从关联到预测：多基因风险评分</h2>
+<section id="sec-12-10-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-1">从关联到风险</h3>
+<p>关联分析的产出是每个 SNP 的效应量 <span class="math inline">\(\hat\beta_s\)</span>。把一个个体的所有 SNP 效应相加，就得到这个个体的<strong>多基因评分</strong>（polygenic score，PGS），也常称为<strong>多基因风险评分</strong>（polygenic risk score，PRS）：</p>
+<p><span class="math display">\[\mathrm{PGS}_j=\sum_{s} \hat\beta_s X_{sj}\]</span></p>
+<p>其中 <span class="math inline">\(X_{sj}\)</span> 是个体 <span class="math inline">\(j\)</span> 在位点 <span class="math inline">\(s\)</span> 上的等位基因拷贝数。</p>
+<p>这个式子的逻辑很直接：每个等位基因按它的效应量大小贡献一份，个体携带的有利等位基因越多，评分越高。评分是个体层面的量，而 <span class="math inline">\(\hat\beta_s\)</span> 是群体层面的量——多基因评分正是把群体层面的关联结果翻译成个体层面的预测。</p>
+</section>
+<section id="sec-12-10-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-2">评分的统计性质</h3>
+<p>多基因评分在群体中近似服从正态分布，这一点来自中心极限定理：它是个体携带的许多个近似独立的等位基因的加权和。</p>
+<p>在实践中，评分通常被转换成<strong>相对风险</strong>（relative risk）或按分位数分层。位于评分分布前 10% 的个体，其患病风险可能比后 10% 高数倍。这种分层方式便于与临床决策对接，但必须清楚它的含义：分位数是<strong>在参考群体中的位置</strong>，而不是绝对风险。</p>
+<p>绝对风险的换算还需要其他信息。疾病的风险随年龄、性别、家族史、生活方式与环境暴露而变化。评分只是其中一个因素，它的临床价值取决于它能在多大程度上改变风险估计。</p>
+</section>
+<section id="sec-12-10-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-3">效应量的解释</h3>
+<p>单个 SNP 的效应量通常很小。以一个二分类性状为例，某个 SNP 的三种基因型可能有这样的比值比：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>基因型</th>
+<th>比值比（95% CI）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(GG\)</span></td>
+<td>1（参照）</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(CG\)</span></td>
+<td>1.47（1.18–1.83）</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(CC\)</span></td>
+<td>1.91（1.52–2.40）</td>
+</tr>
+</tbody>
+</table>
+<p>以 <span class="math inline">\(GG\)</span> 为参照，<span class="math inline">\(CG\)</span> 的比值比约为 1.47，<span class="math inline">\(CC\)</span> 约为 1.91。这就是单个常见变异的典型效应量：真实存在，方向确定，但幅度不大。</p>
+<p>多基因评分的价值正来自这里。单个变异的效应太小，无法据此对个体做任何判断；但成千上万个变异的效应可以累加，累积效应足以区分风险差异很大的个体。<strong>多基因评分的预测能力，来自效应的累加，而不是单个变异的强度。</strong></p>
+</section>
+<section id="sec-12-10-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-4">训练样本与过拟合</h3>
+<p>评分的效果高度依赖构造方式。<strong>过拟合</strong>是主要风险：如果用发现效应的同一批数据来评估评分，评分会显得比实际更准确。正确做法是使用独立的验证样本，或者用交叉验证。</p>
+<p><strong>独立样本</strong>的另一个作用是估计效应量。GWAS 的效应估计存在赢家诅咒——在发现样本中显著而被选入的位点，效应被高估；用独立样本重新估计可以纠正这一点。</p>
+<p><strong>连锁不平衡的处理</strong>同样关键。相邻 SNP 高度相关，如果直接按 <span class="math inline">\(\hat\beta_s\)</span> 相加，会重复计算同一信号。常见做法是先做 <strong>clumping</strong>（保留每组相关 SNP 中最显著的一个），再按一定的 <span class="math inline">\(p\)</span> 值阈值或贝叶斯收缩方法确定权重。不同方法得到的评分可能相差很大，因此报告评分时必须说明构造方式。</p>
+</section>
+<section id="sec-12-10-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-5">可迁移性与祖源差异</h3>
+<p>多基因评分的一个严重局限是<strong>可迁移性</strong>（portability）。用某一祖源群体训练的评分，在另一祖源群体中的预测能力会显著下降。</p>
+<p>原因是多重的。不同祖源群体的等位基因频率不同，LD 结构不同，效应量也可能因基因—基因与基因—环境互作而不同。欧洲祖源群体在 GWAS 样本中长期占绝对优势，因此现有评分在非欧洲祖源群体中的表现普遍较差。</p>
+<p>这一点不仅是技术问题，也是公平问题：遗传风险预测工具如果在某些群体中系统性失效，就会在临床应用中造成不平等。扩大样本的多样性、改进跨祖源的预测方法，是当前统计遗传学的重要方向。</p>
+</section>
+<section id="sec-12-10-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-10-6">身高的预测精度</h3>
+<p>身高是评估多基因预测能力的理想性状：它测量准确、遗传率高、样本量巨大。</p>
+<p>对约 500 万人的分析中，约 1.2 万个独立位点覆盖了约 20% 的基因组。在欧洲祖源群体中，全基因组显著位点解释了身高表型方差的约 40%–45%，而在其他祖源群体中只有约 10%–20%。</p>
+<p>预测精度同样呈现祖源差异：欧洲祖源群体的预测相关系数达到 0.4–0.45，南亚、东亚与拉丁美洲祖源群体约为 0.2，非洲祖源群体只有 0.11–0.15。</p>
+<p>这组数字有两个含义。第一，多基因预测对身高的精度已经接近”父母身高”所能提供的预测能力。第二，预测精度的祖源差异说明当前的评分携带了大量群体特异的信息，而不只是”基因如何影响身高”的普适规律。</p>
+</section>
+</section>
+<section id="sec-12-11" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-11">遗传结构的新图景</h2>
+<section id="sec-12-11-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-1">缺失的遗传力</h3>
+<p>GWAS 早期的一个尴尬事实是：找到的位点能解释的方差，远小于双生子研究给出的遗传率。这个缺口称为<strong>缺失的遗传力</strong>（missing heritability）。</p>
+<p>早期 GWAS 的典型数字如下：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>性状</th>
+<th>2008 年前发现的位点数</th>
+<th>解释的表型方差比例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>年龄相关性黄斑变性</td>
+<td>5</td>
+<td>50%</td>
+</tr>
+<tr class="even">
+<td>克罗恩病</td>
+<td>32</td>
+<td>20%</td>
+</tr>
+<tr class="odd">
+<td>2 型糖尿病</td>
+<td>18</td>
+<td>6%</td>
+</tr>
+<tr class="even">
+<td>HDL 胆固醇</td>
+<td>7</td>
+<td>5%</td>
+</tr>
+<tr class="odd">
+<td>身高</td>
+<td>40</td>
+<td>5%</td>
+</tr>
+</tbody>
+</table>
+<p>黄斑变性是个例外：少数效应很大的位点解释了大部分方差。其余性状的缺口都很明显——身高的遗传率约 0.8，但 GWAS 只解释了 5%。</p>
+</section>
+<section id="sec-12-11-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-2">缺失遗传力的可能来源</h3>
+<p>对缺口的解释有过多种假说，每一种都指向一个方向。</p>
+<p><strong>双生子研究系统性地高估遗传率。</strong> 同卵双生子可能被更一致地对待，共享环境在两类双生子中并不相等，使遗传率被高估。</p>
+<p><strong>大量效应微小的常见变异。</strong> 许多常见变异确实有影响，但单个效应太弱，低于检测阈值。这是多基因模型的直接推论。</p>
+<p><strong>效应相对较大的稀有变异。</strong> 稀有等位基因可以有很大的效应，但携带者太少，GWAS 无法检出。全基因组测序与基于基因的负荷检验（burden test）正是为了捕捉这类变异。</p>
+<p><strong>结构变异。</strong> 缺失、重复、倒位与拷贝数变异可能贡献可观的遗传方差，但 SNP 芯片对它们的覆盖很有限。</p>
+<p><strong>基因—基因与基因—环境互作。</strong> 互作效应在加性模型中被归入残差。理论上互作可以贡献大量方差，但检出互作需要极大的样本量。</p>
+<p><strong>表观遗传与微生物组等其他来源。</strong> 这些因素可能贡献可遗传的变异，但不体现在 DNA 序列上。</p>
+</section>
+<section id="sec-12-11-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-3">多基因模型</h3>
+<p><strong>多基因模型</strong>（polygenic model）认为：性状由许多基因座共同影响，其中少数位点效应较大、可以被检出，其余位点效应微小、低于检测阈值。这个模型与无穷小模型一脉相承。</p>
+<p>支持它的证据来自一个朴素的观察：随着样本量增大，检出的位点数持续增加，能解释的方差也随之增加。身高的例子最为直观——从 2008 年的 20 个位点、解释 5% 方差，到 2022 年的约 1.2 万个位点、解释几乎全部遗传方差。缺口随样本量增大而缩小，说明相当一部分”缺失”其实是”没检出”。</p>
+<p>多基因模型的推论是：没有”主效基因”的性状，其遗传结构是连续谱——从效应很大的位点到效应极小的位点，中间没有明确的分界。GWAS 的显著性阈值只是人为划的一条线。</p>
+</section>
+<section id="sec-12-11-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-4">全基因模型</h3>
+<p>2017 年提出的<strong>全基因模型</strong>（omnigenic model）进一步推进了这个图景。它不否认多基因模型，但指出”大量基因都影响性状”这一说法需要更精确的表述。</p>
+<p>模型区分两类基因。<strong>核心基因</strong>（core gene）直接参与相关生物学过程，对目标性状有较直接的影响。<strong>外围基因</strong>（peripheral gene）不直接参与这些过程，但通过基因调控网络影响核心基因的表达，进而间接影响性状。</p>
+<p>关键在于数量对比：核心基因很少，外围基因很多——后者基本上就是基因组中所有在相关细胞类型中表达的基因。</p>
+</section>
+<section id="sec-12-11-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-5">核心基因与外围基因</h3>
+<p>全基因模型的第一个推论是：<strong>GWAS 命中的基因大多不是核心基因</strong>。</p>
+<p>这是因为外围基因数量太多，即使每个外围基因的效应都很小，加总起来仍然贡献了大部分遗传方差。单个外围基因的效应虽然微弱，但因为数量巨大，它们合计解释的方差可能超过核心基因。</p>
+<p>第二个推论是：典型的外围变异对遗传力的贡献很小，但因为数量太多，它们承担了大部分遗传力。这解释了为什么 GWAS 的命中位点常常落在与性状没有明显生物学关系的基因上。</p>
+<p>第三个推论是：少数外围基因会同时调控多个核心基因，且方向一致，因此它们的效应会累加到足以在 GWAS 中显著。这类外围基因会成为相对较强的命中位点。</p>
+</section>
+<section id="sec-12-11-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-6">调控网络与 trans 效应</h3>
+<p>2019 年的一项研究为全基因模型提供了更具体的证据。研究者考察了外围基因的调控变异与核心基因表达之间的关系，发现：大多数外围基因的<strong>顺式</strong>调控变异，同时也是核心基因的微弱<strong>反式</strong>表达数量性状位点（trans-eQTL），而且效应方向因核心基因而异。</p>
+<p>顺式与反式的区分在这里变得重要。<strong>顺式</strong>（cis）调控指变异与靶基因在同一染色体上、距离很近（通常在 1 Mb 以内），调控元件与靶基因在同一 DNA 分子上。<strong>反式</strong>（trans）调控指变异与靶基因相距很远或位于不同染色体上，调控通过可扩散的分子（转录因子、RNA 等）实现。</p>
+<p>反式效应天然比顺式效应弱得多——一个转录因子要同时影响成百上千个基因，每个基因受到的影响就必然很小。这正是全基因模型中”外围变异效应微小但数量巨大”的机制来源。</p>
+</section>
+<section id="sec-12-11-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-11-7">全基因模型的含义</h3>
+<p>全基因模型把基因调控网络推到了中心位置：如果绝大多数遗传力来自大量微小的反式调控效应，那么理解复杂性状的关键就不是”找到核心基因”，而是”弄清楚基因调控网络的结构”。</p>
+<p>这对后续研究提出了具体要求。需要知道哪些转录因子调控哪些基因，调控的强度与方向如何，调控关系在什么细胞类型中成立。这些信息无法从 GWAS 本身得到，只能来自分子表型测量与扰动实验。</p>
+</section>
+</section>
+<section id="sec-12-12" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-12">分子表型与分子数量性状位点</h2>
+<section id="sec-12-12-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-12-1">分子表型作为中间表型</h3>
+<p>GWAS 的一个根本困难是：它把”基因”与”表型”直接连起来，中间跳过了一整个生物学过程。变异影响的是基因表达、蛋白质丰度、代谢物浓度这些<strong>分子表型</strong>（molecular phenotype），这些分子表型再影响细胞功能、组织功能，最终影响个体层面的性状。</p>
+<p>分子表型因此被视为<strong>中间表型</strong>（intermediate phenotype，也称 endophenotype）。它的价值在于把”变异到性状”这个长链条切成更容易处理的短链条：先找影响分子表型的变异，再看这些变异是否影响复杂性状。</p>
+</section>
+<section id="sec-12-12-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-12-2">分子数量性状位点</h3>
+<p>影响分子表型的遗传变异称为<strong>分子数量性状位点</strong>（molecular quantitative trait locus，molQTL）。按所影响的分子表型不同，有以下几类：</p>
+<ul>
+<li><strong>表达数量性状位点</strong>（expression QTL，eQTL）：影响基因表达量。</li>
+<li><strong>剪接数量性状位点</strong>（splicing QTL，sQTL）：影响转录本的剪接形式。</li>
+<li><strong>染色质可及性数量性状位点</strong>（chromatin accessibility QTL，caQTL）：影响染色质开放程度。</li>
+<li><strong>蛋白质数量性状位点</strong>（protein QTL，pQTL）：影响蛋白质丰度。</li>
+<li><strong>甲基化数量性状位点</strong>（methylation QTL，meQTL）：影响 DNA 甲基化水平。</li>
+<li><strong>代谢物数量性状位点</strong>（metabolite QTL，mQTL）：影响代谢物浓度。</li>
+</ul>
+<p>eQTL 研究起步最早、积累最多。GTEx 项目在数十种人类组织中系统鉴定了 eQTL，提供了”哪个基因在哪个组织中受哪些变异调控”的基础图谱。</p>
+</section>
+<section id="sec-12-12-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-12-3">顺式与反式</h3>
+<p>molQTL 按变异与靶基因的相对位置分为顺式与反式两类。</p>
+<p>顺式 molQTL 通常效应较强、容易检出，因为调控元件与靶基因在同一 DNA 分子上，局部序列变异直接影响转录效率。这类位点常被用来定位<strong>因果基因</strong>：如果一个 SNP 既是某基因的顺式 eQTL，又与复杂性状相关，那么这个基因就是该性状的候选因果基因。</p>
+<p>反式 molQTL 效应弱、检出功效低，但它揭示了调控网络的结构。一个转录因子的编码变异可能同时影响成百上千个靶基因的表达，这些靶基因散布在整个基因组上。反式效应在样本量足够大时才能系统检出。</p>
+</section>
+<section id="sec-12-12-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-12-4">分子表型的优势</h3>
+<p>分子表型相对复杂性状有三个明显优势。</p>
+<p><strong>效应量更大。</strong> 一个 SNP 对某个基因表达量的影响可以达到 10%–50%，而它对身高或疾病风险的影响通常不到 1%。效应量大意味着检出所需的样本量小得多。</p>
+<p><strong>生物学解释更直接。</strong> “这个变异使某个基因的表达量升高 20%”比”这个变异使患病风险升高 3%“更接近机制。</p>
+<p><strong>测量更客观。</strong> 分子表型可以用测序与质谱定量，不依赖临床诊断或问卷，测量误差更小。</p>
+</section>
+<section id="sec-12-12-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-12-5">分子 QTL 的局限</h3>
+<p>分子 QTL 也有自身的困难。</p>
+<p><strong>组织与细胞类型特异性。</strong> 一个 eQTL 可能只在特定组织或特定细胞类型中存在。如果在错误的组织中测量，就检测不到。第八章讨论的调控元件的组织特异性在这里变成了实验设计的约束。</p>
+<p><strong>细胞类型组成的混杂。</strong> 组织样本是多种细胞类型的混合物。如果一个 eQTL 实际上影响的是某种细胞类型的比例，它在组织水平上会表现为”影响很多基因的表达”，看起来像反式效应，实际是细胞组成的变化。</p>
+<p><strong>反式效应的功效不足。</strong> 反式效应弱、目标多、检验次数巨大，需要极大的样本量才能系统检出。</p>
+<p><strong>方向不一定一致。</strong> 一个基因的表达量升高可能使性状值升高，也可能使它降低，取决于该基因的功能。因此”eQTL 方向”不能直接推导出”性状方向”，需要额外的因果推断。</p>
+</section>
+</section>
+<section id="sec-12-13" class="level2">
+<h2 class="anchored" data-anchor-id="sec-12-13">从关联到机制：性状因果模型</h2>
+<section id="sec-12-13-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-1">GWAS 说明了什么</h3>
+<p>GWAS 能做到的，是识别变异或基因对性状的<strong>因果效应</strong>：因为基因型在受精时随机分配，不受后天因素影响，所以基因型与性状之间的关联可以解释为基因型对性状的因果效应。</p>
+<p>GWAS 做不到的，是说明<strong>每个基因如何起作用、为什么重要</strong>。一个位点与疾病相关，我们仍然不知道：它影响的是哪个基因、影响的是哪种细胞类型、通过什么分子通路起作用、是否可以作为药物靶点。</p>
+<p>这个差距不是样本量能弥补的。样本量再大，GWAS 得到的仍然只是”变异—性状”这一层的关系。要跨越它，必须把中间层的信息补上。</p>
+</section>
+<section id="sec-12-13-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-2">信息流的层次</h3>
+<p>从遗传变异到个体表型，信息大致按以下层次流动：</p>
+<p><span class="math display">\[\text{变异}\;\longrightarrow\;\text{因果基因}\;\longrightarrow\;\text{分子效应（基因程序）}\;\longrightarrow\;\text{细胞与组织}\;\longrightarrow\;\text{个体表型}\]</span></p>
+<p>每一层都有自己的一批基因在起作用。变异主要影响因果基因；因果基因通过转录调控影响下游的<strong>基因程序</strong>（gene program，即一组协同调控的基因）；基因程序决定细胞的状态；细胞状态决定组织功能；组织功能决定个体层面的表型与临床诊断。</p>
+<p><strong>性状因果模型</strong>（trait causal model，CTM）的目标是把这个链条建成一个形式化的模型：它应该同时是<strong>机制的</strong>（包含具体的基因、程序、细胞类型）、<strong>因果的</strong>（能区分因果与相关）和<strong>可预测的</strong>（能预测干预的后果）。</p>
+</section>
+<section id="sec-12-13-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-3">三类数据</h3>
+<p>建成这样一个模型需要三类数据，它们各有强项与局限。</p>
+<p><strong>全基因组关联研究。</strong> 强项是能给出从变异到性状的因果链——顺式 eQTL 与性状关联的结合尤其有力。局限在于：发现存在<strong>选择偏向</strong>（效应大的位点更容易被发现），以及对反式效应的统计功效有限。</p>
+<p><strong>扰动实验。</strong> Perturb-seq 等技术用 CRISPR 逐个敲低或敲除基因，再单细胞测序读取全转录组反应，能直接给出<strong>基因对基因的调控连接</strong>，包括顺式与反式效应。局限在于：直接效应与间接效应难以区分，可及的细胞类型有限，实验规模与样本量都较小。</p>
+<p><strong>观测组学。</strong> 单细胞与空间组学能给出跨细胞类型的分子表型，以及与临床表型相关的组织变化。局限在于：观测数据本身无法区分因果与结果。</p>
+<p>三类数据是互补的。关联研究提供”哪些基因重要”，扰动实验提供”基因之间如何连接”，观测组学提供”在什么细胞类型与什么状态下发生”。</p>
+</section>
+<section id="sec-12-13-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-4">从关联到因果推断</h3>
+<p>在三类数据之间建立因果关系，还需要方法上的支持。</p>
+<p><strong>孟德尔随机化</strong>（Mendelian randomization）是一个经典工具。它的逻辑是：把影响暴露（如 LDL 胆固醇水平）的遗传变异作为工具变量，考察这些变异是否同时影响结局（如冠心病风险）。由于基因型在受精时随机分配，工具变量与混杂因素独立，因此关联可以解释为暴露对结局的因果效应。</p>
+<p>孟德尔随机化能回答”这个暴露是否因果性地影响这个结局”，但不能回答”通过什么机制”。它与 GWAS 一样停留在关联层面，只是把关联的方向说得更确定。</p>
+<p><strong>因果图</strong>（causal graph）提供了更一般的框架。把基因、调控连接、基因程序与性状放进一个有向无环图，箭头表示因果方向，问题就变成：给定数据与图结构，哪些箭头可以被识别。</p>
+</section>
+<section id="sec-12-13-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-5">一个具体的例子</h3>
+<p>把三类数据结合起来的具体做法，可以用一个近期的工作来说明。</p>
+<p>研究者利用<strong>功能缺失负荷检验</strong>（loss-of-function burden test）得到基因对性状效应的定量估计——携带某个基因功能缺失等位基因的个体，其性状值平均变化多少。同时利用 Perturb-seq 在相关细胞类型中测得基因之间的调控连接。</p>
+<p>把两类数据放进同一个因果图，就能回答这样的问题：某个基因对性状的效应，有多少是通过它对某个基因程序的调控实现的，有多少是直接效应。研究者以共同调控三种血液性状的基因调控层级为例，构造了一个这样的因果图。</p>
+<p>这个例子的意义在于：它把”基因如何影响性状”从定性描述变成了可计算的模型。模型的输出不是”这些基因与这个性状相关”，而是”这些基因通过这些调控连接影响这些程序，进而影响这个性状”。</p>
+</section>
+<section id="sec-12-13-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-12-13-6">展望</h3>
+<p>数量性状遗传学在半个多世纪里完成了一次转向：从”变异有多少可遗传”到”变异由哪些位点造成”，再从”哪些位点与性状相关”到”这些位点通过什么机制起作用”。</p>
+<p>每一次转向都伴随着工具的升级。方差分解依赖的是谱系与统计，QTL 作图依赖的是分子标记，GWAS 依赖的是高通量分型与大规模样本，而从关联走向机制则依赖单细胞技术、基因编辑与因果推断方法。</p>
+<p>在这条链条上，遗传率始终是一个有用的量，但它能回答的问题有明确边界。它能告诉我们性状是否有可遗传的基础、能预测选择反应的大小、能估计多基因评分的上限。但它不能告诉我们基因是什么、如何起作用，也不能预测干预的效果。</p>
+</section>
+</section>
+<section id="本章小结" class="level2">
+<h2 class="anchored" data-anchor-id="本章小结">本章小结</h2>
+<p>数量性状指表型值可以在连续区间上取值的性状，群体中通常近似正态分布。质量性状与数量性状的差别在表型分布层面，不在遗传机制层面：数量性状同样由基因座控制，只是单个位点的效应小到无法从表型分布中分辨。阈值性状是连续易感性被阈值截断后的表现，可以借用数量遗传学的工具。</p>
+<p>连续变异与孟德尔遗传的调和来自 Fisher 的无穷小模型。若性状由许多效应微小、作用可加的位点控制，位点间的分离仍然服从孟德尔规律，而它们的加和在表型层面趋于正态分布。Galton 观察到的亲子相关与回归平均，都可以由这个模型解释：子女从父母那里各取一个单倍体基因组重组而成，加性遗传值只继承一半，另一半来自孟德尔抽样，因此预测值向群体均值收缩。</p>
+<p>表型方差可以分解为基因型方差与环境方差，前提是两者独立。基因型—环境相关使表型方差大于两者之和，基因型—环境交互则表明基因型的效应依赖环境。蓍草的移植实验说明，同一个基因型在不同环境下表现不同，“高海拔基因型”不是”矮”的基因型，而是”在高海拔环境下矮”的基因型。</p>
+<p>遗传率是表型方差中可归因于遗传变异的比例。广义遗传率用基因型方差，狭义遗传率用加性遗传方差。遗传的是重组后的单倍体基因组而不是二倍体基因型，因此显性偏离与上位性偏离难以稳定传递，狭义遗传率才是与传递有关的量。遗传率是群体统计量，不是个体的遗传决定度，也不能用于比较群体之间的差异；它依赖群体构成与环境，不是常数。</p>
+<p>估计遗传率的方法都建立在亲缘关系上。单亲回归的斜率是 <span class="math inline">\(h^2/2\)</span>，中亲值回归的斜率是 <span class="math inline">\(h^2\)</span>；家系与动物模型利用全部谱系信息；双生子研究利用同卵与异卵双生子的组内相关差异；基因组亲缘矩阵则从 SNP 直接估计实际亲缘系数。所有方法都依赖随机交配、无共享环境、无基因型—环境互作等假设，任何一条被破坏都会带来偏差。</p>
+<p>选择差是被选亲本均值与群体均值之差，选择反应是下一代均值与亲代均值之差，育种者方程 <span class="math inline">\(R=h^2S\)</span> 把两者联系起来。选择多代后加性方差被消耗，Bulmer 效应进一步降低加性方差，遗传相关还会带来非预期的连带变化。自然群体中的选择遵循同一个方程，加拉帕戈斯地雀的长期监测验证了这一点。</p>
+<p>数量性状位点指影响数量性状的基因座。作图借助分子标记与表型值的统计关联，粗定位只能得到一个区段，精细定位需要构建近等基因系增加重组事件。区间作图在标记区间内逐点计算 LOD 值，同时给出加性效应与显性效应的估计。fw2.2 的克隆说明，QTL 不是”效果不明显的基因”，而是”表型效应是数量性的基因”。</p>
+<p>连锁不平衡度量两个位点的单倍型频率偏离随机组合预期的程度，<span class="math inline">\(D=x_{AB}-p_Ap_B\)</span>。<span class="math inline">\(D'\)</span> 描述是否发生过重组，<span class="math inline">\(r^2\)</span> 描述一个位点能在多大程度上代理另一个位点。<span class="math inline">\(D\)</span> 每代按 <span class="math inline">\((1-c)\)</span> 衰减，衰减速度取决于重组率、距离与时间。人类基因组中的 LD 呈区块结构，区块内 SNP 高度相关，这既让标签 SNP 覆盖全基因组成为可能，也使因果变异难以从搭车变异中分辨出来。</p>
+<p>全基因组关联研究利用群体中积累的历史重组定位性状位点。病例—对照设计通过列联表与卡方检验比较等位基因频率，比值比度量关联强度。多重检验校正把显著性阈值降到基因组水平，曼哈顿图与 QQ 图是结果的标准呈现。群体结构是主要的混杂因素，主成分校正与混合模型用来处理它。现代 GWAS 用统一的线性模型同时控制混杂、估计效应量与建模多基因背景。</p>
+<p>多基因风险评分把成千上万个 SNP 的效应按权重相加，得到个体层面的预测。评分的预测能力来自效应的累加，而不是单个变异的强度。构造评分时必须避免过拟合、正确处理连锁不平衡，并用独立样本评估。评分的可迁移性存在显著的祖源差异，这既是统计问题也是公平问题。</p>
+<p>早期 GWAS 找到的位点解释的方差远低于遗传率，这称为缺失的遗传力。可能的来源包括双生子研究的高估、大量效应微小的常见变异、效应较大的稀有变异、结构变异以及基因—基因与基因—环境互作。多基因模型认为随着样本量增大缺口会缩小，身高的数据支持这一点。全基因模型进一步区分核心基因与外围基因，指出绝大多数遗传力来自大量微弱的反式调控效应，少数外围基因因协调调控多个核心基因而成为较强的 GWAS 命中。</p>
+<p>分子表型把”变异到性状”的长链条切成短链条。表达、剪接、染色质可及性、蛋白质、甲基化与代谢物都可以作为分子表型，对应的 molQTL 按变异与靶基因的相对位置分为顺式与反式。分子表型的效应量通常比复杂性状大得多，解释更直接，测量更客观；但受组织与细胞类型特异性、细胞类型组成混杂与反式效应功效不足的限制。</p>
+<p>GWAS 能识别变异对性状的因果效应，但不能说明基因如何起作用。性状因果模型的目标是建立从变异、因果基因、基因程序、细胞与组织到个体表型的形式化模型，使它同时是机制的、因果的与可预测的。全基因组关联研究、扰动实验与观测组学三类数据各有强项与局限，把它们放进同一个因果图，才能把”基因与性状相关”推进到”基因通过什么机制影响性状”。孟德尔随机化与因果图是这一过程中的推断工具。</p>
+</section>
+<section id="思考题" class="level2">
+<h2 class="anchored" data-anchor-id="思考题">思考题</h2>
+<ol type="1">
+<li><p>某个性状在群体中呈双峰分布。请说明这组数据能推出什么、不能推出什么，以及要判断它是”少数几个大效应位点”还是”环境异质性造成的混合”需要什么额外信息。</p></li>
+<li><p>阈值性状表面上只有两种类别。请说明为什么它仍然可以纳入数量遗传学的框架，以及把疾病当作阈值性状处理会带来哪些额外的推断困难。</p></li>
+<li><p>Galton 观察到高个子父母的子女平均比父母矮一些。请说明这个现象为什么不意味着遗传不稳定，并说明回归的幅度由什么决定。</p></li>
+<li><p>假设某个性状的遗传率接近 1，中亲值回归的斜率也接近 1。请说明此时亲子相关为什么仍然不会等于 1，以及这个差距来自哪里。</p></li>
+<li><p>无穷小模型假设有无穷多个位点。请说明这个假设在真实基因组中并不成立，为什么它给出的结论仍然有用，以及在什么情况下它会明显失效。</p></li>
+<li><p>加性效应不是一个基因的属性。请用”平均效应依赖等位基因频率”这一点说明：同一个等位基因在两个群体中的加性效应为什么可以不同。</p></li>
+<li><p>两个群体的平均身高相差 10 厘米，两个群体内部的身高遗传率都是 0.8。请说明这组数据能推出什么、不能推出什么，以及要判断差异的来源需要什么证据。</p></li>
+<li><p>某性状的遗传率为 0.9。研究者的结论是”这个性状 90% 由基因决定，无法通过环境改变”。请指出这个结论中的三处错误，并各说明理由。</p></li>
+<li><p>某研究者用单亲回归估计遗传率，得到斜率 0.35。请说明这个数值对应多高的遗传率，以及如果他用的是中亲值回归，同样的数据会给出什么结果。</p></li>
+<li><p>亲子回归的斜率等于 <span class="math inline">\(h^2\)</span> 依赖随机交配与无共享环境。请分别说明这两条假设被破坏时斜率会向哪个方向偏离，以及为什么。</p></li>
+<li><p>为什么用双生子估计遗传率必须假设同卵与异卵双生子的共享环境相同？请说明如果同卵双生子被更一致地对待，遗传率的估计会怎样偏离。</p></li>
+<li><p>基因组亲缘矩阵估计的遗传率与谱系估计的遗传率在原理上有什么差别？请说明为什么前者在某些情况下能给出更准确的估计。</p></li>
+<li><p>育种者方程 <span class="math inline">\(R=h^2S\)</span> 预测了下一代的选择反应。请说明为什么连续选择多代后实际的选择反应会逐渐小于方程的预测。</p></li>
+<li><p>某性状的选择差为 2 个标准差，遗传率为 0.4。请说明下一代的均值会移动多少，以及这个移动量中”消失”的部分去了哪里。</p></li>
+<li><p>粗定位得到的 QTL 区段为什么不能直接认定其中的某个基因是因果基因？请说明精细定位如何缩小范围，以及近等基因系在其中起什么作用。</p></li>
+<li><p>区间作图的 LOD 值比较的是两个模型。请说明这两个模型分别是什么，以及为什么 LOD 值高不一定意味着 QTL 的效应大。</p></li>
+<li><p>连锁平衡与连锁是一回事吗？请说明两者的区别，并举出一个”两个位点不连锁但处于连锁平衡”的例子。</p></li>
+<li><p><span class="math inline">\(D'\)</span> 与 <span class="math inline">\(r^2\)</span> 都度量连锁不平衡，但性质不同。请说明在什么场合应该用 <span class="math inline">\(D'\)</span>、在什么场合应该用 <span class="math inline">\(r^2\)</span>，并解释为什么 <span class="math inline">\(r^2\)</span> 对关联作图更有参考价值。</p></li>
+<li><p>为什么一个 SNP 与因果变异之间存在连锁不平衡，就能使这个 SNP 在 GWAS 中显著？请说明这既是关联作图的基础，也带来了什么困难。</p></li>
+<li><p>LD 随世代衰减。请说明衰减的速度由哪些因素决定，以及为什么人类基因组中的 LD 呈现区块结构。</p></li>
+<li><p>某研究在病例与对照中发现某个 SNP 的等位基因频率相差 3 个百分点，<span class="math inline">\(p\)</span> 值显著。请说明这个结果是否一定反映因果关系，以及需要哪些信息才能进一步判断。</p></li>
+<li><p>多重检验校正为什么是 GWAS 的必要步骤？请说明如果不校正会得到什么结果，以及 Bonferroni 校正与 FDR 在控制目标上有什么不同。</p></li>
+<li><p>群体结构会制造假阳性。请说明这个机制，并解释为什么主成分校正能缓解这个问题，以及控制不足与控制过度分别会带来什么后果。</p></li>
+<li><p>多基因风险评分在群体中近似正态分布。请说明这个分布形状的来源，以及为什么评分必须用独立样本评估。</p></li>
+<li><p>用欧洲祖源群体训练的多基因评分在其他祖源群体中预测能力显著下降。请列出至少三条原因，并说明这个问题的解决方案应该从哪些方向入手。</p></li>
+<li><p>缺失的遗传力有多种可能来源。请说明”大量效应微小的常见变异”这一解释与”双生子研究高估”这一解释在证据要求上有什么不同。</p></li>
+<li><p>全基因模型区分核心基因与外围基因。请说明为什么 GWAS 命中的基因大多不是核心基因，以及这个结论对后续的实验设计有什么要求。</p></li>
+<li><p>顺式 eQTL 通常比反式 eQTL 强得多。请从调控的分子机制说明这个差别，并解释为什么反式效应在”全基因模型”中反而更重要。</p></li>
+<li><p>用组织样本做 eQTL 分析时，细胞类型组成的差异会带来什么问题？请说明它为什么会使某些结果看起来像反式效应，以及如何检验这一点。</p></li>
+<li><p>GWAS 能识别变异对性状的因果效应，但不能说明基因如何起作用。请说明”基因型在受精时随机分配”这一性质为什么支持因果推断，以及这个推断的适用范围在哪里。</p></li>
+<li><p>性状因果模型要求同时是机制的、因果的与可预测的。请说明这三项要求各自排除了什么，以及为什么仅有其中一项不够。</p></li>
+<li><p>全基因组关联研究、扰动实验与观测组学三类数据在因果推断上各有强项与局限。请说明为什么三者需要放进同一个框架，以及只用其中一类会遗漏什么。</p></li>
+</ol>
+</section>
+<section id="参考文献" class="level2">
+<h2 class="anchored" data-anchor-id="参考文献">参考文献</h2>
+<ol type="1">
+<li>Goldberg M L, Fischer J, Hood L, Hartwell D. <em>Genetics: From Genes to Genomes</em>. 7th ed.&nbsp;New York: McGraw Hill, 2021. 第 24、25 章.</li>
+<li>Griffiths A J F, Doebley J, Peichel C, Wassarman D A. <em>Introduction to Genetic Analysis</em>. 12th ed.&nbsp;New York: W. H. Freeman, 2020. 第 18–20 章.</li>
+<li>Falconer D S, Mackay T F C. <em>Introduction to Quantitative Genetics</em>. 4th ed.&nbsp;Harlow: Longman, 1996.</li>
+<li>Lynch M, Walsh B. <em>Genetics and Analysis of Quantitative Traits</em>. Sunderland: Sinauer, 1998.</li>
+<li>Bulmer M G. <em>The Mathematical Theory of Quantitative Genetics</em>. Oxford: Clarendon Press, 1980.</li>
+<li>Galton F. Regression towards mediocrity in hereditary stature. <em>Journal of the Anthropological Institute of Great Britain and Ireland</em>, 1886, 15: 246–263.</li>
+<li>Galton F. <em>Natural Inheritance</em>. London: Macmillan, 1889.</li>
+<li>Pearson K. Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia. <em>Philosophical Transactions of the Royal Society of London A</em>, 1896, 187: 253–318.</li>
+<li>Fisher R A. The correlation between relatives on the supposition of Mendelian inheritance. <em>Transactions of the Royal Society of Edinburgh</em>, 1918, 52(2): 399–433.</li>
+<li>Fisher R A. <em>The Genetical Theory of Natural Selection</em>. Oxford: Clarendon Press, 1930.</li>
+<li>Falconer D S. The inheritance of liability to certain diseases, estimated from the incidence among relatives. <em>Annals of Human Genetics</em>, 1965, 29(1): 51–76.</li>
+<li>Bulmer M G. The effect of selection on genetic variability. <em>The American Naturalist</em>, 1971, 105(943): 201–211.</li>
+<li>Clausen J, Keck D D, Hiesey W M. <em>Experimental Studies on the Nature of Species. I. Effects of Varied Environments on Western North American Plants</em>. Carnegie Institution of Washington Publication 520. Washington: Carnegie Institution of Washington, 1940.</li>
+<li>Walsh B, Morrissey M B. Evolutionary quantitative genetics. In: <em>Handbook of Statistical Genomics</em>. 4th ed.&nbsp;Hoboken: Wiley, 2019: 421–455.</li>
+<li>Visscher P M, Hill W G, Wray N R. Heritability in the genomics era—concepts and misconceptions. <em>Nature Reviews Genetics</em>, 2008, 9(4): 255–266.</li>
+<li>Plomin R, DeFries J C, Loehlin J C. Genotype-environment interaction and correlation in the analysis of human behavior. <em>Psychological Bulletin</em>, 1977, 84(2): 309–322.</li>
+<li>Neale M C, Cardon L R. <em>Methodology for Genetic Studies of Twins and Families</em>. Dordrecht: Kluwer Academic Publishers, 1992.</li>
+<li>Boomsma D, Busjahn A, Peltonen L. Classical twin studies and beyond. <em>Nature Reviews Genetics</em>, 2002, 3(11): 872–882.</li>
+<li>Polderman T J C, Benyamin B, de Leeuw C A, et al.&nbsp;Meta-analysis of the heritability of human traits based on fifty years of twin studies. <em>Nature Genetics</em>, 2015, 47(7): 702–709.</li>
+<li>Silventoinen K, Sammalisto S, Perola M, et al.&nbsp;Heritability of adult body height: a comparative study of twin cohorts in eight countries. <em>Twin Research</em>, 2003, 6(5): 399–408.</li>
+<li>Visscher P M, Medland S E, Ferreira M A R, et al.&nbsp;Assumption-free estimation of heritability from genome-wide identity-by-descent sharing between full siblings. <em>PLoS Genetics</em>, 2006, 2(3): e41.</li>
+<li>Yang J, Benyamin B, McEvoy B P, et al.&nbsp;Common SNPs explain a large proportion of the heritability for human height. <em>Nature Genetics</em>, 2010, 42(7): 565–569.</li>
+<li>Yang J, Lee S H, Goddard M E, Visscher P M. GCTA: a tool for genome-wide complex trait analysis. <em>American Journal of Human Genetics</em>, 2011, 88(1): 76–82.</li>
+<li>Yang J, Manolio T A, Pasquale L R, et al.&nbsp;Genome partitioning of genetic variation for complex traits using common SNPs. <em>Nature Genetics</em>, 2011, 43(6): 519–525.</li>
+<li>Weedon M N, Lango H, Lindgren C M, et al.&nbsp;Genome-wide association analysis identifies 20 loci that influence adult height. <em>Nature Genetics</em>, 2008, 40(5): 575–583.</li>
+<li>Wood A R, Esko T, Yang J, et al.&nbsp;Defining the role of common variation in the genomic and biological architecture of human height. <em>Nature Genetics</em>, 2014, 46(11): 1173–1189.</li>
+<li>Yengo L, Vedantam S, Marouli E, et al.&nbsp;A saturated map of common genetic variants associated with human height. <em>Nature</em>, 2022, 610(7933): 704–712.</li>
+<li>Boag P T, Grant P R. Intense natural selection in a population of Darwin’s finches (Geospizinae) in the Galápagos. <em>Science</em>, 1981, 214(4516): 82–85.</li>
+<li>Price T D, Grant P R, Gibbs H L, Boag P T. Recurrent patterns of natural selection in a population of Darwin’s finches. <em>Nature</em>, 1984, 309(5971): 787–789.</li>
+<li>Grant P R, Grant B R. Unpredictable evolution in a 30-year study of Darwin’s finches. <em>Science</em>, 2002, 296(5568): 707–711.</li>
+<li>Lander E S, Botstein D. Mapping Mendelian factors underlying quantitative traits using RFLP linkage maps. <em>Genetics</em>, 1989, 121(1): 185–199.</li>
+<li>Paterson A H, Lander E S, Hewitt J D, et al.&nbsp;Resolution of quantitative traits into Mendelian factors by using a complete linkage map of restriction fragment length polymorphisms. <em>Nature</em>, 1988, 335(6192): 721–726.</li>
+<li>Eshed Y, Zamir D. An introgression line population of <em>Lycopersicon pennellii</em> in the cultivated tomato enables the identification and fine mapping of yield-associated QTL. <em>Genetics</em>, 1995, 141(3): 1147–1162.</li>
+<li>Frary A, Nesbitt T C, Frary A, et al.&nbsp;<em>fw2.2</em>: a quantitative trait locus key to the evolution of tomato fruit size. <em>Science</em>, 2000, 289(5476): 85–88.</li>
+<li>Mackay T F C. The genetic architecture of quantitative traits. <em>Annual Review of Genetics</em>, 2001, 35: 303–339.</li>
+<li>Mackay T F C, Stone E A, Ayroles J F. The genetics of quantitative traits: challenges and prospects. <em>Nature Reviews Genetics</em>, 2009, 10(8): 565–577.</li>
+<li>Mackay T F C. Epistasis and quantitative traits: using model organisms to study gene-gene interactions. <em>Nature Reviews Genetics</em>, 2014, 15(1): 22–33.</li>
+<li>Lewontin R C, Kojima K. The evolutionary dynamics of complex polymorphisms. <em>Evolution</em>, 1960, 14(4): 458–472.</li>
+<li>Lewontin R C. The interaction of selection and linkage. I. General considerations; heterotic models. <em>Genetics</em>, 1964, 49(1): 49–67.</li>
+<li>Hill W G, Robertson A. Linkage disequilibrium in finite populations. <em>Theoretical and Applied Genetics</em>, 1968, 38(6): 226–231.</li>
+<li>Gabriel S B, Schaffner S F, Nguyen H, et al.&nbsp;The structure of haplotype blocks in the human genome. <em>Science</em>, 2002, 296(5576): 2225–2229.</li>
+<li>Risch N, Merikangas K. The future of genetic studies of complex human diseases. <em>Science</em>, 1996, 273(5281): 1516–1517.</li>
+<li>Wellcome Trust Case Control Consortium. Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls. <em>Nature</em>, 2007, 447(7145): 661–678.</li>
+<li>Price A L, Patterson N J, Plenge R M, Weinblatt M E, Shadick N A, Reich D. Principal components analysis corrects for stratification in genome-wide association studies. <em>Nature Genetics</em>, 2006, 38(8): 904–909.</li>
+<li>Cohen J C, Boerwinkle E, Mosley T H, Hobbs H H. Sequence variations in <em>PCSK9</em>, low LDL, and protection against coronary heart disease. <em>New England Journal of Medicine</em>, 2006, 354(12): 1264–1272.</li>
+<li>Schunkert H, König I R, Kathiresan S, et al.&nbsp;Large-scale association analysis identifies 13 new susceptibility loci for coronary artery disease. <em>Nature Genetics</em>, 2011, 43(4): 333–338.</li>
+<li>Jostins L, Ripke S, Weersma R K, et al.&nbsp;Host–microbe interactions have shaped the genetic architecture of inflammatory bowel disease. <em>Nature</em>, 2012, 491(7422): 119–124.</li>
+<li>Visscher P M, Brown M A, McCarthy M I, Yang J. Five years of GWAS discovery. <em>American Journal of Human Genetics</em>, 2012, 90(1): 7–24.</li>
+<li>Visscher P M, Wray N R, Zhang Q, et al.&nbsp;10 years of GWAS discovery: biology, function, and translation. <em>American Journal of Human Genetics</em>, 2017, 101(1): 5–22.</li>
+<li>Buniello A, MacArthur J A L, Cerezo M, et al.&nbsp;The NHGRI-EBI GWAS Catalog of published genome-wide association studies, targeted arrays and summary statistics 2019. <em>Nucleic Acids Research</em>, 2019, 47(D1): D1005–D1012.</li>
+<li>Tam V, Patel N, Turcotte M, Bossé Y, Paré G, Meyre D. Benefits and limitations of genome-wide association studies. <em>Nature Reviews Genetics</em>, 2019, 20(8): 467–484.</li>
+<li>Uffelmann E, Huang Q Q, Munung N S, et al.&nbsp;Genome-wide association studies. <em>Nature Reviews Methods Primers</em>, 2021, 1: 59.</li>
+<li>Bland J M, Altman D G. The odds ratio. <em>BMJ</em>, 2000, 320(7247): 1468.</li>
+<li>Khera A V, Chaffin M, Aragam K G, et al.&nbsp;Genome-wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations. <em>Nature Genetics</em>, 2018, 50(9): 1219–1224.</li>
+<li>Martin A R, Gignoux C R, Walters R K, et al.&nbsp;Human demographic history impacts genetic risk prediction across diverse populations. <em>American Journal of Human Genetics</em>, 2017, 100(4): 635–649.</li>
+<li>Popejoy A B, Fullerton S M. Genomics is failing on diversity. <em>Nature</em>, 2016, 538(7624): 161–164.</li>
+<li>Fatumo S, Chikowore T, Choudhury A, et al.&nbsp;A roadmap to increase diversity in genomic studies. <em>Nature Medicine</em>, 2022, 28(2): 244–253.</li>
+<li>Manolio T A, Collins F S, Cox N J, et al.&nbsp;Finding the missing heritability of complex diseases. <em>Nature</em>, 2009, 461(7265): 747–753.</li>
+<li>Zuk O, Hechter E, Sunyaev S R, Lander E S. The mystery of missing heritability: genetic interactions create phantom heritability. <em>Proceedings of the National Academy of Sciences</em>, 2012, 109(4): 1193–1198.</li>
+<li>Boyle E A, Li Y I, Pritchard J K. An expanded view of complex traits: from polygenic to omnigenic. <em>Cell</em>, 2017, 169(7): 1177–1186.</li>
+<li>Liu X, Li Y I, Pritchard J K. Trans effects on gene expression can drive omnigenic inheritance. <em>Cell</em>, 2019, 177(4): 1022–1034.e6.</li>
+<li>Claussnitzer M, Cho J H, Collins R, et al.&nbsp;A brief history of human disease genetics. <em>Nature</em>, 2020, 577(7789): 179–189.</li>
+<li>Cheung V G, Spielman R S, Ewens K G, et al.&nbsp;Mapping determinants of human gene expression by regional and genome-wide association. <em>Nature</em>, 2005, 437(7063): 1365–1369.</li>
+<li>Stranger B E, Nica A C, Forrest M S, et al.&nbsp;Population genomics of human gene expression. <em>Nature Genetics</em>, 2007, 39(10): 1217–1224.</li>
+<li>Lappalainen T, Sammeth M, Friedländer M R, et al.&nbsp;Transcriptome and genome sequencing uncovers functional variation in humans. <em>Nature</em>, 2013, 501(7468): 506–511.</li>
+<li>GTEx Consortium. The GTEx Consortium atlas of genetic regulatory effects across human tissues. <em>Science</em>, 2020, 369(6509): 1318–1330.</li>
+<li>Võsa U, Claringbould A, Westra H-J, et al.&nbsp;Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression. <em>Nature Genetics</em>, 2021, 53(9): 1300–1310.</li>
+<li>Aguet F, Alasoo K, Li Y I, Battle A, Im H K, Montgomery S B, Lappalainen T. Molecular quantitative trait loci. <em>Nature Reviews Methods Primers</em>, 2023, 3: 5.</li>
+<li>Mostafavi H, Spence J P, Naqvi S, Pritchard J K. Systematic differences in discovery of genetic effects on gene expression and complex traits. <em>Nature Genetics</em>, 2023, 55(11): 1866–1875.</li>
+<li>Sun B B, Kurki M I, Foley C N, et al.&nbsp;Plasma proteomic associations with genetics and health in the UK Biobank. <em>Nature</em>, 2023, 622(7982): 329–338.</li>
+<li>Dixit A, Parnas O, Li B, et al.&nbsp;Perturb-seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens. <em>Cell</em>, 2016, 167(7): 1853–1866.e17.</li>
+<li>Davey Smith G, Hemani G. Mendelian randomization: genetic anchors for causal inference in epidemiological studies. <em>Human Molecular Genetics</em>, 2014, 23(R1): R89–R98.</li>
+<li>Dann E, Spence J P, Ota M, Engreitz J M, Marson A, Pritchard J K. Trait causal models: from GWAS, perturbations, and omics to predictive models of human biology. <em>Zenodo</em>, 2026. doi:10.5281/zenodo.23426257.</li>
+<li>Ota M, Spence J P, Zeng T, Dann E, Milind N, Marson A, Pritchard J K. Causal modelling of gene effects from regulators to programs to traits. <em>Nature</em>, 2026, 650(8101): 399–408.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch11_popgen.html" class="pagination-link" aria-label="第十一章 群体遗传学">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第十一章 群体遗传学</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./appendices/mean_var_cov.html" class="pagination-link" aria-label="均值、方差与协方差">
+        <span class="nav-page-text"><span class="chapter-title">均值、方差与协方差</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第十一章 群体遗传学 – 遗传学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch12_quantitative_traits.html" rel="next">
+<link href="./ch10_mutation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-28da8f14bab7ae7df02c79d9e42405d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch11_popgen.html"><span class="chapter-title">第十一章 群体遗传学</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">遗传学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./preface.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">正文</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01_introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第一章 绪论</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02_mendel_law.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第二章 孟德尔式遗传分析</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03_chromosome_theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第三章 遗传的染色体学说</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04_linkage_recomb.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第四章 连锁与重组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05_DNA_genome.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第五章 DNA 与基因组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06_sequencing_and_genomics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第六章 测序技术与基因组学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07_gene_expression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第七章 基因表达</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第八章 基因表达调控</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09_epigenetics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第九章 表观遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10_mutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十章 突变</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11_popgen.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第十一章 群体遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12_quantitative_traits.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十二章 数量性状遗传学</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">附录</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">概率统计</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/mean_var_cov.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">均值、方差与协方差</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">群体遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/wright_fisher.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Wright–Fisher 模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">数量遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/twins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">双生子法估计遗传率</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/substitution_model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">碱基替换模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#sec-11-1" id="toc-sec-11-1" class="nav-link active" data-scroll-target="#sec-11-1">群体遗传学的对象与基本术语</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-1-1" id="toc-sec-11-1-1" class="nav-link" data-scroll-target="#sec-11-1-1">群体遗传学的定义与问题</a></li>
+  <li><a href="#sec-11-1-2" id="toc-sec-11-1-2" class="nav-link" data-scroll-target="#sec-11-1-2">基因、基因座、等位基因与单倍型</a></li>
+  <li><a href="#sec-11-1-3" id="toc-sec-11-1-3" class="nav-link" data-scroll-target="#sec-11-1-3">群体、基因库与单倍型网络</a></li>
+  <li><a href="#sec-11-1-4" id="toc-sec-11-1-4" class="nav-link" data-scroll-target="#sec-11-1-4">等位基因的三套命名</a></li>
+  <li><a href="#sec-11-1-5" id="toc-sec-11-1-5" class="nav-link" data-scroll-target="#sec-11-1-5">基因型频率与等位基因频率</a></li>
+  <li><a href="#sec-11-1-6" id="toc-sec-11-1-6" class="nav-link" data-scroll-target="#sec-11-1-6">无限位点模型与双等位基因模型</a></li>
+  </ul></li>
+  <li><a href="#sec-11-2" id="toc-sec-11-2" class="nav-link" data-scroll-target="#sec-11-2">遗传多样性的度量</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-2-1" id="toc-sec-11-2-1" class="nav-link" data-scroll-target="#sec-11-2-1">分离位点与 <span class="math inline">\(\theta_W\)</span></a></li>
+  <li><a href="#sec-11-2-2" id="toc-sec-11-2-2" class="nav-link" data-scroll-target="#sec-11-2-2">成对差异与 <span class="math inline">\(\theta_\pi\)</span></a></li>
+  <li><a href="#sec-11-2-3" id="toc-sec-11-2-3" class="nav-link" data-scroll-target="#sec-11-2-3">两个估计量的关系</a></li>
+  <li><a href="#sec-11-2-4" id="toc-sec-11-2-4" class="nav-link" data-scroll-target="#sec-11-2-4">群体间的平均差异与净分化</a></li>
+  </ul></li>
+  <li><a href="#sec-11-3" id="toc-sec-11-3" class="nav-link" data-scroll-target="#sec-11-3">哈迪-温伯格平衡</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-3-1" id="toc-sec-11-3-1" class="nav-link" data-scroll-target="#sec-11-3-1">随机交配与配子频率</a></li>
+  <li><a href="#sec-11-3-2" id="toc-sec-11-3-2" class="nav-link" data-scroll-target="#sec-11-3-2">平衡基因型频率</a></li>
+  <li><a href="#sec-11-3-3" id="toc-sec-11-3-3" class="nav-link" data-scroll-target="#sec-11-3-3">多个等位基因</a></li>
+  <li><a href="#sec-11-3-4" id="toc-sec-11-3-4" class="nav-link" data-scroll-target="#sec-11-3-4">假设与偏离</a></li>
+  <li><a href="#sec-11-3-5" id="toc-sec-11-3-5" class="nav-link" data-scroll-target="#sec-11-3-5">平衡的检验与用途</a></li>
+  </ul></li>
+  <li><a href="#sec-11-4" id="toc-sec-11-4" class="nav-link" data-scroll-target="#sec-11-4">非随机交配</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-4-1" id="toc-sec-11-4-1" class="nav-link" data-scroll-target="#sec-11-4-1">选型交配</a></li>
+  <li><a href="#sec-11-4-2" id="toc-sec-11-4-2" class="nav-link" data-scroll-target="#sec-11-4-2">近交与近交系数</a></li>
+  <li><a href="#sec-11-4-3" id="toc-sec-11-4-3" class="nav-link" data-scroll-target="#sec-11-4-3">近交系数的路径计算</a></li>
+  <li><a href="#sec-11-4-4" id="toc-sec-11-4-4" class="nav-link" data-scroll-target="#sec-11-4-4">近交对基因型频率的影响</a></li>
+  <li><a href="#sec-11-4-5" id="toc-sec-11-4-5" class="nav-link" data-scroll-target="#sec-11-4-5">近交衰退</a></li>
+  <li><a href="#sec-11-4-6" id="toc-sec-11-4-6" class="nav-link" data-scroll-target="#sec-11-4-6">杂种优势</a></li>
+  </ul></li>
+  <li><a href="#sec-11-5" id="toc-sec-11-5" class="nav-link" data-scroll-target="#sec-11-5">种群结构与遗传分化</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-5-1" id="toc-sec-11-5-1" class="nav-link" data-scroll-target="#sec-11-5-1">距离隔离与亚群</a></li>
+  <li><a href="#sec-11-5-2" id="toc-sec-11-5-2" class="nav-link" data-scroll-target="#sec-11-5-2">Wahlund 效应</a></li>
+  <li><a href="#sec-11-5-3" id="toc-sec-11-5-3" class="nav-link" data-scroll-target="#sec-11-5-3"><span class="math inline">\(F_{ST}\)</span> 的定义与推导</a></li>
+  <li><a href="#sec-11-5-4" id="toc-sec-11-5-4" class="nav-link" data-scroll-target="#sec-11-5-4">F 统计量的三个层次</a></li>
+  <li><a href="#sec-11-5-5" id="toc-sec-11-5-5" class="nav-link" data-scroll-target="#sec-11-5-5">主成分分析</a></li>
+  <li><a href="#sec-11-5-6" id="toc-sec-11-5-6" class="nav-link" data-scroll-target="#sec-11-5-6">聚类分析</a></li>
+  </ul></li>
+  <li><a href="#sec-11-6" id="toc-sec-11-6" class="nav-link" data-scroll-target="#sec-11-6">遗传漂变与有效群体大小</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-6-1" id="toc-sec-11-6-1" class="nav-link" data-scroll-target="#sec-11-6-1">漂变的定义与后果</a></li>
+  <li><a href="#sec-11-6-2" id="toc-sec-11-6-2" class="nav-link" data-scroll-target="#sec-11-6-2">奠基者效应与瓶颈效应</a></li>
+  <li><a href="#sec-11-6-3" id="toc-sec-11-6-3" class="nav-link" data-scroll-target="#sec-11-6-3">固定概率与固定时间</a></li>
+  <li><a href="#sec-11-6-4" id="toc-sec-11-6-4" class="nav-link" data-scroll-target="#sec-11-6-4">Wright–Fisher 模型</a></li>
+  <li><a href="#sec-11-6-5" id="toc-sec-11-6-5" class="nav-link" data-scroll-target="#sec-11-6-5">有效群体大小</a></li>
+  <li><a href="#sec-11-6-6" id="toc-sec-11-6-6" class="nav-link" data-scroll-target="#sec-11-6-6">性比不等</a></li>
+  <li><a href="#sec-11-6-7" id="toc-sec-11-6-7" class="nav-link" data-scroll-target="#sec-11-6-7">群体大小的波动</a></li>
+  <li><a href="#sec-11-6-8" id="toc-sec-11-6-8" class="nav-link" data-scroll-target="#sec-11-6-8">由 <span class="math inline">\(\theta\)</span> 估计有效群体大小</a></li>
+  </ul></li>
+  <li><a href="#sec-11-7" id="toc-sec-11-7" class="nav-link" data-scroll-target="#sec-11-7">溯祖理论与中性参数</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-7-1" id="toc-sec-11-7-1" class="nav-link" data-scroll-target="#sec-11-7-1">溯祖过程</a></li>
+  <li><a href="#sec-11-7-2" id="toc-sec-11-7-2" class="nav-link" data-scroll-target="#sec-11-7-2">两条序列的溯祖时间</a></li>
+  <li><a href="#sec-11-7-3" id="toc-sec-11-7-3" class="nav-link" data-scroll-target="#sec-11-7-3"><span class="math inline">\(n\)</span> 条序列与谱系总长</a></li>
+  <li><a href="#sec-11-7-4" id="toc-sec-11-7-4" class="nav-link" data-scroll-target="#sec-11-7-4"><span class="math inline">\(\theta\)</span> 与两个估计量的期望</a></li>
+  <li><a href="#sec-11-7-5" id="toc-sec-11-7-5" class="nav-link" data-scroll-target="#sec-11-7-5">Tajima’s <span class="math inline">\(D\)</span></a></li>
+  <li><a href="#sec-11-7-6" id="toc-sec-11-7-6" class="nav-link" data-scroll-target="#sec-11-7-6">人口史在谱系上的痕迹</a></li>
+  <li><a href="#sec-11-7-7" id="toc-sec-11-7-7" class="nav-link" data-scroll-target="#sec-11-7-7">由基因组推断历史有效群体大小</a></li>
+  </ul></li>
+  <li><a href="#sec-11-8" id="toc-sec-11-8" class="nav-link" data-scroll-target="#sec-11-8">基因流与遗传混合</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-8-1" id="toc-sec-11-8-1" class="nav-link" data-scroll-target="#sec-11-8-1">基因流、混合与种群结构</a></li>
+  <li><a href="#sec-11-8-2" id="toc-sec-11-8-2" class="nav-link" data-scroll-target="#sec-11-8-2">聚类图给出的证据及其局限</a></li>
+  <li><a href="#sec-11-8-3" id="toc-sec-11-8-3" class="nav-link" data-scroll-target="#sec-11-8-3">漂变路径与 f 统计量</a></li>
+  <li><a href="#sec-11-8-4" id="toc-sec-11-8-4" class="nav-link" data-scroll-target="#sec-11-8-4"><span class="math inline">\(F_3\)</span> 检验与 <span class="math inline">\(F_4\)</span> 比率</a></li>
+  <li><a href="#sec-11-8-5" id="toc-sec-11-8-5" class="nav-link" data-scroll-target="#sec-11-8-5">尼安德特人混合的检验</a></li>
+  </ul></li>
+  <li><a href="#sec-11-9" id="toc-sec-11-9" class="nav-link" data-scroll-target="#sec-11-9">渗入与基因树不一致</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-9-1" id="toc-sec-11-9-1" class="nav-link" data-scroll-target="#sec-11-9-1">物种间的渗入</a></li>
+  <li><a href="#sec-11-9-2" id="toc-sec-11-9-2" class="nav-link" data-scroll-target="#sec-11-9-2">渗入序列的三种去向</a></li>
+  <li><a href="#sec-11-9-3" id="toc-sec-11-9-3" class="nav-link" data-scroll-target="#sec-11-9-3">基因树与物种树的冲突</a></li>
+  <li><a href="#sec-11-9-4" id="toc-sec-11-9-4" class="nav-link" data-scroll-target="#sec-11-9-4">不完全谱系分选</a></li>
+  <li><a href="#sec-11-9-5" id="toc-sec-11-9-5" class="nav-link" data-scroll-target="#sec-11-9-5">ABBA–BABA 检验</a></li>
+  </ul></li>
+  <li><a href="#sec-11-10" id="toc-sec-11-10" class="nav-link" data-scroll-target="#sec-11-10">突变与中性理论</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-10-1" id="toc-sec-11-10-1" class="nav-link" data-scroll-target="#sec-11-10-1">突变按效应的分类</a></li>
+  <li><a href="#sec-11-10-2" id="toc-sec-11-10-2" class="nav-link" data-scroll-target="#sec-11-10-2">中性理论</a></li>
+  <li><a href="#sec-11-10-3" id="toc-sec-11-10-3" class="nav-link" data-scroll-target="#sec-11-10-3">分子钟</a></li>
+  <li><a href="#sec-11-10-4" id="toc-sec-11-10-4" class="nav-link" data-scroll-target="#sec-11-10-4">近中性理论与中性理论的边界</a></li>
+  </ul></li>
+  <li><a href="#sec-11-11" id="toc-sec-11-11" class="nav-link" data-scroll-target="#sec-11-11">自然选择的模型与后果</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-11-1" id="toc-sec-11-11-1" class="nav-link" data-scroll-target="#sec-11-11-1">适合度、选择与适应</a></li>
+  <li><a href="#sec-11-11-2" id="toc-sec-11-11-2" class="nav-link" data-scroll-target="#sec-11-11-2">适合度依赖基因与环境的互作</a></li>
+  <li><a href="#sec-11-11-3" id="toc-sec-11-11-3" class="nav-link" data-scroll-target="#sec-11-11-3">按表型效应划分的选择类型</a></li>
+  <li><a href="#sec-11-11-4" id="toc-sec-11-11-4" class="nav-link" data-scroll-target="#sec-11-11-4">按位点历史划分的选择类型</a></li>
+  <li><a href="#sec-11-11-5" id="toc-sec-11-11-5" class="nav-link" data-scroll-target="#sec-11-11-5">单基因座选择的模型</a></li>
+  <li><a href="#sec-11-11-6" id="toc-sec-11-11-6" class="nav-link" data-scroll-target="#sec-11-11-6">选择与漂变共同决定固定概率</a></li>
+  <li><a href="#sec-11-11-7" id="toc-sec-11-11-7" class="nav-link" data-scroll-target="#sec-11-11-7"><span class="math inline">\(d_N/d_S\)</span></a></li>
+  </ul></li>
+  <li><a href="#sec-11-12" id="toc-sec-11-12" class="nav-link" data-scroll-target="#sec-11-12">选择信号的检测</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-12-1" id="toc-sec-11-12-1" class="nav-link" data-scroll-target="#sec-11-12-1">基因组扫描与离群值方法</a></li>
+  <li><a href="#sec-11-12-2" id="toc-sec-11-12-2" class="nav-link" data-scroll-target="#sec-11-12-2"><span class="math inline">\(F_{ST}\)</span> 与位点特异分支长度</a></li>
+  <li><a href="#sec-11-12-3" id="toc-sec-11-12-3" class="nav-link" data-scroll-target="#sec-11-12-3">选择性扫荡与搭车效应</a></li>
+  <li><a href="#sec-11-12-4" id="toc-sec-11-12-4" class="nav-link" data-scroll-target="#sec-11-12-4">背景选择</a></li>
+  <li><a href="#sec-11-12-5" id="toc-sec-11-12-5" class="nav-link" data-scroll-target="#sec-11-12-5">硬扫荡与软扫荡</a></li>
+  <li><a href="#sec-11-12-6" id="toc-sec-11-12-6" class="nav-link" data-scroll-target="#sec-11-12-6">扩展单倍型纯合度</a></li>
+  <li><a href="#sec-11-12-7" id="toc-sec-11-12-7" class="nav-link" data-scroll-target="#sec-11-12-7">McDonald–Kreitman 检验</a></li>
+  <li><a href="#sec-11-12-8" id="toc-sec-11-12-8" class="nav-link" data-scroll-target="#sec-11-12-8">位点频率谱</a></li>
+  <li><a href="#sec-11-12-9" id="toc-sec-11-12-9" class="nav-link" data-scroll-target="#sec-11-12-9">Fay–Wu 的 <span class="math inline">\(H\)</span></a></li>
+  </ul></li>
+  <li><a href="#sec-11-13" id="toc-sec-11-13" class="nav-link" data-scroll-target="#sec-11-13">平衡选择</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-13-1" id="toc-sec-11-13-1" class="nav-link" data-scroll-target="#sec-11-13-1">超显性</a></li>
+  <li><a href="#sec-11-13-2" id="toc-sec-11-13-2" class="nav-link" data-scroll-target="#sec-11-13-2">欠显性与历史偶然性</a></li>
+  <li><a href="#sec-11-13-3" id="toc-sec-11-13-3" class="nav-link" data-scroll-target="#sec-11-13-3">频率依赖选择</a></li>
+  <li><a href="#sec-11-13-4" id="toc-sec-11-13-4" class="nav-link" data-scroll-target="#sec-11-13-4">适合度随空间变化</a></li>
+  <li><a href="#sec-11-13-5" id="toc-sec-11-13-5" class="nav-link" data-scroll-target="#sec-11-13-5">杂种优势与超显性的区分</a></li>
+  </ul></li>
+  <li><a href="#本章小结" id="toc-本章小结" class="nav-link" data-scroll-target="#本章小结">本章小结</a></li>
+  <li><a href="#思考题" id="toc-思考题" class="nav-link" data-scroll-target="#思考题">思考题</a></li>
+  <li><a href="#参考文献" id="toc-参考文献" class="nav-link" data-scroll-target="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch11_popgen.html"><span class="chapter-title">第十一章 群体遗传学</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第十一章 群体遗传学</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>同一段 DNA 序列，在不同个体之间可以只差一个碱基，也可以差一整段结构变异。第十章把这些差异逐条清点出来：它们从哪里来，细胞用什么机制把它们压在可承受的范围内，以及测序技术怎样把它们变成可以计数的对象。但清点变异并不等于理解变异。一个群体里有多少变异、这些变异在个体之间怎样分布、它们在世代之间是增多还是减少、两个群体之间的差异能持续多久——这些问题都不属于”序列发生了什么”，而属于”这些序列在群体里怎样被传递”。群体遗传学（population genetics）研究的正是这一层：群体内与群体间遗传变异的分布，以及能够解释这种分布的演化因素。</p>
+<p>这四个因素的名字并不陌生：突变产生新等位基因，自然选择使不同等位基因的传递概率不同，遗传漂变让等位基因频率随机波动，基因流把等位基因在群体之间搬来搬去。第五个因素不改变等位基因频率，但改变等位基因怎样组合成基因型，那就是交配方式。把它们放进同一个框架里，就得到群体遗传学的标准做法：先写出一个”什么力量都不作用”时的基准，再逐个放松假设，看每放松一条，群体中的变异图景会发生什么变化。</p>
+<p>哈迪-温伯格平衡就是那个基准。它给出的基因型频率是在随机交配、无选择、无突变、无迁移、群体无限大的条件下唯一可能的稳态；任何一个真实的群体只要偏离它，就说明至少有一条假设被破坏了，而偏离的方式本身往往指向是哪一条。需要注意的是，这五个因素并不是并列的竞争者：它们作用在不同的层次上——交配方式只重排基因型，漂变与基因流改变频率而不看等位基因本身的功能，选择与突变才真正与基因的功能挂钩。后面几节会看到，正是这种分工让”中性”成为群体遗传学的默认假设，而不是一个需要额外证明的断言。</p>
+<section id="sec-11-1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-1">群体遗传学的对象与基本术语</h2>
+<section id="sec-11-1-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-1">群体遗传学的定义与问题</h3>
+<p>群体遗传学以群体为单位，研究群体内的遗传结构及其变化规律。它与演化生物学的关系不是”应用”与”基础”的关系，而是同一件事的两个视角：演化在群体层面上的机制，就是等位基因频率在世代之间的改变；而群体遗传学提供了描述这种改变的数学语言。</p>
+<p>这个视角带来三个直接的后果。第一，研究的单位从个体变成了基因拷贝。一个二倍体个体携带两个拷贝，一个群体则有 <span class="math inline">\(2N\)</span> 个拷贝；一切频率、方差与期望都是对这个拷贝集合而言的。第二，研究的输出是分布而不是定性描述。“某个基因影响身高”是一个发育遗传学命题；“这个等位基因在群体中的频率是 30%，在两个亚群之间相差 12 个百分点”才是群体遗传学命题。第三，检验的对象是模型而不是机制。同一个观测数据（某个等位基因频率在两个群体间差异很大）可以由选择造成，也可以由漂变、迁移或抽样方式造成；群体遗传学的工作是把这些可能性分开，而分开的手段是构造一个在给定假设下会产生什么数据的预期，再看观测是否落在预期之内。</p>
+<p>最后这一点决定了本章的写法。几乎每一个结论都会以”在某某假设下”开头，这不是学术上的谨慎，而是这类推理的实质：结论的适用范围就是假设的适用范围。第十章 <a href="ch10_mutation.html#sec-10-10-4" class="quarto-xref"><span>人群中的变异图景</span></a> 给出的人群变异图景（一个个体携带数百万个变异位点）就是这类分析最常见的输入。</p>
+</section>
+<section id="sec-11-1-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-2">基因、基因座、等位基因与单倍型</h3>
+<p>群体遗传学沿用分子遗传学的基本词汇，但每个词的用法都更强调”可计数的对象”。</p>
+<p><strong>基因</strong>（gene）是编码蛋白质或 RNA 等具有特定功能产物的遗传信息基本单位。<strong>基因座</strong>（locus，复数 loci）是基因组上的一个位置，尺度可以是一个碱基对，也可以是几千个碱基；在群体遗传学里它常常与”基因”混用，因为只要指明”哪一段序列”就够了，不必关心这段序列是否恰好编码一个产物。<strong>等位基因</strong>（allele）是某一基因座上 DNA 序列的一种可能形式。两个等位基因之间的差别可以是一个单核苷酸多态性（single-nucleotide polymorphism，SNP），也可以是一段结构变异（structural variation，SV）——第十章 <a href="ch10_mutation.html#sec-10-1-2" class="quarto-xref"><span>按尺度划分的变异类型</span></a> 按尺度给出的分类在这里同样适用。</p>
+<p><strong>单倍型</strong>（haplotype）指同一条染色体上紧密连锁的一组等位基因的特定组合，可以理解为”一条连续的 DNA 序列”。同一个词在两个尺度上使用：在单个位点上它是”一个等位基因”，在一段区域上它是”一组等位基因的组合”。把四段同源序列摆在一起看，差异位点的分布立刻把这两层含义区分开：把每个差异位点单独看，群体里只有两种碱基；把整段区域看，群体里有几种不同的序列组合，每一种组合就是一个单倍型。重组会不断打断已有的组合，因此单倍型的数目与分布同时携带了重组率与群体历史的信息，这也是单倍型成为关联分析基本单位的原因。</p>
+</section>
+<section id="sec-11-1-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-3">群体、基因库与单倍型网络</h3>
+<p><strong>群体</strong>（population）是同一物种的一组个体。定义中真正起作用的是”能够彼此交配”这一隐含条件：个体只有在可以交换基因的前提下才构成一个群体遗传学意义上的单位。</p>
+<p><strong>基因库</strong>（gene pool）是某一时刻群体中所有繁殖成员所携带的全部等位基因的总和。这个词的价值在于它把”群体”从一个空间概念变成了一个可以抽样的集合：研究一个群体，就是从它的基因库里抽取若干拷贝，测量这些拷贝上的变异。</p>
+<p>单倍型之间可以用一个网络来表示：每个圆圈代表一种单倍型，圆圈的直径与该单倍型的序列数成正比，圆圈之间按序列相似度相连，连线上标出两种单倍型之间相差的核苷酸数目。这种网络图在分子系统地理学里极为常见，因为它把三件事同时呈现出来：有多少种单倍型、哪种占优势、以及优势单倍型是”辐射状”地围绕一个中心分布（提示近期扩张），还是分成若干彼此隔离的簇（提示长期隔离）。同一个基因座上的单倍型网络与物种的系统发育树看起来相似，但含义不同：网络描述的是群体内现存序列之间的关系，树描述的是谱系的历史；前者可以存在环路（因为重组与回复突变），后者通常被假定为无环。</p>
+</section>
+<section id="sec-11-1-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-4">等位基因的三套命名</h3>
+<p>同一个等位基因在不同语境下有三种命名方式，它们回答的是三个不同的问题，混用会直接导致错误的结论。</p>
+<p><strong>参考等位基因</strong>（reference allele）与<strong>替代等位基因</strong>（alternative allele）：前者是参考基因组中出现的那个碱基，后者是其余任何碱基。这套命名完全取决于”用哪个基因组作参考”，因此它只描述数据格式，不携带任何生物学信息；千人基因组计划里的 0/1/2 编码指的就是这个。</p>
+<p><strong>祖先型等位基因</strong>（ancestral allele）与<strong>衍生型等位基因</strong>（derived allele）：衍生型是相对祖先型而言较晚出现的那个，通常由一次突变产生。判定方法是比较外群（outgroup）——与研究对象亲缘关系足够远、但仍可比较同源序列的物种或群体。如果黑猩猩与人类在某个位点上都是 A，而一部分人携带 G，那么 A 是祖先型、G 是衍生型。这套命名携带时间信息，是推断突变方向的前提，也是分子演化的基础工具。第十章 <a href="ch10_mutation.html#sec-10-1-4" class="quarto-xref"><span>祖先型与衍生型等位基因</span></a> 已经用物种间比较讨论过祖先型与衍生型的判定。</p>
+<p><strong>主要等位基因</strong>（major allele）与<strong>次要等位基因</strong>（minor allele）：群体中频率最高的那个是主要等位基因，频率较低的是次要等位基因。这套命名只依赖群体内部的频率，与参考序列、祖先状态都无关；同一个等位基因在两个群体里可以一个是主要等位基因、另一个是次要等位基因。</p>
+<p>三套命名各自有用，尤其要避免把”参考等位基因”当作”祖先型”或”正常型”。在许多群体中，参考等位基因恰恰是少数派。</p>
+</section>
+<section id="sec-11-1-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-5">基因型频率与等位基因频率</h3>
+<p><strong>基因型频率</strong>（genotype frequency）是群体中某一基因型的个体所占的比例；<strong>等位基因频率</strong>（allele frequency）是该等位基因在全部基因拷贝中所占的比例。两者之间的换算是群体遗传学最基本的算术。</p>
+<p>对一个二倍体、常染色体基因座上的两个等位基因 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(a\)</span>，设基因型 <span class="math inline">\(AA\)</span>、<span class="math inline">\(Aa\)</span>、<span class="math inline">\(aa\)</span> 的频率分别为 <span class="math inline">\(P\)</span>、<span class="math inline">\(H\)</span>、<span class="math inline">\(Q\)</span>（<span class="math inline">\(P+H+Q=1\)</span>），则</p>
+<p><span class="math display">\[p=f(A)=P+\frac{H}{2},\qquad q=f(a)=Q+\frac{H}{2},\qquad p+q=1\]</span></p>
+<p>杂合子之所以要除以二，是因为它的两个拷贝里只有一个是 <span class="math inline">\(A\)</span>。反过来，从等位基因频率推基因型频率则需要额外的信息：同样的 <span class="math inline">\(p\)</span> 可以对应无数种基因型组合（极端情况是全部纯合，<span class="math inline">\(P=p\)</span>、<span class="math inline">\(Q=q\)</span>、<span class="math inline">\(H=0\)</span>；另一种极端是杂合子尽量多）。正是这个”多对一”的关系，使哈迪-温伯格平衡成为一个有内容的假设，而不是恒等式。</p>
+<p>计算等位基因频率时必须先明确分母是什么。“群体中有多少个体”与”基因库中有多少基因拷贝”是两个数；性连锁基因座上雌雄的拷贝数不同（雄性只有一个 X），线粒体与叶绿体基因组的拷贝数更是与个体数无关。第十章 <a href="ch10_mutation.html#sec-10-8-2" class="quarto-xref"><span>转座元件的普遍性与基因组大小</span></a> 讨论的转座元件拷贝数问题，在这里同样表现为”拷贝”这个单位的重要性。</p>
+</section>
+<section id="sec-11-1-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-1-6">无限位点模型与双等位基因模型</h3>
+<p>在推导多样性统计量的期望值时，需要一个关于突变的简化假设。最常用的是<strong>无限位点模型</strong>（infinite-sites model）：每个位点最多发生一次突变，因此每个位点最多只有两个等位基因，且每次突变都落在全新的位置上。这个假设在真实基因组里当然不成立（第十章 <a href="ch10_mutation.html#sec-10-2-2" class="quarto-xref"><span>脱氨基与 5-甲基胞嘧啶</span></a> 讲过 5-甲基胞嘧啶脱氨造成的反复突变，<a href="ch10_mutation.html#sec-10-2-4" class="quarto-xref"><span>细胞内自发损伤的定量</span></a> 讲过同一个位点可以反复被损伤），但对于同一物种内采样的、彼此高度相似的序列来说，它是安全的近似：绝大多数位点确实只突变过一次。</p>
+<p>与之相对的是<strong>双等位基因模型</strong>（two-allele model）：允许同一个位点反复突变，因此一个位点上可以出现多个等位基因。分子演化分析（比较分化很远的物种）必须用这一类模型，否则会系统性地低估替换次数；附录 D 给出的碱基替换模型正是为此而设。区分这两类模型的使用场合是本章后续所有统计量的前提：多样性度量（<span class="math inline">\(\theta\)</span>、<span class="math inline">\(\pi\)</span>、分离位点数）建立在无限位点模型之上，而 <span class="math inline">\(d_N/d_S\)</span> 与分子钟建立在替换模型之上。</p>
+</section>
+</section>
+<section id="sec-11-2" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-2">遗传多样性的度量</h2>
+<section id="sec-11-2-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-2-1">分离位点与 <span class="math inline">\(\theta_W\)</span></h3>
+<p><strong>分离位点</strong>（segregating site）是指一组同源 DNA 序列中存在两种或两种以上不同核苷酸的位点；分离位点的数目记作 <span class="math inline">\(S\)</span>。这是最直观的多样性度量，但它有一个明显的缺陷：抽样越多，<span class="math inline">\(S\)</span> 越大。比较 <span class="math inline">\(\{S_1\}\)</span>、<span class="math inline">\(\{S_1,S_2\}\)</span> 与 <span class="math inline">\(\{S_1,S_2,S_3\}\)</span> 三个样本就能看出，<span class="math inline">\(S\)</span> 随样本量单调增长，因此不能直接用于比较样本量不同的研究。</p>
+<p>修正办法是把 <span class="math inline">\(S\)</span> 除以一个只依赖样本量 <span class="math inline">\(n\)</span> 的量：</p>
+<p><span class="math display">\[\hat\theta_W=\frac{S}{\displaystyle\sum_{i=1}^{n-1}\frac{1}{i}}\]</span></p>
+<p>这个估计量由 Ewens 与 Watterson 在 1970 年代中期给出，习惯上称为 Watterson 估计量。它之所以长成这样，需要等到溯祖理论才能看清（第 <a href="#sec-11-7-4" class="quarto-xref"><span>\theta 与两个估计量的期望</span></a> 节）；这里只需记住它的两个性质：它把样本量带来的偏差校正掉，并且在无限位点、中性、群体大小恒定的模型下是 <span class="math inline">\(\theta=4N_e\mu\)</span> 的无偏估计。<span class="math inline">\(\theta\)</span> 是群体遗传学里最常出现的复合参数：它把”群体有多大”与”突变有多快”乘在一起，因为单独知道其中任何一个都无法从序列数据里推断出来。</p>
+</section>
+<section id="sec-11-2-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-2-2">成对差异与 <span class="math inline">\(\theta_\pi\)</span></h3>
+<p>第二个度量从”任意两条序列相差多少”出发。设 <span class="math inline">\(k_{ij}\)</span> 是序列 <span class="math inline">\(i\)</span> 与 <span class="math inline">\(j\)</span> 之间不同位点的数目，则</p>
+<p><span class="math display">\[\hat\theta_\pi=\frac{\displaystyle\sum_{i&lt;j}k_{ij}}{\binom{n}{2}}\]</span></p>
+<p>即所有序列对的平均差异数。<span class="math inline">\(\hat\theta_\pi\)</span> 又称核苷酸多样性（nucleotide diversity，<span class="math inline">\(\pi\)</span>），是群体内多样性最常用的度量。它的优点是不依赖样本量（每增加一条序列，分子与分母同步增加），并且直接对应”从群体里随机抽两条序列，它们相差多少位点”这个可以在实验上直接实现的操作。</p>
+<p>一个具体的例子：四条各 11 个碱基的序列，六个序列对的差异数分别是 2、2、2、2、2、0，合计 10，除以 6 得 <span class="math inline">\(\pi\approx1.67\)</span>。这个数字的含义是”从这四条序列里随机抽两条，平均相差 1.67 个位点”。</p>
+</section>
+<section id="sec-11-2-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-2-3">两个估计量的关系</h3>
+<p><span class="math inline">\(\hat\theta_W\)</span> 与 <span class="math inline">\(\hat\theta_\pi\)</span> 估计的是同一个参数 <span class="math inline">\(\theta=4N_e\mu\)</span>，但它们利用的信息不同：<span class="math inline">\(\hat\theta_W\)</span> 只数”有多少个位点存在差异”，<span class="math inline">\(\hat\theta_\pi\)</span> 还看”每个差异在序列之间怎样分布”。在无限位点、中性、群体大小恒定的理想模型下，两者的期望相等，都等于 <span class="math inline">\(\theta\)</span>。</p>
+<p>正因为期望相等，两者之差才有意义。如果实际数据中 <span class="math inline">\(\hat\theta_\pi\)</span> 明显小于 <span class="math inline">\(\hat\theta_W\)</span>，说明差异位点虽然多，但绝大多数只出现在少数序列里（即稀有变异过多）；如果 <span class="math inline">\(\hat\theta_\pi\)</span> 明显大于 <span class="math inline">\(\hat\theta_W\)</span>，说明差异位点少但每个都广泛分布（中高频变异过多）。前者是群体扩张或纯化选择的典型信号，后者是平衡选择或群体收缩的典型信号。Tajima’s <span class="math inline">\(D\)</span> 就是把这一差别标准化之后做统计检验（第 <a href="#sec-11-7-5" class="quarto-xref"><span>Tajima’s D</span></a> 节）。</p>
+</section>
+<section id="sec-11-2-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-2-4">群体间的平均差异与净分化</h3>
+<p>比较两个群体时，需要把”群体内部已有的差异”与”分化之后积累的差异”分开。设群体 <span class="math inline">\(X\)</span> 有 <span class="math inline">\(n_X\)</span> 条序列、群体 <span class="math inline">\(Y\)</span> 有 <span class="math inline">\(n_Y\)</span> 条序列，则</p>
+<p><span class="math display">\[d_{XY}=\frac{\displaystyle\sum_{i\in X}\sum_{j\in Y}k_{ij}}{n_Xn_Y}\]</span></p>
+<p>即一条序列取自 <span class="math inline">\(X\)</span>、另一条取自 <span class="math inline">\(Y\)</span> 时平均相差多少位点。这个量称为群体间平均差异。</p>
+<p>问题在于，即使两个群体刚刚从一个共同祖先分开、完全没有分化，<span class="math inline">\(d_{XY}\)</span> 也不会等于零——它会等于群体内部的多样性，因为两条序列本来就带着祖先群体里的变异。要得到”分化之后积累的差异”，必须扣掉这部分：</p>
+<p><span class="math display">\[d_a=d_{XY}-\frac{\pi_X+\pi_Y}{2}\]</span></p>
+<p><span class="math inline">\(d_a\)</span> 称为净分化（net divergence）。<span class="math inline">\(d_a=0\)</span> 表示两个群体之间没有超出祖先多样性的额外差异，<span class="math inline">\(d_a&gt;0\)</span> 表示分化之后各自积累了新的差异。同样的思路可以推广到任意两个层次：个体之间的差异、亚群之间的差异、物种之间的差异，测量的都是”两条同源序列最后共同祖先之后积累的替换”，只是共同祖先的年代不同。</p>
+</section>
+</section>
+<section id="sec-11-3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-3">哈迪-温伯格平衡</h2>
+<section id="sec-11-3-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-3-1">随机交配与配子频率</h3>
+<p><strong>随机交配</strong>（random mating）指群体中任何两个个体交配的概率与它们的基因型无关，只与它们在群体中的频率成正比。这是一个关于”交配机会”的假设，而不是关于”交配偏好”的假设：它并不要求个体真的随机相遇，只要求基因型不影响交配概率。</p>
+<p>在随机交配下，基因型频率与等位基因频率之间存在一个简单关系。设 <span class="math inline">\(p=f(A)\)</span>、<span class="math inline">\(q=f(a)\)</span>，则下一代的基因型频率为</p>
+<p><span class="math display">\[p^2:2pq:q^2\]</span></p>
+<p><span class="math inline">\(p^2\)</span> 是”两个配子都带 <span class="math inline">\(A\)</span>“的概率，<span class="math inline">\(2pq\)</span> 是”一个带 <span class="math inline">\(A\)</span>、一个带 <span class="math inline">\(a\)</span>“的概率（两种排列方式），<span class="math inline">\(q^2\)</span> 是”两个都带 <span class="math inline">\(a\)</span>“的概率。这个式子与第二章 <a href="ch02_mendel_law.html#sec-2-3-3" class="quarto-xref"><span>分离定律</span></a> 的分离定律在形式上完全一样，区别只在于它现在是关于<strong>群体中配子频率</strong>的陈述，而不是关于单个家系的陈述。</p>
+</section>
+<section id="sec-11-3-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-3-2">平衡基因型频率</h3>
+<p>哈迪-温伯格平衡（Hardy–Weinberg equilibrium，HWE）的内容是：在一个满足假设的群体中，基因型频率 <span class="math inline">\(p^2:2pq:q^2\)</span> 在一代随机交配之后就会达到，并且此后不再改变。</p>
+<p>要证明”一代达到”只需算一次。上一代的三种基因型各自产生两种配子，<span class="math inline">\(AA\)</span> 只产生 <span class="math inline">\(A\)</span>、<span class="math inline">\(aa\)</span> 只产生 <span class="math inline">\(a\)</span>、<span class="math inline">\(Aa\)</span> 各产生一半，于是 <span class="math inline">\(A\)</span> 配子的频率为</p>
+<p><span class="math display">\[p_{11}=p^2+\frac{2pq}{2}=p^2+pq=p(p+q)=p\]</span></p>
+<p>也就是说，随机交配不改变等位基因频率；<span class="math inline">\(a\)</span> 配子的频率同理仍为 <span class="math inline">\(q\)</span>。于是下一代的基因型频率就是 <span class="math inline">\(p^2:2pq:q^2\)</span>，与上一代相同——平衡在第一代就建立了，并且因为频率不变而永久保持。</p>
+<p>这套推理的三个细节值得记住。第一，它对上一代的基因型频率<strong>没有任何要求</strong>：无论上一代是 <span class="math inline">\(P:H:Q\)</span> 是什么，下一代都会变成 <span class="math inline">\(p^2:2pq:q^2\)</span>，只是 <span class="math inline">\(p\)</span> 由上一代决定。第二，它只涉及随机交配这一条假设，不需要无选择、无突变等其余假设——那些假设保证的是 <span class="math inline">\(p\)</span> 本身在世代之间不变，而不是 <span class="math inline">\(p^2:2pq:q^2\)</span> 这个比例。第三，“一代达到”是随机交配的直接后果，一旦交配偏离随机，下一代就不再是 <span class="math inline">\(p^2:2pq:q^2\)</span>。</p>
+</section>
+<section id="sec-11-3-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-3-3">多个等位基因</h3>
+<p>把结论推广到多个等位基因只需把平方换成完全平方公式。设基因座上有 <span class="math inline">\(k\)</span> 个等位基因，频率分别为 <span class="math inline">\(p_1,p_2,\dots,p_k\)</span>（<span class="math inline">\(\sum p_i=1\)</span>），则随机交配后的基因型频率为</p>
+<p><span class="math display">\[(p_1+p_2+\cdots+p_k)^2=\sum_{i=1}^{k}p_i^2+2\sum_{i&lt;j}p_ip_j\]</span></p>
+<p>其中 <span class="math inline">\(p_i^2\)</span> 是纯合子 <span class="math inline">\(A_iA_i\)</span> 的频率，<span class="math inline">\(2p_ip_j\)</span> 是杂合子 <span class="math inline">\(A_iA_j\)</span> 的频率。ABO 血型是这套推广最常用的例子（第二章 <a href="ch02_mendel_law.html#sec-2-7-4" class="quarto-xref"><span>复等位基因与 ABO 血型</span></a>）：<span class="math inline">\(I^A\)</span>、<span class="math inline">\(I^B\)</span>、<span class="math inline">\(i\)</span> 三个等位基因决定四种表型，其中 <span class="math inline">\(I^AI^B\)</span> 表现为 AB 型，因此表型与基因型的对应关系需要显式写出。</p>
+<p>多等位基因情形下有一个方便的量：杂合度（heterozygosity）<span class="math inline">\(H=1-\sum p_i^2\)</span>，即两个随机抽取的拷贝携带不同等位基因的概率。<span class="math inline">\(H\)</span> 与二等位基因情形下的 <span class="math inline">\(2pq\)</span> 是同一个量，它在后面衡量种群分化与近交时反复出现。</p>
+</section>
+<section id="sec-11-3-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-3-4">假设与偏离</h3>
+<p>哈迪-温伯格平衡的五个假设与各自的偏离方式可以列成对照：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">假设</th>
+<th style="text-align: left;">偏离的情形</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">随机交配</td>
+<td style="text-align: left;">选型交配、近交、种群结构</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">与其他群体之间没有基因流</td>
+<td style="text-align: left;">有个体迁入或迁出</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">没有自然选择（各基因型适合度相等）</td>
+<td style="text-align: left;">存在自然选择</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">没有突变</td>
+<td style="text-align: left;">存在突变</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">群体无限大或足够大</td>
+<td style="text-align: left;">群体很小</td>
+</tr>
+</tbody>
+</table>
+<p>这五条不是同等重要的。前四条被破坏时，等位基因频率本身可能改变（选择、突变、迁移），也可能不改变但基因型频率偏离（近交、选型交配）；最后一条被破坏时，频率的期望值不变，但围绕期望的随机波动变大，于是实际基因型频率会偏离 <span class="math inline">\(p^2:2pq:q^2\)</span>，而且偏离的方向是可以预期的——杂合子偏少。</p>
+<p>因此，偏离 HWE 本身不能直接告诉你”是哪一条假设被破坏了”，它只告诉你”至少有一条”。要区分是近交、是种群结构还是选择，需要额外信息（家系、地理分布、候选基因的功能），这正是后面几节分别处理这些情形的原因。</p>
+</section>
+<section id="sec-11-3-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-3-5">平衡的检验与用途</h3>
+<p>检验 HWE 的标准做法是卡方检验：先由观测的等位基因频率算出三种基因型的期望个体数，再与观测个体数比较，</p>
+<p><span class="math display">\[\chi^2=\sum\frac{(O-E)^2}{E}\]</span></p>
+<p>自由度为 <span class="math inline">\(1\)</span>（三种基因型减去一个总和约束、再减去一个由数据估计的 <span class="math inline">\(p\)</span>）；一般地，<span class="math inline">\(k\)</span> 个等位基因时自由度为 <span class="math inline">\(k(k-1)/2\)</span>。卡方检验的逻辑与第二章 <a href="ch02_mendel_law.html#sec-2-3-6" class="quarto-xref"><span>比例的可信度：卡方检验</span></a> 和第四章 <a href="ch04_linkage_recomb.html#sec-4-5-2" class="quarto-xref"><span>卡方统计量</span></a> 完全一致：它回答的是”观测与期望的差别是否大到难以用抽样误差解释”。</p>
+<p>HWE 的用途远不止检验。两个最常见的用法是：</p>
+<ul>
+<li><strong>由表型频率反推基因型频率</strong>。隐性性状（白化、囊性纤维化）的表型频率 <span class="math inline">\(q^2\)</span> 可以直接观测，由此得到 <span class="math inline">\(q=\sqrt{q^2}\)</span>、<span class="math inline">\(p=1-q\)</span>，再算出杂合子携带者的频率 <span class="math inline">\(2pq\)</span>。当 <span class="math inline">\(q\)</span> 很小时 <span class="math inline">\(2pq\approx2q\)</span>，因此”隐性性状罕见”与”携带者比患者多得多”是同一件事的两个说法。</li>
+<li><strong>作为数据质量的对照</strong>。在基因组关联分析中，某个位点严重偏离 HWE 往往不是生物学信号，而是基因分型错误、样本混入或群体分层造成的假象，因此偏离 HWE 常常被用作质控指标。这提醒我们：一个统计检验既可以用于发现生物学过程，也可以用于发现数据问题。</li>
+</ul>
+</section>
+</section>
+<section id="sec-11-4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-4">非随机交配</h2>
+<section id="sec-11-4-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-1">选型交配</h3>
+<p><strong>选型交配</strong>（assortative mating）指两种基因型个体之间交配的概率不等于它们各自频率的乘积，即对随机交配的偏离。若个体倾向与与自己相似的个体交配，称为正选型交配；若倾向与不相似的个体交配，称为负选型交配。</p>
+<p>正选型交配最常见的载体是表型：体型、鸣声、花期、开花时间上的差异都会使”像自己的”更容易成为配偶。它的后果与近交类似——增加纯合子、减少杂合子，群体因此会分化成若干个彼此部分隔离的亚群。</p>
+<p>负选型交配在植物中有极为清晰的分子机制。芸薹属植物的 <span class="math inline">\(S\)</span> 基因座上有多个等位基因，柱头能够识别花粉的 <span class="math inline">\(S\)</span> 基因型：与柱头基因型相同的花粉不能在柱头上萌发出花粉管，因此自交与同型交配被阻断，形成<strong>自交不亲和</strong>（self-incompatibility）。这种机制强制维持杂合子，也是”为什么植物的自交率在物种之间差异极大”这个问题的重要答案之一。</p>
+</section>
+<section id="sec-11-4-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-2">近交与近交系数</h3>
+<p><strong>近交</strong>（inbreeding）指有亲缘关系的个体之间的交配。近交的后果用<strong>近交系数</strong>（inbreeding coefficient，<span class="math inline">\(F\)</span>）度量：个体中的两个等位基因追溯至同一祖先拷贝的概率，也就是两个等位基因<strong>同源相同</strong>（identical by descent，IBD）的概率。理解这个定义的关键是区分”同源相同”与”状态相同”（identical by state，IBS）：两条序列在某个位点上都是 A，可能是同一祖先拷贝传下来的（IBD），也可能只是各自独立突变或恰好相同（IBS）；只有前者计入 <span class="math inline">\(F\)</span>。</p>
+<p>计算 <span class="math inline">\(F\)</span> 的标准方法是路径法。考虑一个个体的两个等位基因分别来自父方与母方，沿着系谱向上追溯，直到两条路径在共同祖先处汇合。若共同祖先的两个等位基因本身同源相同的概率为 <span class="math inline">\(F_A\)</span>，则</p>
+<p><span class="math display">\[F_I=\left(\frac12\right)^n(1+F_A)\]</span></p>
+<p>其中 <span class="math inline">\(n\)</span> 是这条近交环路上<strong>不计个体 <span class="math inline">\(I\)</span> 本身</strong>的个体数。指数 <span class="math inline">\(n\)</span> 的含义是：从 <span class="math inline">\(I\)</span> 的两个亲本出发，各向上追溯，路径上的每一次传递都使”恰好取到同一个拷贝”的概率减半。若共同祖先本身不近交（<span class="math inline">\(F_A=0\)</span>），则 <span class="math inline">\(F_I=(1/2)^n\)</span>。</p>
+</section>
+<section id="sec-11-4-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-3">近交系数的路径计算</h3>
+<p>一个具体例子：个体 <span class="math inline">\(I\)</span> 的两个亲本是半同胞（同一个父亲 <span class="math inline">\(A\)</span>、不同母亲）。这条近交环路是 <span class="math inline">\(I\to\)</span> 父亲 <span class="math inline">\(\to A\to\)</span> 母亲 <span class="math inline">\(\to I\)</span>，环路上不计 <span class="math inline">\(I\)</span> 本身的个体是父亲、<span class="math inline">\(A\)</span> 与母亲，共 <span class="math inline">\(n=3\)</span> 个，于是</p>
+<p><span class="math display">\[F_I=\left(\frac12\right)^3(1+F_A)=\frac18(1+0)=0.125\]</span></p>
+<p>这个结果与直接推理一致：<span class="math inline">\(I\)</span> 的两个等位基因分别来自两个半同胞亲本，而这两个亲本的父亲是同一个人，因此 <span class="math inline">\(I\)</span> 的两个等位基因有 <span class="math inline">\(1/2\times1/2\times1/2=1/8\)</span> 的概率都来自祖父 <span class="math inline">\(A\)</span> 的同一个拷贝。</p>
+<p>若存在多个近交环路，则把每个环路的贡献相加：</p>
+<p><span class="math display">\[F_I=\sum_{\text{环路}}\left(\frac12\right)^{n}(1+F_A)\]</span></p>
+<p>相加之所以成立，是因为不同环路对应的”同源相同”事件在共同祖先不近交时互斥。计算时要注意两件事：一是同一个共同祖先可能通过不同的路径出现多次，每一次都要单独算一个环路；二是共同祖先本身的 <span class="math inline">\(F_A\)</span> 必须已经算出，因此实际计算总是从系谱的最上层往下做。</p>
+</section>
+<section id="sec-11-4-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-4">近交对基因型频率的影响</h3>
+<p>近交不改变等位基因频率，只改变基因型频率。若群体中近交系数为 <span class="math inline">\(F\)</span>，则三种基因型的频率为</p>
+<p><span class="math display">\[f(AA)=p^2+Fpq,\qquad f(Aa)=2pq(1-F),\qquad f(aa)=q^2+Fpq\]</span></p>
+<p>杂合子频率被压缩到 <span class="math inline">\(2pq(1-F)\)</span>，纯合子按 <span class="math inline">\(p^2+Fpq\)</span> 与 <span class="math inline">\(q^2+Fpq\)</span> 分配。<span class="math inline">\(F=0\)</span> 退化为 HWE，<span class="math inline">\(F=1\)</span> 时杂合子完全消失。这个式子与后面种群结构一节的关系是：种群分化造成的杂合度下降，在数学形式上等价于某个 <span class="math inline">\(F\)</span>——这正是 F 统计量把”近交”与”分化”统一起来的原因（第 <a href="#sec-11-5-4" class="quarto-xref"><span>F 统计量的三个层次</span></a> 节）。</p>
+</section>
+<section id="sec-11-4-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-5">近交衰退</h3>
+<p><strong>近交衰退</strong>（inbreeding depression）指近交后代在活力、育性或生产性能上出现的衰减。它的机制有两个方向相反的解释。第一种是显性假说：群体里存在大量隐性有害等位基因，它们在杂合状态下被显性等位基因掩盖而得以存在；近交使隐性有害等位基因纯合的概率上升，于是有害表型表现出来。第二种是超显性假说：某些基因座的杂合子本身比两种纯合子都更适合，近交减少杂合子，直接降低适合度。</p>
+<p>区分这两种机制在实践上并不容易，因为它们预测的许多后果相同（近交衰退、杂交后恢复）。一个常用的判据是：如果衰退主要由隐性有害等位基因的纯合造成，那么有害等位基因的频率应该在群体里维持在一个由突变—选择平衡决定的水平，衰退的幅度随近交系数线性增加；如果是超显性，杂合子频率会在平衡选择下被主动维持。这两种机制在平衡选择一节还会回到桌面上（第 <a href="#sec-11-13-5" class="quarto-xref"><span>杂种优势与超显性的区分</span></a> 节）。</p>
+</section>
+<section id="sec-11-4-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-4-6">杂种优势</h3>
+<p><strong>杂种优势</strong>（heterosis，hybrid vigor）指杂交子代在生长、成活、繁殖能力或生产性能等方面优于双亲均值的现象。玉米是最经典的例子：两个自交系杂交得到的 <span class="math inline">\(F_1\)</span> 在株高、产量上都显著超过两个亲本。</p>
+<p>显性假说给出的解释很直接：每个自交系都积累了一批隐性有害等位基因（因为长期自交使它们纯合），<span class="math inline">\(F_1\)</span> 从另一个亲本那里得到显性等位基因，把这些有害基因的效应掩盖掉，于是两个亲本各自的缺陷在子代中互相补足。这个解释的一个推论是：如果把 <span class="math inline">\(F_1\)</span> 自交，在 <span class="math inline">\(F_2\)</span> 中有害纯合子会重新出现，优势随之下降——这正是育种实践中观察到的现象。</p>
+<p>超显性假说给出的解释则是杂合子本身更适合。两种解释的差别不在于”哪个更正确”，而在于它们对育种策略的暗示不同：显性假说预期通过聚合有利显性等位基因可以固定杂种优势，超显性假说则预期杂种优势必须靠维持杂合性来保持。农业上这两种情形都能见到，这也说明杂种优势本身是一个表型层面的现象，可以由不同的遗传机制实现。</p>
+</section>
+</section>
+<section id="sec-11-5" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-5">种群结构与遗传分化</h2>
+<section id="sec-11-5-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-1">距离隔离与亚群</h3>
+<p><strong>种群结构</strong>（population structure，也称种群分化，population subdivision）指由于地理等因素，群体中的个体不能随机交配的现象。个体更可能与邻近的个体交配，而不是与大陆另一端的同种个体交配，这种格局称为<strong>距离隔离</strong>（isolation by distance）。群体中地理位置上彼此靠近的个体组成的局部群体称为<strong>亚群</strong>（subpopulation，deme）。</p>
+<p>距离隔离在基因组上的表现是等位基因频率随地理距离渐变。一个常被引用的例子是 Duffy 血型基因座：<span class="math inline">\(FY*O\)</span> 等位基因在撒哈拉以南非洲的频率接近 100%，而在欧洲与亚洲大部分地区接近零。这个格局与疟疾流行区高度重合，<span class="math inline">\(FY*O\)</span> 纯合者红细胞表面缺少 Duffy 抗原，而这种抗原正是间日疟原虫入侵红细胞所需的受体，因此 <span class="math inline">\(FY*O\)</span> 在疟疾流行区具有选择优势。另一个例子是影响色素沉着的 <span class="math inline">\(OCA2\)</span> 区域：一个衍生型等位基因在欧洲人群中的频率由南向北递增，与肤色、虹膜颜色的地理分布一致。这两个例子说明，地理梯度既可能是选择的结果，也可能是迁移与漂变的结果，判断需要额外的证据。</p>
+</section>
+<section id="sec-11-5-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-2">Wahlund 效应</h3>
+<p>种群结构会造成一个系统性的后果：整个群体的杂合度低于按总等位基因频率预期的杂合度。这一现象称为<strong>Wahlund 效应</strong>（Wahlund effect），其机制是抽样上的”把不同的亚群混在一起算”。</p>
+<p>一个经典的三城市数据：三个城市各 100 人，MN 血型的基因型计数分别为 Kansas City 81/18/1（<span class="math inline">\(p=0.90\)</span>）、Hutchinson 25/50/25（<span class="math inline">\(p=0.50\)</span>）、Elkhart 1/18/81（<span class="math inline">\(p=0.10\)</span>）。三个城市各自都符合 HWE，但把 300 人合在一起看，观测计数是 107/86/107，而按总频率 <span class="math inline">\(p=0.50\)</span> 预期的 HWE 计数是 75/150/75：杂合子明显偏少。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;"><span class="math inline">\(N\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(A/A\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(A/a\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(a/a\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(p\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Kansas City</td>
+<td style="text-align: left;">100</td>
+<td style="text-align: left;">81</td>
+<td style="text-align: left;">18</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">0.90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hutchinson</td>
+<td style="text-align: left;">100</td>
+<td style="text-align: left;">25</td>
+<td style="text-align: left;">50</td>
+<td style="text-align: left;">25</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Elkhart</td>
+<td style="text-align: left;">100</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">18</td>
+<td style="text-align: left;">81</td>
+<td style="text-align: left;">0.10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">合计（观测）</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;">107</td>
+<td style="text-align: left;">86</td>
+<td style="text-align: left;">107</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">合计（按 HWE 预期）</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;">75</td>
+<td style="text-align: left;">150</td>
+<td style="text-align: left;">75</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+</tbody>
+</table>
+<p>这里的关键在于：<span class="math inline">\(A\)</span> 等位基因在三个亚群里分别高频、中频、低频，合并之后的频率是 0.50，但”一个人从亚群 1 抽一个配子、另一个人从亚群 3 抽一个配子”这种组合在随机交配假设下被高估了——真实情况是交配几乎总是发生在同一个亚群内部。因此合并群体的杂合度必然低于 <span class="math inline">\(2pq\)</span>。这个效应与近交在数学上同构：它相当于把整个群体看成一个近交系数为 <span class="math inline">\(F\)</span> 的群体，而 <span class="math inline">\(F\)</span> 的大小取决于亚群之间频率差异有多大。</p>
+</section>
+<section id="sec-11-5-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-3"><span class="math inline">\(F_{ST}\)</span> 的定义与推导</h3>
+<p>把 Wahlund 效应量化，就得到群体遗传学中最常用的分化度量 <span class="math inline">\(F_{ST}\)</span>。设基因座只有两个等位基因 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(a\)</span>，群体由两个大小同为 <span class="math inline">\(N\)</span> 的亚群组成，各自符合 HWE，<span class="math inline">\(A\)</span> 在两个亚群中的频率分别为 <span class="math inline">\(p_1\)</span> 与 <span class="math inline">\(p_2\)</span>，在整个群体中的频率为 <span class="math inline">\(p=(p_1+p_2)/2\)</span>。</p>
+<p><strong>实际的杂合度</strong>是各亚群杂合度的平均：</p>
+<p><span class="math display">\[H_S=\frac{N\cdot2p_1(1-p_1)+N\cdot2p_2(1-p_2)}{2N}=p_1(1-p_1)+p_2(1-p_2)\]</span></p>
+<p><strong>预期的杂合度</strong>是假设整个群体随机交配时应有的杂合度：</p>
+<p><span class="math display">\[H_T=2p(1-p)\]</span></p>
+<p>两者的差值除以预期值，就是杂合度相对减少的比例：</p>
+<p><span class="math display">\[F_{ST}=1-\frac{H_S}{H_T}=\frac{H_T-H_S}{H_T}\]</span></p>
+<p><span class="math inline">\(F_{ST}\)</span> 的取值范围是 0 到 1。<span class="math inline">\(F_{ST}=0\)</span> 表示亚群之间等位基因频率没有差异，<span class="math inline">\(F_{ST}=1\)</span> 表示亚群之间完全分化（一个亚群固定了 <span class="math inline">\(A\)</span>，另一个固定了 <span class="math inline">\(a\)</span>）。代入上面的三城市数据：<span class="math inline">\(H_S=(0.18+0.50+0.18)/3\approx0.287\)</span>（恰好等于观测杂合子比例 <span class="math inline">\(86/300\)</span>），<span class="math inline">\(H_T=2\times0.5\times0.5=0.5\)</span>，<span class="math inline">\(F_{ST}=1-0.287/0.5\approx0.43\)</span>。一个更温和的例子：两个亚群各 100 个体，<span class="math inline">\(p_1=0.4\)</span>、<span class="math inline">\(p_2=0.6\)</span>，则 <span class="math inline">\(H_S=0.48\)</span>、<span class="math inline">\(H_T=0.5\)</span>、<span class="math inline">\(F_{ST}=0.04\)</span>。</p>
+<p><span class="math inline">\(F_{ST}\)</span> 的直观含义可以这样理解：如果把亚群之间的频率差异全部归因于”亚群彼此隔离后各自漂变”，<span class="math inline">\(F_{ST}\)</span> 就是”亚群内杂合度相对于总群体杂合度减少了多少比例”。因为这个解释不依赖特定的模型，<span class="math inline">\(F_{ST}\)</span> 在实践中被广泛用作”分化程度”的通用指标；也正因为它不依赖模型，当亚群之间存在迁移、选择或非随机交配时，<span class="math inline">\(F_{ST}\)</span> 的数值不能直接换算成”分化时间”，这是使用它时最常见的误读。</p>
+</section>
+<section id="sec-11-5-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-4">F 统计量的三个层次</h3>
+<p><span class="math inline">\(F_{ST}\)</span> 是 Wright 提出的 F 统计量体系中的一个。三个量分别回答三个不同层次的问题：</p>
+<ul>
+<li><span class="math inline">\(F_{IS}\)</span>：个体（individual）相对于其所在亚群（subpopulation）的杂合度减少，度量亚群<strong>内部</strong>的近交或选型交配；</li>
+<li><span class="math inline">\(F_{ST}\)</span>：亚群（subpopulation）相对于总群体（total）的杂合度减少，度量亚群<strong>之间</strong>的分化；</li>
+<li><span class="math inline">\(F_{IT}\)</span>：个体（individual）相对于总群体（total）的杂合度减少，是前两者的合成。</li>
+</ul>
+<p>三者满足一个简洁的关系：</p>
+<p><span class="math display">\[(1-F_{IT})=(1-F_{IS})(1-F_{ST})\]</span></p>
+<p>这个式子的含义是：个体相对于总群体的杂合度保留比例，等于个体相对于亚群的保留比例乘以亚群相对于总群体的保留比例。<span class="math inline">\(F_{IS}\)</span> 与 <span class="math inline">\(F_{ST}\)</span> 可以同时不为零——一个群体完全可以既在亚群内部近交，又在亚群之间分化。实际数据分析中通常用 Weir 与 Cockerham 提出的估计方法，它把多个基因座、多个等位基因、样本量不等的情形统一处理，是目前 <span class="math inline">\(F_{ST}\)</span> 估计的标准做法。</p>
+</section>
+<section id="sec-11-5-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-5">主成分分析</h3>
+<p>给定一批基因组数据，怎样发现群体结构的存在？最直接的做法是主成分分析（principal component analysis，PCA）。把每个个体在一组 SNP 上的基因型写成一行，编码为 0、1、2（代表携带的替代等位基因拷贝数），得到一个个体数乘以位点数的基因型矩阵，然后对这个矩阵做降维，提取解释方差最大的几个主成分。</p>
+<p>结果往往惊人地直观：对欧洲人群做 PCA，前两个主成分的散点图几乎就是欧洲地图的轮廓，意大利人、芬兰人、德国人各自聚成有明确地理意义的簇。原因是相邻人群之间的基因流与共同的历史使他们的等位基因频率相似，而 PCA 正是把这种相似性提取出来。</p>
+<p>PCA 有两个必须记住的局限。第一，主成分本身难以解释：第一个主成分是许多位点的加权和，它”代表”什么地理或历史过程，需要额外的证据。第二，PCA 假设位点之间相互独立，而连锁不平衡（linkage disequilibrium，LD）使相邻 SNP 高度相关，几个强连锁的位点就能主导一个主成分。因此实际分析前通常要先做 LD 剪除，去掉彼此平方相关系数 <span class="math inline">\(r^2\)</span> 超过某个阈值的位点，否则得到的”结构”可能只是某一段染色体的结构。</p>
+</section>
+<section id="sec-11-5-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-5-6">聚类分析</h3>
+<p>第二类方法是基于模型的聚类，STRUCTURE 与 ADMIXTURE 是其中最常用的两个程序。它们的输出是同一类图：每个个体是一根细长的竖线，被分割成 <span class="math inline">\(K\)</span> 种颜色的片段，每种颜色代表该个体在 <span class="math inline">\(K\)</span> 个假设祖先群体中的估计成员比例。<span class="math inline">\(K\)</span> 由分析者预先指定；每增加一个 <span class="math inline">\(K\)</span>，就会把前一个 <span class="math inline">\(K\)</span> 得到的某个簇再拆开。</p>
+<p>这种图在文献里出现得极多，也极容易被过度解读。它的局限有三条。第一，它没有真实的历史模型：观测到的颜色组合可以由多种历史情形产生（近期混合、长期隔离后二次接触、采样方式造成的假象），图本身不能区分它们。第二，它不提供对混合的正式统计检验——“看起来有几种颜色”不是检验。第三，它同样假设位点之间独立，不考虑背景 LD，因此强连锁的区域会驱动聚类结果。</p>
+<p>正因为如此，近年来的综述反复强调：把 STRUCTURE/ADMIXTURE 的条形图当作”混合的证据”是不安全的，它更适合作为探索性的描述工具；对混合的检验需要下面第 <a href="#sec-11-8-3" class="quarto-xref"><span>漂变路径与 f 统计量</span></a> 节介绍的 f 统计量。</p>
+</section>
+</section>
+<section id="sec-11-6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-6">遗传漂变与有效群体大小</h2>
+<section id="sec-11-6-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-1">漂变的定义与后果</h3>
+<p><strong>遗传漂变</strong>（genetic drift）指在小种群中，由于随机因素（而非自然选择）导致的等位基因频率在世代之间的随机变化。它的来源不需要任何生物学机制，只需要一件事实：下一代携带的基因拷贝是从上一代的基因库里抽出来的，抽样就有误差。</p>
+<p>抽样误差的大小与样本量成反比。在一个无限大的群体里，“抽 2N 个拷贝”的过程不产生误差；在只有几十个个体的群体里，同一过程会产生可观的波动。因此漂变的强度由群体大小决定，而与等位基因本身的功能无关——这是漂变与选择最根本的区别，也是”中性”这一概念得以成立的前提。</p>
+<p>漂变的直接后果是杂合度逐代下降。即使交配完全随机，小种群里的个体也比大种群里的个体更可能与亲戚交配，于是杂合度下降、纯合度上升。近交系数与杂合度在有限群体里的变化与第 <a href="#sec-11-4-4" class="quarto-xref"><span>近交对基因型频率的影响</span></a> 节的式子在形式上完全一样，只是这里的 <span class="math inline">\(F\)</span> 不是由交配方式造成的，而是由抽样造成的。</p>
+</section>
+<section id="sec-11-6-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-2">奠基者效应与瓶颈效应</h3>
+<p>两种特殊情形在群体遗传学里被反复讨论。<strong>奠基者效应</strong>（founder effect）指少数个体建立新群体时，新群体只携带祖先群体变异的一小部分，等位基因频率因此与祖先群体相差甚远。<strong>瓶颈效应</strong>（bottleneck effect）指群体规模在某个时期急剧下降，随后恢复；下降期间漂变的作用被放大，稀有等位基因大量丢失。</p>
+<p>两者在遗传上的后果相似（多样性下降、频率偏离），差别在于瓶颈之后群体规模恢复，漂变重新变慢，而奠基之后的新群体可能长期保持小规模。近交衰退在两种情形下都会出现，因为杂合度的损失在小群体里无法靠”恢复群体大小”迅速补回——这正是保护遗传学关心种群数量历史的原因。</p>
+</section>
+<section id="sec-11-6-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-3">固定概率与固定时间</h3>
+<p>漂变的最终结局是等位基因固定或丢失。一个中性等位基因最终固定的概率恰好等于它的初始频率：这个结论可以这样理解——在没有任何选择压力的情况下，<span class="math inline">\(2N\)</span> 个基因拷贝在最终时刻”哪一个的拷贝被留下”是等可能的，因此初始频率为 <span class="math inline">\(p\)</span> 的等位基因有 <span class="math inline">\(p\)</span> 的机会成为最终唯一的版本。</p>
+<p>由此得到两个常用结论。一个新突变在刚出现时只有一个拷贝，频率为 <span class="math inline">\(1/(2N)\)</span>，因此它最终固定的概率只有 <span class="math inline">\(1/(2N)\)</span>——绝大多数新突变会丢失。附录 B 给出了这个结论的完整推导。一旦它被固定，所需的平均时间约为 <span class="math inline">\(4N\)</span> 代；也就是说，群体越小，漂变既越快又越不可逆。</p>
+</section>
+<section id="sec-11-6-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-4">Wright–Fisher 模型</h3>
+<p>把”有限抽样”这件事写成可以计算的模型，就是 Wright–Fisher 模型。模型描述一个二倍体、世代不重叠的群体，每代有 <span class="math inline">\(N\)</span> 个个体、<span class="math inline">\(2N\)</span> 个基因拷贝，并假定随机交配、无选择、无突变、无迁移、群体大小恒定。附录 B 给出了这个模型的完整推导与常见替代模型，这里只取它的两个结论。</p>
+<p>设某基因座有两个等位基因 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(a\)</span>，第 <span class="math inline">\(t\)</span> 代 <span class="math inline">\(A\)</span> 的拷贝数为 <span class="math inline">\(X_t\)</span>、频率为 <span class="math inline">\(p_t=X_t/(2N)\)</span>。下一代的拷贝数服从二项分布：</p>
+<p><span class="math display">\[X_{t+1}\mid X_t\sim\mathrm{Binomial}(2N,\,p_t)\]</span></p>
+<p>因此频率的均值与方差为</p>
+<p><span class="math display">\[E(p_{t+1})=p_t,\qquad \mathrm{Var}(p_{t+1})=\frac{p_t(1-p_t)}{2N}\]</span></p>
+<p>均值不变说明模型没有方向性；方差与 <span class="math inline">\(1/(2N)\)</span> 成正比说明群体越小摆动越大。<span class="math inline">\(p=0.5\)</span> 时摆动最大，<span class="math inline">\(p\)</span> 接近 0 或 1 时摆动变小。把这个过程逐代重复，等位基因频率就做一次随机游走，最终必然撞到 0 或 1 这两个边界——这就是”漂变导致固定或丢失”的数学图像。</p>
+</section>
+<section id="sec-11-6-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-5">有效群体大小</h3>
+<p>真实群体几乎不满足 Wright–Fisher 模型的全部假设，于是引入<strong>有效群体大小</strong>（effective population size，<span class="math inline">\(N_e\)</span>）：一个在遗传漂变强度上与实际群体等价的理想 Wright–Fisher 群体的大小。换句话说，<span class="math inline">\(N_e\)</span> 回答的是”这个群体在遗传上的’有效’规模相当于多少个个体的理想群体”。</p>
+<p><strong>普查群体大小</strong>（census population size）是群体中个体的总数。两者往往相差很大：人类有几十亿个体，但遗传学估计出的 <span class="math inline">\(N_e\)</span> 只有两万左右（见第 <a href="#sec-11-6-8" class="quarto-xref"><span>由 \theta 估计有效群体大小</span></a> 节）。造成差异的原因正是理想模型的假设被破坏：性比不等、世代重叠、繁殖成功率偏斜、群体大小的历史波动。</p>
+</section>
+<section id="sec-11-6-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-6">性比不等</h3>
+<p>第一个可计算的偏离是性比不等。设有 <span class="math inline">\(N_f\)</span> 个雌性与 <span class="math inline">\(N_m\)</span> 个雄性，每个后代由随机选出的一个雌性和一个雄性产生。若雌雄两性的等位基因频率相同（否则会在几代内趋同），则下一代的等位基因频率是</p>
+<p><span class="math display">\[p'=\frac12p_m+\frac12p_f\]</span></p>
+<p>其方差为</p>
+<p><span class="math display">\[\mathrm{Var}(p')=\frac14\frac{p(1-p)}{2N_m}+\frac14\frac{p(1-p)}{2N_f}=\frac{p(1-p)}{2N_e}\]</span></p>
+<p>令上式与理想群体的方差 <span class="math inline">\(p(1-p)/(2N_e)\)</span> 相等，得到</p>
+<p><span class="math display">\[N_e=\frac{4N_mN_f}{N_m+N_f}\]</span></p>
+<p>这个式子有几个值得注意的性质。当雌雄数量相等时 <span class="math inline">\(N_e=N_m+N_f\)</span>，即有效群体大小等于个体总数；一旦性比偏离 1∶1，<span class="math inline">\(N_e\)</span> 迅速下降——极端情形下（<span class="math inline">\(N_m\to0\)</span>）<span class="math inline">\(N_e\to0\)</span>。这解释了一个反直觉的现象：一个有 1000 个雌性与 50 个雄性的群体，<span class="math inline">\(N_e=4\times1000\times50/1050\approx190\)</span>，而不是 1050。繁殖成功率偏斜（少数个体贡献绝大多数后代）与性比不等在数学上同构，都会使 <span class="math inline">\(N_e\)</span> 远小于个体数。</p>
+</section>
+<section id="sec-11-6-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-7">群体大小的波动</h3>
+<p>第二个偏离是群体大小随时间变化。在 Wright–Fisher 模型里，杂合度按</p>
+<p><span class="math display">\[H_{t+1}=\left(1-\frac{1}{2N}\right)H_t\]</span></p>
+<p>逐代衰减。<span class="math inline">\(N\)</span> 恒定时可以把它写成指数形式；但如果 <span class="math inline">\(N\)</span> 逐代不同，<span class="math inline">\(H_t=H_0\prod(1-1/(2N_i))\)</span>，衰减的快慢由各代 <span class="math inline">\(N_i\)</span> 共同决定。令总衰减量等于一个大小恒为 <span class="math inline">\(N_e\)</span> 的理想群体，得到</p>
+<p><span class="math display">\[\frac{1}{N_e}=\frac{1}{t}\sum_{i=1}^{t}\frac{1}{N_i}\]</span></p>
+<p>即 <span class="math inline">\(N_e\)</span> 是各代 <span class="math inline">\(N_i\)</span> 的<strong>调和平均</strong>。调和平均的性质是被小值主导：只要历史上有过一段小规模时期，长期的 <span class="math inline">\(N_e\)</span> 就会被它拉低。</p>
+<p>一个例子：在过去 100 代里，有 1 代的群体大小是 10，其余 99 代都是 1000，则</p>
+<p><span class="math display">\[\frac{1}{N_e}=\frac{1}{100}\left(\frac{1}{10}+\frac{99}{1000}\right)=0.00199,\qquad N_e\approx503\]</span></p>
+<p>仅仅一代的瓶颈，就把有效群体大小从 1000 拉到约 500。这正是人类 <span class="math inline">\(N_e\)</span> 远小于当前人口数的直接原因：现代人类的历史上有多次种群规模很小的时期，而当前的几十亿个体只占历史的一小段时间。调和平均的另一个推论是：物种的遗传多样性主要由它经历过的最小规模决定，而不是由它现在有多少个体决定。</p>
+</section>
+<section id="sec-11-6-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-6-8">由 <span class="math inline">\(\theta\)</span> 估计有效群体大小</h3>
+<p><span class="math inline">\(\theta=4N_e\mu\)</span> 把两个未知量乘在一起，因此要从序列数据里估计 <span class="math inline">\(N_e\)</span>，必须先独立估计突变率 <span class="math inline">\(\mu\)</span>。有了 <span class="math inline">\(\mu\)</span>，估计就变得直接：</p>
+<p><span class="math display">\[N_e=\frac{\theta}{4\mu}\]</span></p>
+<p>以人类为例：核苷酸多样性 <span class="math inline">\(\pi\approx0.001\)</span>（每 1 000 个位点约 1 个差异），突变率 <span class="math inline">\(\mu\approx1.2\times10^{-8}\)</span> 每位点每代，于是</p>
+<p><span class="math display">\[N_e\approx\frac{0.001}{4\times1.2\times10^{-8}}\approx2.1\times10^4\]</span></p>
+<p>也就是说，人类的有效群体大小约为两万。这个数字与”几十亿人”的反差，是遗传漂变一节最重要的经验事实：决定人类遗传多样性水平的不是今天的个体数，而是长期的有效群体大小。</p>
+<p>估计 <span class="math inline">\(N_e\)</span> 还有另一条路径：直接测量等位基因频率的世代间方差（适用于性比不等的情形）或杂合度的衰减速率（适用于群体大小波动的情形）。两条路径给出的 <span class="math inline">\(N_e\)</span> 常常不同，因为它们各自对不同的偏离敏感；这也是为什么文献里的 <span class="math inline">\(N_e\)</span> 数值必须注明是用哪种方法估的。</p>
+</section>
+</section>
+<section id="sec-11-7" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-7">溯祖理论与中性参数</h2>
+<section id="sec-11-7-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-1">溯祖过程</h3>
+<p>Wright–Fisher 模型是”向前看”的：给定这一代的频率，推算下一代的频率。溯祖理论（coalescent theory）把方向反过来，从今天的样本出发，向过去追溯它们的祖先。两种方法描述的是同一个过程，但溯祖在计算上往往更方便，因为它只需要追踪样本的谱系，而不需要追踪整个群体。</p>
+<p>在单倍体群体里，如果两个个体在上一代有同一个亲本，就说代表这两个个体的祖先谱系发生了<strong>溯祖</strong>（coalescence）。样本的全部序列追溯到它们共同祖先的谱系，就构成这个样本的<strong>谱系</strong>（genealogy）。溯祖理论的全部内容，就是计算这个谱系的形状（各分支的长度）与群体大小、突变率、群体历史之间的关系。</p>
+</section>
+<section id="sec-11-7-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-2">两条序列的溯祖时间</h3>
+<p>先看最简单的情形：一个单倍体群体有 <span class="math inline">\(2N\)</span> 个基因拷贝，群体大小恒定。任取两条序列，它们在上一代来自同一个拷贝的概率是 <span class="math inline">\(1/(2N)\)</span>，因此经过 <span class="math inline">\(t\)</span> 代仍未溯祖的概率是</p>
+<p><span class="math display">\[P(\text{未溯祖})=\left(1-\frac{1}{2N}\right)^t\approx e^{-t/(2N)}\]</span></p>
+<p>这里用到了指数函数的一个常用近似：<span class="math inline">\((1-x)^t\approx e^{-tx}\)</span>（当 <span class="math inline">\(x\)</span> 很小时）。如果把时间单位换成 <span class="math inline">\(2N\)</span> 代，上式就变成 <span class="math inline">\(e^{-t}\)</span>——也就是说，<strong>在以 <span class="math inline">\(2N\)</span> 代为单位的时间尺度上，溯祖时间服从速率参数为 1 的指数分布</strong>。这个换算看似平凡，却是溯祖理论的核心技巧：所有谱系计算都在”<span class="math inline">\(2N\)</span> 代”这个单位下进行，群体大小只作为时间尺度出现一次。</p>
+<p>速率参数为 1 的指数分布，其均值与方差都等于 1，因此两条序列的期望溯祖时间是 1 个单位，即 <span class="math inline">\(2N\)</span> 代。二倍体群体里”两个拷贝”的讨论完全相同，只是把 <span class="math inline">\(2N\)</span> 换成 <span class="math inline">\(2N_e\)</span>。一个直接的应用：两条序列平均相差的位点数等于两条谱系分支长度之和乘以突变率，</p>
+<p><span class="math display">\[E(\theta_\pi)=2\cdot E(T_2)\cdot 2N_e\mu=4N_e\mu\]</span></p>
+<p>这正是 <span class="math inline">\(\theta_\pi\)</span> 作为 <span class="math inline">\(\theta=4N_e\mu\)</span> 无偏估计的来源。</p>
+</section>
+<section id="sec-11-7-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-3"><span class="math inline">\(n\)</span> 条序列与谱系总长</h3>
+<p>样本里有 <span class="math inline">\(n\)</span> 条序列时，溯祖按”逐个合并”的方式进行：<span class="math inline">\(n\)</span> 条谱系中任意两条溯祖的速率为 <span class="math inline">\(\binom{n}{2}\)</span>，因此从 <span class="math inline">\(n\)</span> 条合并到 <span class="math inline">\(n-1\)</span> 条所需的期望时间为</p>
+<p><span class="math display">\[E(T_n)=\frac{1}{\binom{n}{2}}=\frac{2}{n(n-1)}\]</span></p>
+<p>指数分布具有可加性，因此把各阶段相加就得到”从 <span class="math inline">\(n\)</span> 条谱系合并到 1 条”（即到达最近共同祖先，most recent common ancestor，MRCA）的期望时间：</p>
+<p><span class="math display">\[E(T_{\mathrm{MRCA}})=\sum_{k=2}^{n}\frac{2}{k(k-1)}=2\left(1-\frac{1}{n}\right)\]</span></p>
+<p>换成以代为单位，约为 <span class="math inline">\(4N_e(1-1/n)\)</span> 代。</p>
+<p>更有用的是谱系的总分支长度：</p>
+<p><span class="math display">\[E(T_{\mathrm{tot}})=\sum_{k=2}^{n}k\cdot E(T_k)=2\sum_{i=1}^{n-1}\frac{1}{i}\]</span></p>
+<p>这个式子说明了溯祖过程的一个反直觉特征：<strong>谱系的大部分长度集中在最后几次合并上</strong>。<span class="math inline">\(n=2\)</span> 的那一段只占两条谱系，却要等 1 个单位时间；而 <span class="math inline">\(n\)</span> 很大时的许多次快速合并只贡献很短的总长度。因此样本量增加虽然会增加总分支长度（从而增加分离位点数），但增加得越来越慢。</p>
+</section>
+<section id="sec-11-7-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-4"><span class="math inline">\(\theta\)</span> 与两个估计量的期望</h3>
+<p>在无限位点模型下，谱系上任何一条分支上发生的突变都会引入一个分离位点，因此分离位点数正比于谱系总长度：</p>
+<p><span class="math display">\[E(S)=\mu\cdot E(T_{\mathrm{tot}})\cdot 2N_e=\theta\sum_{i=1}^{n-1}\frac{1}{i}\]</span></p>
+<p>由此直接得到 Watterson 估计量 <span class="math inline">\(\hat\theta_W=S/\sum_{i=1}^{n-1}1/i\)</span>，也解释了第 <a href="#sec-11-2-1" class="quarto-xref"><span>分离位点与 \theta_W</span></a> 节那个分母的来历：它正是样本量为 <span class="math inline">\(n\)</span> 的谱系总分支长度（以 <span class="math inline">\(2N_e\)</span> 代为单位的一半）。</p>
+<p>同理，<span class="math inline">\(\hat\theta_\pi\)</span> 的期望是 <span class="math inline">\(\theta\)</span>，因为两条序列的期望溯祖时间是 <span class="math inline">\(2N_e\)</span> 代。这个推导还给出了两个估计量关系的严格表述：<strong>在中性、群体大小恒定、无限位点的模型下，<span class="math inline">\(\hat\theta_W\)</span> 与 <span class="math inline">\(\hat\theta_\pi\)</span> 都无偏地估计同一个参数</strong>；两者不相等，说明模型至少有一条假设不成立。</p>
+</section>
+<section id="sec-11-7-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-5">Tajima’s <span class="math inline">\(D\)</span></h3>
+<p>把两个估计量的差别标准化，就得到最常用的中性检验：</p>
+<p><span class="math display">\[D=\frac{\hat\theta_\pi-\hat\theta_W}{\sqrt{\mathrm{Var}(\hat\theta_\pi-\hat\theta_W)}}\]</span></p>
+<p><span class="math inline">\(D&lt;0\)</span> 表示 <span class="math inline">\(\hat\theta_\pi&lt;\hat\theta_W\)</span>，即分离位点多但多为稀有变异；<span class="math inline">\(D&gt;0\)</span> 表示相反的情况。<span class="math inline">\(D\)</span> 接近 0 是中性模型的预期；显著偏离 0 则需要解释。</p>
+<p>解释时必须小心，因为<strong>同一方向的偏离可以由不同原因造成</strong>：</p>
+<ul>
+<li><span class="math inline">\(D&lt;0\)</span>：群体近期扩张（新突变来不及扩散，稀有变异过多）或纯化选择（有害突变被压在低频）；</li>
+<li><span class="math inline">\(D&gt;0\)</span>：平衡选择（中等频率等位基因被主动维持）或群体收缩、种群结构造成的频率差异。</li>
+</ul>
+<p>这正是中性检验的典型困境：人口史与选择都会改变频率谱，而单个统计量无法区分它们。Tajima’s <span class="math inline">\(D\)</span> 的真正价值不在于”证明选择”，而在于提示”这里有东西值得解释”，并且与基因组上其他区域比较时，选择造成的偏离是局部的，而人口史造成的偏离是全局的（第 <a href="#sec-11-12-1" class="quarto-xref"><span>基因组扫描与离群值方法</span></a> 节）。</p>
+</section>
+<section id="sec-11-7-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-6">人口史在谱系上的痕迹</h3>
+<p>溯祖时间期望 <span class="math inline">\(2N_e\)</span> 这个结论隐含了”群体大小恒定”。一旦群体大小随时间变化，谱系的形状就会系统性地改变：</p>
+<ul>
+<li><strong>群体扩张</strong>：现在的谱系更容易在较近的时间内溯祖，因此<strong>内部枝变短、末梢枝相对变长</strong>，整个谱系呈现星状；</li>
+<li><strong>群体收缩</strong>：现在的谱系要追溯更久才能相遇，因此<strong>内部枝变长、末梢枝相对变短</strong>。</li>
+</ul>
+<p>这个规律是推断人口史的基础：序列数据里”稀有变异多”（<span class="math inline">\(D&lt;0\)</span>）与”星状谱系”是同一件事的两面，都指向近期扩张。人类群体走出非洲后的扩张、许多病原体在宿主内的新发感染，都留下过这类痕迹。</p>
+</section>
+<section id="sec-11-7-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-7-7">由基因组推断历史有效群体大小</h3>
+<p>一条谱系只提供一次抽样，而基因组提供了成千上万次。由于重组，同一条染色体上不同区段的谱系彼此不同，每个区段都是群体的一次独立抽样，它们的最近共同祖先时间各不相同。如果在某个历史时期群体很小，那个时期的溯祖速率就高，于是<strong>许多区段的谱系会在那个时间深度上集中出现溯祖事件</strong>；反之群体很大时，溯祖事件稀少。</p>
+<p>把基因组按区段切开，统计各区段溯祖时间的分布，就能反推出群体大小随时间的变化曲线。PSMC（pairwise sequentially Markovian coalescent）用单个二倍体基因组的两条同源染色体做这件事，MSMC 把它扩展到多个基因组，Relate 等方法则进一步估计完整的谱系结构。这些方法给出的曲线显示，现代人类有效群体大小在历史上长期处于几万人的量级，在走出非洲前后经历过瓶颈，随后随农业出现而扩张。Simons 基因组多样性计划对 142 个群体的 300 个基因组所做的分析，正是这类工作最系统的代表。</p>
+<p>需要强调的是，这些曲线估计的是<strong>历史有效群体大小</strong>，不是历史人口数；它们同时受迁移、群体结构与选择的影响，因此曲线上的一次”瓶颈”未必对应一次真实的人口灾难。</p>
+</section>
+</section>
+<section id="sec-11-8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-8">基因流与遗传混合</h2>
+<section id="sec-11-8-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-8-1">基因流、混合与种群结构</h3>
+<p><strong>基因流</strong>（gene flow）指原先彼此隔离、几乎或完全没有繁殖交流的群体成员之间发生交配（或繁殖）。<strong>遗传混合</strong>（genetic admixture）指两个或多个遗传上不同的群体在某次事件中混合。<strong>种群结构</strong>则相反：不同的群体彼此隔离，各自经历独立的遗传漂变，从而导致群体间等位基因频率的差异。</p>
+<p>三者是同一组过程的两面：隔离使频率差异累积（结构），基因流使差异被抹平（混合）。它们在时间上可以交替发生——一个群体先隔离分化，再发生二次接触并混合，随后又部分隔离。因此判断”两个群体之间现在有多近”很容易，判断”它们历史上是否混合过、混合了多少”才是困难的问题。</p>
+</section>
+<section id="sec-11-8-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-8-2">聚类图给出的证据及其局限</h3>
+<p>第 <a href="#sec-11-5-6" class="quarto-xref"><span>聚类分析</span></a> 节已经说明 STRUCTURE/ADMIXTURE 条形图的两个局限：没有真实的历史模型，也不提供正式检验。把这几点具体化：条形图上”某个个体一半颜色 A、一半颜色 B”既可能来自近期的一次真实混合，也可能来自该个体来自一个结构化群体中被错误划分的亚群，还可能来自采样时把两个群体混在一起。Lawson 等人的综述因此建议把这类图当作探索性描述，并配合其他证据（f 统计量、混合时间估计、古 DNA）一起解读。</p>
+</section>
+<section id="sec-11-8-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-8-3">漂变路径与 f 统计量</h3>
+<p>检验混合的正式框架来自 f 统计量，它的核心思想是把”漂变”重新定义成频率沿系统发育树上的一条边的变化。设群体 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(B\)</span> 的某个等位基因频率分别为 <span class="math inline">\(a'\)</span> 与 <span class="math inline">\(b'\)</span>，则 <span class="math inline">\(a'-b'\)</span> 就是”沿着从共同祖先到 <span class="math inline">\(A\)</span> 与 <span class="math inline">\(B\)</span> 的两条路径上累积的漂变之差”。两条路径如果<strong>不重叠</strong>，它们的漂变彼此独立，协方差为零：</p>
+<p><span class="math display">\[E\big[(x'-y')(x'-z')\big]=0\quad(\text{当 }x\!-\!y\text{ 与 }x\!-\!z\text{ 两条路径不重叠时})\]</span></p>
+<p>这个”不重叠路径的乘积期望为零”的性质，是所有 f 统计量的基础。有了它，三个统计量可以这样定义：</p>
+<p><span class="math display">\[F_2(A,B)=E\big[(a'-b')^2\big]\]</span></p>
+<p><span class="math display">\[F_3(C;A,B)=E\big[(c'-a')(c'-b')\big]\]</span></p>
+<p><span class="math display">\[F_4(A,E;D,C)=E\big[(a'-e')(d'-c')\big]\]</span></p>
+<p><span class="math inline">\(F_2\)</span> 是两个群体之间的”漂变距离”（可以理解为树上连接它们的路径长度）；<span class="math inline">\(F_3\)</span> 衡量 <span class="math inline">\(C\!-\!A\)</span> 与 <span class="math inline">\(C\!-\!B\)</span> 两条漂变路径的重叠程度；<span class="math inline">\(F_4\)</span> 衡量 <span class="math inline">\(A\!-\!E\)</span> 与 <span class="math inline">\(D\!-\!C\)</span> 两条路径的重叠程度。</p>
+</section>
+<section id="sec-11-8-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-8-4"><span class="math inline">\(F_3\)</span> 检验与 <span class="math inline">\(F_4\)</span> 比率</h3>
+<p>如果群体历史是一棵普通的二叉树（没有混合），那么 <span class="math inline">\(C\!-\!A\)</span> 与 <span class="math inline">\(C\!-\!B\)</span> 两条路径只在”从 <span class="math inline">\(C\)</span> 到它与 <span class="math inline">\(A\)</span>、<span class="math inline">\(B\)</span> 的共同祖先”这一段上重叠，重叠部分对应一条正长度的边，因此</p>
+<p><span class="math display">\[F_3(C;A,B)\ge0\]</span></p>
+<p>这就是三群体检验：<strong><span class="math inline">\(F_3\)</span> 显著为负，说明群体 <span class="math inline">\(C\)</span> 的历史不能用二叉树解释，最自然的解释是 <span class="math inline">\(C\)</span> 是由与 <span class="math inline">\(A\)</span>、<span class="math inline">\(B\)</span> 相关的两个来源混合而成的</strong>。为什么混合会让 <span class="math inline">\(F_3\)</span> 变负？因为此时 <span class="math inline">\(C\!-\!A\)</span> 与 <span class="math inline">\(C\!-\!B\)</span> 各有两条可能的路径，两条路径分别以混合比例 <span class="math inline">\(\alpha\)</span> 与 <span class="math inline">\(1-\alpha\)</span> 被取到；四种路径组合里，有的组合在相反方向上重叠，贡献负值，抵消了其余的正贡献。</p>
+<p><span class="math inline">\(F_3\)</span> 与 <span class="math inline">\(F_2\)</span> 之间还有一个有用的恒等式：</p>
+<p><span class="math display">\[F_3(C;A,B)=\frac12\big[F_2(C,A)+F_2(C,B)-F_2(A,B)\big]\]</span></p>
+<p>它说明 <span class="math inline">\(F_3\)</span> 实际上是”从 <span class="math inline">\(C\)</span> 到 <span class="math inline">\(A\)</span>、从 <span class="math inline">\(C\)</span> 到 <span class="math inline">\(B\)</span> 的距离之和减去 <span class="math inline">\(A\)</span> 到 <span class="math inline">\(B\)</span> 的距离”，在树上是三角形不等式取等号的特殊情形；混合会让这个”三角形”变成不成立的形状。</p>
+<p><span class="math inline">\(F_4\)</span> 的用处是估计混合比例。若群体 <span class="math inline">\(D\)</span> 由来自 <span class="math inline">\(E\)</span> 支系与 <span class="math inline">\(C\)</span> 支系的血统按 <span class="math inline">\(\alpha:1-\alpha\)</span> 混合而成，而 <span class="math inline">\(B\)</span> 是一个”纯” <span class="math inline">\(C\)</span> 支系的群体，则</p>
+<p><span class="math display">\[\alpha=\frac{F_4(A,E;D,C)}{F_4(A,E;D,B)}\]</span></p>
+<p>这个比率之所以成立，是因为 <span class="math inline">\(D\!-\!C\)</span> 路径中只有比例为 <span class="math inline">\(\alpha\)</span> 的那一部分与 <span class="math inline">\(A\!-\!E\)</span> 路径重叠，而 <span class="math inline">\(B\!-\!C\)</span> 路径则是完整地重叠。</p>
+</section>
+<section id="sec-11-8-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-8-5">尼安德特人混合的检验</h3>
+<p>f 统计量最著名的应用是检验现代人是否与尼安德特人发生过混合。取非洲人群 <span class="math inline">\(P_1\)</span>、非非洲人群 <span class="math inline">\(P_2\)</span>、尼安德特人 <span class="math inline">\(P_3\)</span> 与黑猩猩 <span class="math inline">\(P_4\)</span>，检验</p>
+<p><span class="math display">\[F_4(P_1,P_2;P_3,P_4)=E\big[(p_1'-p_2')(p_3'-p_4')\big]\]</span></p>
+<p>在”非非洲人与非洲人同源、尼安德特人是外群”的二叉树模型下，这个量应当为零。实际数据给出显著非零的结果，说明非非洲人与尼安德特人共享一段非洲人没有的漂变历史——最直接的解释就是基因流。用 <span class="math inline">\(F_4\)</span> 比率估计混合比例，得到非非洲人基因组中约 1%–2% 的序列来自尼安德特人。</p>
+<p>古 DNA 把这个故事推进了一大步。对过去五万年里 300 多个基因组的分析显示，绝大多数尼安德特基因流可以归因于距今约 50 500 至 43 500 年前的一次持续约 7 000 年的混合期；混合之后，针对尼安德特变异的正选择与负选择都迅速发生。这说明”混合”不是一个瞬时事件，而是持续若干代的接触；也说明混合之后的选择是决定哪些片段能留下来的关键。</p>
+</section>
+</section>
+<section id="sec-11-9" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-9">渗入与基因树不一致</h2>
+<section id="sec-11-9-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-9-1">物种间的渗入</h3>
+<p><strong>渗入</strong>（introgression）指近缘物种之间的基因流。两个物种杂交产生 <span class="math inline">\(F_1\)</span>，<span class="math inline">\(F_1\)</span> 再与其中一个亲本物种回交，如此反复若干代，来自另一个物种的 DNA 片段就可能永久留在这一物种的基因组里。这个过程在植物中早已被认识（第十章 <a href="ch10_mutation.html#sec-10-9-6" class="quarto-xref"><span>异源多倍体与物种形成</span></a> 讨论的异源多倍体是它更极端的形式），在动物中也越来越常见。</p>
+<p>渗入与种群混合的区别在于尺度：混合发生在同一物种的群体之间，渗入发生在彼此已有生殖隔离的物种之间。也正因为后者，渗入带来的片段往往带着”外来的”遗传背景，需要与本物种的遗传背景重新协调。</p>
+</section>
+<section id="sec-11-9-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-9-2">渗入序列的三种去向</h3>
+<p>渗入片段进入新基因组之后的命运，取决于它所在的基因组位置：</p>
+<ul>
+<li><strong>中性区域</strong>：片段随机丢失或保留，渗入信号逐渐被重组打断；</li>
+<li><strong>有害区域</strong>（maladaptive）：片段携带对新宿主不利的等位基因，被选择迅速清除，因此这些区域的渗入信号显著低于全基因组平均；</li>
+<li><strong>适应区域</strong>（adaptive）：片段携带在新环境中带来优势的等位基因，被保留甚至固定，成为适应性渗入（adaptive introgression）。</li>
+</ul>
+<p>基因组上渗入信号的分布因此不是均匀的。基因密度高的区域渗入更少——保留外来片段可能干扰基因功能；重组率低的区域渗入也更少——重组是”把有害基因从外来片段上摘下来”的唯一手段，重组不足时整段外来序列只能一起被清除。人类基因组中的尼安德特片段正是这样随时间被快速清除：混合刚发生时尼安德特成分要高得多，4 万年后的今天只剩 1%–2%，而且主要留在重组率高、基因密度低的区域。</p>
+<p>一个常被引用的适应性渗入例子是青藏高原人群的 <span class="math inline">\(EPAS1\)</span> 基因：与高海拔低氧适应相关的一个单倍型来自丹尼索瓦人。甘肃夏河白石崖溶洞出土的丹尼索瓦人下颌骨（距今至少 16 万年）为这类推测提供了直接的化石证据。</p>
+</section>
+<section id="sec-11-9-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-9-3">基因树与物种树的冲突</h3>
+<p>检验渗入的一个直观途径是比较基因树与物种树。物种树描述物种（或群体）之间的分化历史；基因树描述某一个基因座上序列之间的溯祖历史。如果历史中发生过渗入，某个基因座的序列关系可能与物种树不一致：来自物种 <span class="math inline">\(A\)</span> 的某个等位基因，与物种 <span class="math inline">\(B\)</span> 的等位基因更接近，而按物种树它应该与 <span class="math inline">\(C\)</span> 更接近。这种<strong>基因树与物种树不一致</strong>（gene tree discordance）因此成为检测渗入的入口。</p>
+<p>但不一致本身不是渗入的证据，因为还有第二种机制能产生同样的格局。</p>
+</section>
+<section id="sec-11-9-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-9-4">不完全谱系分选</h3>
+<p><strong>不完全谱系分选</strong>（incomplete lineage sorting，ILS）指由于祖先多态性的存在，两个基因拷贝未能在比先前的物种形成或群体分化事件更近的时间内溯祖到共同的祖先拷贝。这个定义需要拆开看：祖先群体里本来就有多个等位基因（祖先多态性），它们在群体分化之后各自被不同的分支继承；如果分化发生得很快、而祖先群体的有效大小很大，那么这些等位基因在物种形成之后很久才溯祖，于是基因树与物种树不一致。</p>
+<p>对三个群体或物种，ILS 有三种可能情形，其中只有两种会造成基因树不一致。这一点是区分 ILS 与渗入的关键：如果基因树不一致只是 ILS 造成的，那么不同形式的”不一致”出现的概率应该是相等的。</p>
+</section>
+<section id="sec-11-9-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-9-5">ABBA–BABA 检验</h3>
+<p>把上面的推理变成检验，就是 ABBA–BABA 检验（也称 D 统计量）。取四个群体 <span class="math inline">\(P_1\)</span>、<span class="math inline">\(P_2\)</span>、<span class="math inline">\(P_3\)</span> 与外群 <span class="math inline">\(O\)</span>，其中 <span class="math inline">\(P_1\)</span>、<span class="math inline">\(P_2\)</span>、<span class="math inline">\(P_3\)</span> 的物种树关系是 <span class="math inline">\(((P_1,P_2),P_3)\)</span>。在每个位点上只看 <span class="math inline">\(P_1\)</span> 与 <span class="math inline">\(P_2\)</span> 之间的差异模式：如果 <span class="math inline">\(P_1\)</span> 与 <span class="math inline">\(P_2\)</span> 携带不同等位基因（设为 A 与 B），而 <span class="math inline">\(P_3\)</span> 与外群相同，则有两种不一致模式：</p>
+<ul>
+<li><strong>ABBA</strong>：<span class="math inline">\(P_1=A\)</span>、<span class="math inline">\(P_2=B\)</span>、<span class="math inline">\(P_3=B\)</span>、<span class="math inline">\(O=A\)</span>；</li>
+<li><strong>BABA</strong>：<span class="math inline">\(P_1=B\)</span>、<span class="math inline">\(P_2=A\)</span>、<span class="math inline">\(P_3=B\)</span>、<span class="math inline">\(O=A\)</span>。</li>
+</ul>
+<p>在 ILS 下这两种模式出现的概率相等，因此</p>
+<p><span class="math display">\[D=\frac{n_{\mathrm{ABBA}}-n_{\mathrm{BABA}}}{n_{\mathrm{ABBA}}+n_{\mathrm{BABA}}}\]</span></p>
+<p>的期望是 0。<span class="math inline">\(D&gt;0\)</span> 表示 <span class="math inline">\(P_3\)</span> 与 <span class="math inline">\(P_2\)</span> 共享更多等位基因，提示 <span class="math inline">\(P_3\to P_2\)</span> 的渗入；<span class="math inline">\(D&lt;0\)</span> 提示 <span class="math inline">\(P_3\to P_1\)</span> 的渗入。</p>
+<p>这个检验的妙处在于它把 ILS 的影响直接抵消掉：ILS 会产生两种不一致模式，但不会偏向其中任何一种；只有渗入才会造成不对称。它也因此成为检验”某种动物是否与近缘物种发生过基因流”的标准工具，从非洲的湖泊鱼类到果蝇属的各个物种，都用过这一类检验。</p>
+</section>
+</section>
+<section id="sec-11-10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-10">突变与中性理论</h2>
+<section id="sec-11-10-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-10-1">突变按效应的分类</h3>
+<p>按对生存与繁殖的影响，突变可以分为三类：<strong>有害突变</strong>（deleterious）降低生存或繁殖能力；<strong>有益突变</strong>（advantageous，beneficial）提高适合度；<strong>中性突变</strong>（neutral）对生存与繁殖没有影响。这个分类看起来简单，但它有一个容易被忽略的前提：分类依据的是”突变对适合度的影响”，而适合度只在特定环境下才有定义。</p>
+<p>第十章已经说明，突变本身是一个分子事件（碱基替换、插入缺失、重排），它的效应要经过表达、调控、代谢与发育才体现出来。因此同一个突变在一种环境下可能是有害的，在另一种环境下可能是中性的甚至有益的——镰刀型血红蛋白等位基因在有疟疾的环境下是有益的，在没有疟疾的环境下是有害的。</p>
+</section>
+<section id="sec-11-10-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-10-2">中性理论</h3>
+<p><strong>中性理论</strong>（neutral theory of molecular evolution）由木村资生（Motoo Kimura）于 1968 年提出。它的内容常被误述为”有些突变是中性的”，这只是一句无害的同义反复。中性理论真正的主张是：</p>
+<blockquote class="blockquote">
+<p>分子水平上演化变化的主要原因，是中性或近中性突变在群体中的随机固定，而不是正选择。</p>
+</blockquote>
+<p>这句话包含三个可以检验的断言。第一，分子水平上的演化变化（物种间序列差异）主要来自中性突变的随机固定；第二，有益突变虽然存在，但它们发生的概率很小，因而对物种间序列差异的贡献有限；第三，因此分子钟的存在是中性理论的直接推论，而不是需要额外假设的结果。</p>
+<p>中性理论并不否认自然选择：它承认纯化选择（清除有害突变）与正选择的存在，只是主张在分子水平上，中性过程贡献了大部分的变异格局。理解这一点，就能理解为什么群体遗传学的默认模型是中性模型——不是因为选择不重要，而是因为中性过程是唯一可以给出定量预期、从而可以用来检验选择的基准。</p>
+</section>
+<section id="sec-11-10-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-10-3">分子钟</h3>
+<p>中性理论最漂亮的推论是分子钟。如果一个突变是中性的，它在群体中的频率变化完全由漂变决定，那么它在每一代被固定的机会有多大？</p>
+<p>考虑一个二倍体群体，每代有 <span class="math inline">\(2N_e\)</span> 个基因拷贝、每个拷贝以速率 <span class="math inline">\(\mu\)</span> 发生突变，因此每代产生的新中性突变数是 <span class="math inline">\(2N_e\mu\)</span>。每个新突变的固定概率是 <span class="math inline">\(1/(2N_e)\)</span>（第 <a href="#sec-11-6-3" class="quarto-xref"><span>固定概率与固定时间</span></a> 节）。于是每代固定的中性突变数是</p>
+<p><span class="math display">\[k=2N_e\mu\times\frac{1}{2N_e}=\mu\]</span></p>
+<p>群体大小被完全约掉了：中性替换速率等于突变率。这就是分子钟（molecular clock）的来源——如果替换速率在各个谱系之间恒定，那么两条序列的差异就与分歧时间成正比：</p>
+<p><span class="math display">\[d=2\mu t\]</span></p>
+<p>其中 <span class="math inline">\(t\)</span> 是两条序列各自从最近共同祖先演化至今的代数，<span class="math inline">\(d\)</span> 是每个位点上中性替换的期望数。</p>
+<p>分子钟在实践中需要小心两件事。第一，“观测差异”不等于”实际替换次数”，因为同一个位点可能发生多次替换（附录 D 的碱基替换模型正是用来校正这一点）；第二，替换速率在谱系之间并不恒定（世代时间、代谢率、修复效率都会改变 <span class="math inline">\(\mu\)</span>），因此严格的应用需要松弛分子钟模型。</p>
+</section>
+<section id="sec-11-10-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-10-4">近中性理论与中性理论的边界</h3>
+<p>太田朋子（Tomoko Ohta）提出的<strong>近中性理论</strong>（nearly neutral theory）是对中性理论的重要补充。它指出：许多突变既不是严格中性，也不是强烈有害，而是”轻微有害”。这类突变的命运取决于群体大小——在一个有效群体很大的群体里，选择能够分辨出微小的适合度差异，轻微有害的突变会被清除；在一个有效群体很小的群体里，漂变压过选择，轻微有害的突变表现为中性并可能被固定。</p>
+<p>因此，突变是”中性”还是”有害”并不完全是它自身的属性，还取决于群体大小。这一点与第 <a href="#sec-11-11-6" class="quarto-xref"><span>选择与漂变共同决定固定概率</span></a> 节将要看到的 <span class="math inline">\(4N_es\)</span> 判据是同一件事：选择与漂变的相对强弱，由适合度效应与有效群体大小的乘积决定。近中性理论也解释了为什么分子钟在世代时间短的生物里走得更快——世代时间短意味着每代突变率不变但单位时间内的替换更多，同时也意味着有效群体更大、选择更有效。</p>
+</section>
+</section>
+<section id="sec-11-11" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-11">自然选择的模型与后果</h2>
+<section id="sec-11-11-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-1">适合度、选择与适应</h3>
+<p><strong>适合度</strong>（fitness，<span class="math inline">\(W\)</span>）是个体把它的基因传递到后代基因库中的相对能力，是预测长期动态的量。<strong>自然选择</strong>（natural selection）是具有不同性状（可遗传且与繁殖成功相关）的实体在生存或繁殖上的差异。<strong>适应</strong>（adaptation）有两层含义：作为过程，它指由自然选择驱动的性状改变；作为状态，它指某一性状当前的状态可以可靠地归因于过去自然选择的作用。</p>
+<p>这三个词在用法上有一个必须分清的地方：选择作用于表型（个体能否活下来、留下多少后代），但演化的后果体现在等位基因频率上。第十章 <a href="ch10_mutation.html#sec-10-2-1" class="quarto-xref"><span>脱嘌呤与脱嘧啶</span></a> 讨论的自发损伤与修复，正是”表型层面上的选择”与”基因层面上的改变”之间存在间隙的一个例子：绝大多数损伤被修复，因此不产生任何可供选择的表型差异。</p>
+</section>
+<section id="sec-11-11-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-2">适合度依赖基因与环境的互作</h3>
+<p>适合度不是基因型的固有属性，而是基因型与环境的乘积（第二章 <a href="ch02_mendel_law.html#sec-2-9-3" class="quarto-xref"><span>环境与反应规范</span></a> 已经从反应规范的角度讨论过这一点）。同一个基因型在一种环境中适合度高，在另一种环境中可能适合度低，甚至致死。经典例子是镰刀型血红蛋白：<span class="math inline">\(SS\)</span> 纯合子患镰状细胞贫血，<span class="math inline">\(AA\)</span> 纯合子在疟疾流行区感染后生存率低，而 <span class="math inline">\(AS\)</span> 杂合子既不患严重贫血，又对疟疾有抵抗力，因此在疟疾流行区具有最高适合度。</p>
+<p>这带来两个方法上的后果。第一，适合度的度量必须指明环境：实验室里测出的适合度差不一定适用于野外，某一年的适合度差也不一定适用于下一年。第二，“某个等位基因是适应的”这个说法必须给出具体的适应对象与环境，否则它就是一个无法检验的断言。</p>
+</section>
+<section id="sec-11-11-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-3">按表型效应划分的选择类型</h3>
+<p>对由多基因决定的数量性状，选择按其对表型分布的影响分为三类：</p>
+<ul>
+<li><strong>定向选择</strong>（directional selection）：偏向性状均值向某一方向移动（增大或减小），分布整体平移；</li>
+<li><strong>稳定选择</strong>（stabilizing selection）：偏向性状值接近群体均值的个体，选择后表型方差减小；</li>
+<li><strong>分裂选择</strong>（disruptive selection）：性状值最小与最大的个体适合度最高，选择后表型方差增大。</li>
+</ul>
+<p>这三类划分描述的是表型分布的变化，并不直接说明基因层面发生了什么。稳定选择可能由超显性维持，分裂选择可能促进多态性维持，定向选择则可能伴随选择性扫荡。</p>
+</section>
+<section id="sec-11-11-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-4">按位点历史划分的选择类型</h3>
+<p>从基因座的历史来看，选择有三种类型：</p>
+<ul>
+<li><strong>纯化选择</strong>（purifying selection，也称负选择）：该基因座上出现过的突变绝大多数是有害的并被清除；</li>
+<li><strong>正选择</strong>（positive selection）：该基因座上出现过有益突变，并已固定或正在固定（选择性扫荡）；</li>
+<li><strong>平衡选择</strong>（balancing selection）：维持群体或物种内的多态性。</li>
+</ul>
+<p>这个分类的实用性在于它与基因组信号直接对应：纯化选择留下”低频变异过多”与”跨物种保守”的信号，正选择留下”高频衍生等位基因过多”与”连锁区域多样性下降”的信号，平衡选择留下”中等频率变异过多”与”跨物种多态性长期维持”的信号。第 <a href="#sec-11-12" class="quarto-xref"><span>选择信号的检测</span></a> 节与第 <a href="#sec-11-13" class="quarto-xref"><span>平衡选择</span></a> 节分别处理后两者。</p>
+</section>
+<section id="sec-11-11-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-5">单基因座选择的模型</h3>
+<p>把选择写成一个可计算的模型。设基因座上有两个等位基因 <span class="math inline">\(A_1\)</span> 与 <span class="math inline">\(A_2\)</span>，频率分别为 <span class="math inline">\(p\)</span> 与 <span class="math inline">\(q\)</span>，三种基因型的相对适合度为</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;"><span class="math inline">\(A_1A_1\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(A_1A_2\)</span></th>
+<th style="text-align: left;"><span class="math inline">\(A_2A_2\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">出生时频率</td>
+<td style="text-align: left;"><span class="math inline">\(p^2\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(2pq\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(q^2\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">相对适合度</td>
+<td style="text-align: left;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(1+2hs\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(1+2s\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">存活后频率</td>
+<td style="text-align: left;"><span class="math inline">\(p^2/\bar{W}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(2pq(1+2hs)/\bar{W}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(q^2(1+2s)/\bar{W}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>其中 <span class="math inline">\(\bar{W}=p^2+2pq(1+2hs)+q^2(1+2s)\)</span> 是平均适合度，<span class="math inline">\(s\)</span> 是 <span class="math inline">\(A_2\)</span> 的选择系数（<span class="math inline">\(s&gt;0\)</span> 有利、<span class="math inline">\(s=0\)</span> 中性、<span class="math inline">\(s&lt;0\)</span> 有害），<span class="math inline">\(h\)</span> 是显性系数（<span class="math inline">\(h=1\)</span> 时 <span class="math inline">\(A_2\)</span> 为显性，<span class="math inline">\(h=0\)</span> 时为隐性）。这里的 <span class="math inline">\(s\)</span> 取成”每个拷贝的效应”，因此 <span class="math inline">\(A_2A_2\)</span> 的适合度是 <span class="math inline">\(1+2s\)</span>。</p>
+<p>下一代 <span class="math inline">\(A_2\)</span> 的频率为</p>
+<p><span class="math display">\[q'=\frac{pq(1+2hs)+q^2(1+2s)}{\bar{W}}\]</span></p>
+<p>因此频率的改变量为</p>
+<p><span class="math display">\[\Delta q=q'-q=\frac{2pqs\big[h+q(1-2h)\big]}{\bar{W}}\]</span></p>
+<p>这个式子包含几层信息。当 <span class="math inline">\(s=0\)</span> 时 <span class="math inline">\(\Delta q=0\)</span>，选择不起作用；当 <span class="math inline">\(s\neq0\)</span> 时，变化的方向由 <span class="math inline">\(s\)</span> 的符号与方括号内的量共同决定，方括号随 <span class="math inline">\(q\)</span> 变化，因此选择的”有效强度”会随频率改变——这是选择与漂变（漂变的强度只依赖 <span class="math inline">\(pq\)</span>）不同的一个地方。</p>
+<p>一个重要的特例是 <span class="math inline">\(h=0.5\)</span>（加性效应，每个 <span class="math inline">\(A_2\)</span> 拷贝贡献 <span class="math inline">\(s\)</span>）。此时方括号等于 0.5，于是</p>
+<p><span class="math display">\[\Delta q\approx spq=s\cdot p(1-p)\]</span></p>
+<p>也就是说，<strong>适应速率正比于选择系数与等位基因频率的方差</strong>。这个结论有很直观的意义：<span class="math inline">\(pq\)</span> 是等位基因频率的方差，变异越多，选择能”看到”的可遗传差异越多，演化就越快；当等位基因接近固定或丢失时（<span class="math inline">\(pq\to0\)</span>），即使选择系数很大，演化也几乎停滞。</p>
+</section>
+<section id="sec-11-11-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-6">选择与漂变共同决定固定概率</h3>
+<p>选择最终要通过”固定”才成为演化变化，而固定概率同时受漂变与选择影响。中性等位基因的固定概率等于其初始频率（<span class="math inline">\(p\)</span>）；一个新突变（<span class="math inline">\(p=1/(2N_e)\)</span>）在中性下的固定概率只有 <span class="math inline">\(1/(2N_e)\)</span>。</p>
+<p>带选择的固定概率由木村资生给出。对加性效应（<span class="math inline">\(h=0.5\)</span>）、选择系数为 <span class="math inline">\(s\)</span>、初始频率为 <span class="math inline">\(p\)</span> 的等位基因，</p>
+<p><span class="math display">\[u=P(\text{固定}\mid s)=\frac{1-e^{-4N_es\,p}}{1-e^{-4N_es}}\]</span></p>
+<p>对一个新突变（<span class="math inline">\(p=1/(2N_e)\)</span>），</p>
+<p><span class="math display">\[u(s)=\frac{1-e^{-2s}}{1-e^{-4N_es}}\approx 2s\quad(\text{当 }4N_es\gg1)\]</span></p>
+<p>这个结果与中性情形相比有两个关键差别。第一，当 <span class="math inline">\(4N_es\)</span> 很大时，一个新突变的固定概率约为 <span class="math inline">\(2s\)</span>，远高于中性的 <span class="math inline">\(1/(2N_e)\)</span>——这就是有益突变能够快速扩散的原因。第二，当 <span class="math inline">\(|4N_es|\ll1\)</span> 时，<span class="math inline">\(u(s)\approx1/(2N_e)\)</span>，与中性完全一样——<strong>选择系数太小或群体太小，选择就与漂变无法区分</strong>。<span class="math inline">\(4N_es\)</span> 因此是群体遗传学中最重要的无量纲量之一：它决定了某个突变的行为是”选择主导”还是”漂变主导”，也是近中性理论（第 <a href="#sec-11-10-4" class="quarto-xref"><span>近中性理论与中性理论的边界</span></a> 节）的数学基础。</p>
+</section>
+<section id="sec-11-11-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-11-7"><span class="math inline">\(d_N/d_S\)</span></h3>
+<p>固定概率的差别最终体现为替换速率的差别：有益突变更容易固定，因此在中性预期之上会留下额外的替换。这个思路在蛋白质编码序列上最常用的度量是</p>
+<p><span class="math display">\[\omega=\frac{d_N}{d_S}\]</span></p>
+<p>其中 <span class="math inline">\(d_N\)</span> 是非同义位点的替换速率，<span class="math inline">\(d_S\)</span> 是同义位点的替换速率。同义替换大致中性，可以作为基准；<span class="math inline">\(\omega&lt;1\)</span> 表示非同义替换受到纯化选择，<span class="math inline">\(\omega=1\)</span> 表示中性，<span class="math inline">\(\omega&gt;1\)</span> 表示正选择。</p>
+<p><span class="math inline">\(d_N/d_S\)</span> 是物种间比较的量度，它度量的是<strong>已经固定的替换</strong>，因此对”正在上升但尚未固定”的有益突变不敏感；对净化选择主导的基因，<span class="math inline">\(\omega\)</span> 往往远小于 1，这本身就是纯化选择普遍存在的证据。附录 D 的替换模型是计算 <span class="math inline">\(d_N\)</span>、<span class="math inline">\(d_S\)</span> 的前提。</p>
+</section>
+</section>
+<section id="sec-11-12" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-12">选择信号的检测</h2>
+<section id="sec-11-12-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-1">基因组扫描与离群值方法</h3>
+<p>检验选择的基因组方法建立在一个简单的区分上：人口史（扩张、瓶颈、迁移）影响<strong>全基因组</strong>的等位基因频率，而选择只影响<strong>局部</strong>区域。因此，如果某个统计量在某一个基因座上极端偏离全基因组的分布，就很难用人口史解释。</p>
+<p><strong>经验离群值方法</strong>（empirical outlier approach）正是基于这一点：假设选择是稀有事件，于是把观测值落在经验分布的 1% 尾部的位点当作候选选择靶标。这个方法的优点是不需要知道人口史，缺点也很明显：它只能给出候选，不能给出概率——尾部 1% 的位点里必然包含大量假阳性；而且如果全基因组有大量位点都受选择（例如强纯化选择广泛存在），离群值方法的假设就被破坏。</p>
+</section>
+<section id="sec-11-12-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-2"><span class="math inline">\(F_{ST}\)</span> 与位点特异分支长度</h3>
+<p>最常用的分化类统计量是 <span class="math inline">\(F_{ST}\)</span>：受正选择的位点在群体之间会表现出更强的分化（因为某个群体里该等位基因被快速推向固定，而其他群体没有）。在基因组上逐个窗口计算 <span class="math inline">\(F_{ST}\)</span>，把极端高的窗口标出来，就是 <span class="math inline">\(F_{ST}\)</span> 扫描。</p>
+<p><span class="math inline">\(F_{ST}\)</span> 扫描的<strong>局限是方向未知</strong>：它能告诉你”这两个群体在这个位点上差异很大”，但不能告诉你差异是哪个方向、也不能告诉你差异来自正选择还是来自某种局部的人口史（如某个群体的瓶颈）。<strong>位点特异分支长度</strong>（locus-specific branch length，LSBL）部分弥补了这一缺陷：它把一个基因座在三个群体之间的 <span class="math inline">\(F_{ST}\)</span> 分解到各条分支上，指出”这个位点在哪个群体的分支上积累得特别多”，从而把候选位点定位到具体的群体。</p>
+</section>
+<section id="sec-11-12-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-3">选择性扫荡与搭车效应</h3>
+<p>当一个有益突变在群体中快速上升并最终固定时，与它连锁的中性变异会被一并”扫走”，这一过程称为<strong>选择性扫荡</strong>（selective sweep）。与之伴随的是<strong>搭车效应</strong>（hitchhiking effect）：随着有益等位基因频率上升，附近的中性变异也因为连锁不平衡而随之升高频率。</p>
+<p>扫荡在基因组上留下两个可检测的信号：局部多样性下降（连锁区域的多态性被清除），以及少数单倍型频率升高（携带有益等位基因的那条单倍型在群体里占优势）。两者是同一件事的两面：多样性下降是因为别的单倍型被淘汰了，单倍型频率升高是因为剩下了一条。</p>
+</section>
+<section id="sec-11-12-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-4">背景选择</h3>
+<p>与搭车效应方向相反的机制是<strong>背景选择</strong>（background selection）：与有害突变连锁的中性变异会因为有害突变被清除而一并丢失。这个机制在重组率低的区域尤其明显——重组率低意味着中性变异无法与有害突变分开，于是整个区域的多样性都被压低。</p>
+<p>背景选择与选择性扫荡都造成”局部多样性下降”，但它们的频率谱信号不同：扫荡留下的是高频衍生等位基因的富集，背景选择留下的是稀有变异的富集（因为中频变异更容易与有害突变连锁而被清除）。这个差别正是 Fay–Wu’s <span class="math inline">\(H\)</span> 与 Tajima’s <span class="math inline">\(D\)</span> 分工的基础。</p>
+</section>
+<section id="sec-11-12-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-5">硬扫荡与软扫荡</h3>
+<p>扫荡并不总是”一个新突变从零开始上升”。按有益等位基因的来源，扫荡分为两类：</p>
+<ul>
+<li><strong>硬扫荡</strong>（hard sweep）：选择作用于新产生的有益突变（de novo）。由于只有一个拷贝起步，扫荡后群体里几乎只剩一种单倍型，信号强、易检测；</li>
+<li><strong>软扫荡</strong>（soft sweep）：选择作用于群体中原本就存在的、此前近似中性的变异（standing variation）。因为起点是多个拷贝，扫荡后仍保留多种单倍型，信号弱、难检测。</li>
+</ul>
+<p>软扫荡在实践上更重要：一个群体进入新环境时，最可能首先被利用的是它已有的变异，而不是恰好出现的新突变。因此近年来的研究反复强调，硬扫荡的信号清晰并不意味着它常见；大量适应事件是软扫荡或多基因适应（许多位点各自贡献很小的适合度差异），而这些情形留下的基因组信号要弱得多。</p>
+</section>
+<section id="sec-11-12-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-6">扩展单倍型纯合度</h3>
+<p>检测近期正选择的另一类方法直接看单倍型结构。<strong>扩展单倍型纯合度</strong>（extended haplotype homozygosity，EHH）度量的是：围绕某一个等位基因，携带它的染色体在多大范围内彼此相同。如果一个等位基因刚被选择推高，它周围的单倍型还没有来得及被重组打散，因此会表现出异常长的纯合区段。</p>
+<p>EHH 的计算方式：把携带某等位基因的染色体对齐，从该等位基因向两侧逐个位点延伸，计算在这些范围内”两条随机抽取的染色体彼此相同”的概率，然后对这条曲线积分。<span class="math inline">\(iHS\)</span>（integrated haplotype score）把某个等位基因的 EHH 积分与全基因组其他等位基因的对应值做标准化比较，显著偏高的位点就是候选的近期选择靶标。</p>
+<p>EHH 类方法的优点是能检测”尚未固定”的近期选择（因为它只看单倍型结构，不要求等位基因已经固定），缺点是对样本量与数据质量敏感，并且同样需要与全基因组分布比较。</p>
+</section>
+<section id="sec-11-12-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-7">McDonald–Kreitman 检验</h3>
+<p>把物种间比较与物种内多态性结合起来的经典方法是 McDonald–Kreitman 检验（MK test）。对蛋白质编码基因做一张 <span class="math inline">\(2\times2\)</span> 表：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">突变类型</th>
+<th style="text-align: left;">检验区域（非同义）</th>
+<th style="text-align: left;">中性区域（同义）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">已固定（物种间差异）</td>
+<td style="text-align: left;"><span class="math inline">\(D_N\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(D_S\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">多态（物种内变异）</td>
+<td style="text-align: left;"><span class="math inline">\(P_N\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(P_S\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>在中性模型下，两类位点受到相同的群体历史影响，因此</p>
+<p><span class="math display">\[\frac{D_N}{D_S}=\frac{P_N}{P_S}\]</span></p>
+<p>实际数据里如果 <span class="math inline">\(D_N/D_S\)</span> 显著大于 <span class="math inline">\(P_N/P_S\)</span>，说明非同义替换里有一部分不是中性固定，而是正选择推动的。这部分的比例可以估计为</p>
+<p><span class="math display">\[\alpha=1-\frac{D_S\cdot P_N}{D_N\cdot P_S}\]</span></p>
+<p><span class="math inline">\(\alpha\)</span> 的含义是”非同义替换中由正选择驱动的比例”。这个检验的威力在于它把人口史的影响完全抵消（同义与非同义位点经历同样的历史），因此 <span class="math inline">\(\alpha&gt;0\)</span> 是一个相当有力的正选择证据。需要注意的是，<span class="math inline">\(\alpha\)</span> 的估计对净化选择的强度、轻微有害突变的固定等因素敏感，因此在解释时必须配合具体的生物学背景。</p>
+</section>
+<section id="sec-11-12-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-8">位点频率谱</h3>
+<p><strong>位点频率谱</strong>（site frequency spectrum，SFS）统计样本中携带不同拷贝数的衍生等位基因各有多少个位点，记第 <span class="math inline">\(i\)</span> 个类别（衍生等位基因在样本中出现 <span class="math inline">\(i\)</span> 次）的位点数为 <span class="math inline">\(\xi_i\)</span>。在中性模型下，</p>
+<p><span class="math display">\[E(\xi_i)=\frac{\theta}{i}\]</span></p>
+<p>即稀有变异多、高频变异少，谱呈 1/<span class="math inline">\(i\)</span> 衰减。偏离这个形状的方向对应不同的原因：正选择使衍生等位基因在高频处富集（因为被选中的等位基因连同它周围的搭车变异一起升高），纯化选择与群体扩张使稀有变异富集。</p>
+<p>SFS 是许多统计量的共同基础：Tajima’s <span class="math inline">\(D\)</span>、Fay–Wu’s <span class="math inline">\(H\)</span> 以及各类”检验选择”的统计量，本质上都是对频率谱的不同加权。</p>
+</section>
+<section id="sec-11-12-9" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-12-9">Fay–Wu 的 <span class="math inline">\(H\)</span></h3>
+<p>Fay–Wu 的 <span class="math inline">\(H\)</span> 专门针对高频衍生等位基因。定义一个对高频变异加权的估计量</p>
+<p><span class="math display">\[\theta_L=\frac{1}{n-1}\sum_{i=1}^{n-1}i\,\xi_i\]</span></p>
+<p>可以验证 <span class="math inline">\(E(\theta_L)=\theta\)</span>，因此 <span class="math inline">\(\theta_\pi-\theta_L\)</span> 在中性下的期望为零。标准化之后得到</p>
+<p><span class="math display">\[H=\frac{\theta_\pi-\theta_L}{\sqrt{\mathrm{Var}(\theta_\pi-\theta_L)}},\qquad \mathrm{Var}(\theta_\pi-\theta_L)=\frac{\theta(n-2)}{6(n-1)}\]</span></p>
+<p><span class="math inline">\(H\)</span> 显著为负，表示样本中<strong>高频衍生等位基因过多</strong>——这正是近期正选择搭车效应的特征信号（搭车使衍生等位基因跟随有益等位基因一起升高）。与 Tajima’s <span class="math inline">\(D\)</span> 相比，Fay–Wu 的 <span class="math inline">\(H\)</span> 对”高频变异”更敏感，因此对近期正选择更特异；而 <span class="math inline">\(D\)</span> 对稀有变异更敏感，因此更容易被群体扩张与纯化选择影响。两者配合使用，再加上 <span class="math inline">\(F_{ST}\)</span>、EHH 与 <span class="math inline">\(d_N/d_S\)</span>，就构成了检测选择的工具箱——每一个工具都有各自的盲区，这也是为什么实践中总是多种信号联合判断。</p>
+</section>
+</section>
+<section id="sec-11-13" class="level2">
+<h2 class="anchored" data-anchor-id="sec-11-13">平衡选择</h2>
+<section id="sec-11-13-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-13-1">超显性</h3>
+<p><strong>超显性</strong>（overdominance）指杂合子的适合度高于两种纯合子。镰刀型血红蛋白是最经典的例子：设 <span class="math inline">\(A\)</span> 为正常等位基因、<span class="math inline">\(S\)</span> 为镰刀型等位基因，<span class="math inline">\(AA\)</span> 感染疟疾后生存率低，<span class="math inline">\(SS\)</span> 患镰状细胞贫血，而 <span class="math inline">\(AS\)</span> 的生存率高于两者。因此在疟疾流行区，<span class="math inline">\(S\)</span> 等位基因被维持在较高频率——这不是因为它本身有利，而是因为杂合子有利。</p>
+<p>超显性维持多态性的机制可以写成一个平衡条件。设三种基因型的适合度分别为 <span class="math inline">\(1-s\)</span>、<span class="math inline">\(1\)</span>、<span class="math inline">\(1-t\)</span>（<span class="math inline">\(s,t&gt;0\)</span>），则等位基因频率的平衡值为</p>
+<p><span class="math display">\[q^*=\frac{s}{s+t}\]</span></p>
+<p>此时两种纯合子的选择压力相互抵消，多态性被稳定维持。这个平衡是<strong>稳定的</strong>：如果 <span class="math inline">\(q\)</span> 偏离 <span class="math inline">\(q^*\)</span>，选择会把它推回来。超显性因此是平衡选择最直接的机制，也是”有害等位基因为什么能在群体里长期存在”这个问题最常见的答案。</p>
+<p>镰刀型血红蛋白的地理分布与疟疾流行区高度重合，这一格局在全球尺度上得到了验证。需要注意的是，超显性维持多态性是有代价的：每一代都会有一部分后代是适合度低的纯合子（<span class="math inline">\(SS\)</span> 患贫血），这部分”遗传负荷”是维持多态性的必然代价。</p>
+</section>
+<section id="sec-11-13-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-13-2">欠显性与历史偶然性</h3>
+<p>与超显性相反的情形是<strong>欠显性</strong>（underdominance）：杂合子的适合度低于两种纯合子。这时选择会把群体推向其中一个纯合子，而<strong>哪一个等位基因最终固定，取决于初始频率</strong>——如果 <span class="math inline">\(q\)</span> 一开始就高于某个临界值，它会固定；如果低于临界值，它会丢失。</p>
+<p>这种”结果取决于起点”的性质称为<strong>历史偶然性</strong>（historical contingency）。它与超显性的稳定平衡形成鲜明对比：超显性下无论从哪里出发都会回到同一个平衡点，欠显性下起点决定了终点。</p>
+<p>欠显性在染色体结构变异中最容易理解。倒位杂合子在减数分裂时，同源染色体联会需要形成倒位环（第十章 <a href="ch10_mutation.html#sec-10-7-5" class="quarto-xref"><span>倒位</span></a>），环内发生交换会产生同时带重复与缺失的重组染色单体，这些配子形成的合子因剂量异常而死亡，因此倒位杂合子的生育力明显低于两种纯合子。倒位多态性在果蝇与蚊媒中广泛存在，说明空间异质性等机制可以在欠显性的基础上维持多态性——这正是第 <a href="#sec-11-13-4" class="quarto-xref"><span>适合度随空间变化</span></a> 节的主题。</p>
+</section>
+<section id="sec-11-13-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-13-3">频率依赖选择</h3>
+<p>第三类机制是<strong>频率依赖选择</strong>（frequency-dependent selection）：等位基因的适合度随它自身的频率而变。负频率依赖选择指”稀有者有利”，正频率依赖选择指”常见者有利”。与超显性、欠显性不同，频率依赖选择不需要基因型之间的显性关系，它直接作用在等位基因的频率上，因此可以维持任意多个等位基因的多态性。</p>
+<p>负频率依赖选择的一个漂亮例子来自传粉者行为。许多兰花采用欺骗性传粉（花不提供花蜜），熊蜂在反复访问无报酬的花后会学会避开最常见的颜色型，转而过度访问稀有颜色型，于是稀有颜色型获得传粉优势，多态性得以维持。实验证据显示：如果花里有糖水报酬，熊蜂偏好常见颜色型（正频率依赖）；只有在无报酬时，它们才过度访问稀有型。这说明同一种传粉者行为可以产生方向相反的选择，关键在于”学习”这个环节——学习的前提是没有报酬。</p>
+<p>正频率依赖选择最经典的例子是穆氏拟态（Müllerian mimicry）。<span class="math inline">\(Heliconius\)</span> 属的两种蝴蝶各自都有警戒色，且在不同地区以平行的方式变化；它们因为彼此相似而获得适合度优势（捕食鸟类学会避开某种颜色型的速度，取决于这种颜色型有多常见）。野外实验直接验证了这一点：把 <span class="math inline">\(H.\ cydno\)</span> 的两种色型分别放到与其颜色型一致的同域种群里，与当地优势种颜色一致的个体存活率显著更高。</p>
+<p>达尔文雀的喙色多态性则展示了这几种机制如何共同作用：雏鸟喙色为粉红或黄色，由 <span class="math inline">\(BCO2\)</span> 基因的一个调控突变决定；这个突变在加拉帕戈斯群岛约 50 万年前出现，被 14 个现存物种共享；黄色型的频率与仙人掌果实（富含类胡萝卜素）的丰度相关，并且会被种间渗入改变。这个例子同时涉及平衡选择（频率随生态条件波动）、渗入（跨物种共享）与营养环境，是”多态性如何长期维持”的一个完整案例。</p>
+</section>
+<section id="sec-11-13-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-13-4">适合度随空间变化</h3>
+<p>第四类机制是空间异质性：不同基因型在不同环境中的适合度排序不同，于是不同区域各自偏向不同的等位基因，群体整体的多态性被维持。</p>
+<p>按蚊 <span class="math inline">\(Anopheles\ gambiae\)</span> 的 2La 倒位是一个研究得很透的例子。在喀麦隆沿纬度方向存在一条从南部的热带雨林到北部的干旱稀树草原的环境梯度：倒位型在北部干旱区频率很高（接近固定），在南部雨林几乎缺失，在梯度中部杂合子适合度最高。实验证据显示倒位型对高温与干燥的耐受性更强，这与它与干旱环境的关联一致。</p>
+<p>这类例子说明”平衡选择”不必意味着在同一个环境里多种基因型共存，也可以是”不同环境里各取所需”。它也提醒我们：任何平衡选择的结论都必须指明环境条件，因为环境一变，适合度排序就可能翻转。</p>
+</section>
+<section id="sec-11-13-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-11-13-5">杂种优势与超显性的区分</h3>
+<p>最后把两个容易混淆的概念放在一起。<strong>杂种优势</strong>是表型层面的现象：<span class="math inline">\(F_1\)</span> 杂交种的表现优于其近交亲本。<strong>超显性</strong>是基因座层面的机制：某一个基因座的杂合子比两种纯合子都适合。超显性是实现杂种优势的<strong>可能机制之一</strong>，而不是杂种优势本身。</p>
+<p>实现杂种优势的机制至少有三类：</p>
+<ul>
+<li><strong>显性互补</strong>：两个近交系各自携带不同的隐性有害等位基因，<span class="math inline">\(F_1\)</span> 中被显性等位基因掩盖；</li>
+<li><strong>超显性</strong>：杂合子本身更适合；</li>
+<li><strong>上位效应</strong>：不同基因座之间的相互作用在杂交背景下产生优势。</li>
+</ul>
+<p>这三种机制对育种的暗示不同，也都可以通过实验检验。要把杂种优势归因于超显性，需要证明”某一个基因座的杂合子本身就优于两种纯合子”，而不是仅仅观察到 <span class="math inline">\(F_1\)</span> 比亲本好。已有的证据表明，在多数作物性状中显性互补的贡献大于超显性，但这并不意味着超显性不存在——它只是说明”表型层面的优势”与”基因座层面的机制”是两个需要分别论证的层次。</p>
+</section>
+</section>
+<section id="本章小结" class="level2">
+<h2 class="anchored" data-anchor-id="本章小结">本章小结</h2>
+<p>群体遗传学把研究的单位从个体换成基因拷贝，把输出从定性描述换成频率与分布，把检验的对象从机制换成模型。这一章的全部内容，可以看成一次逐步放松假设的过程：先给出什么力量都不作用时的基准，再逐个加入交配方式、群体结构、有限群体大小、基因流与突变，最后讨论选择。</p>
+<p>基准是哈迪-温伯格平衡：随机交配使基因型频率在一代之内变成 <span class="math inline">\(p^2:2pq:q^2\)</span>，并且此后不变；多等位基因情形下是 <span class="math inline">\((\sum p_i)^2\)</span> 的展开，杂合度为 <span class="math inline">\(1-\sum p_i^2\)</span>。HWE 的五个假设各自对应一类偏离，而偏离本身只能说明”至少有一条假设不成立”。HWE 的用途不止检验：由隐性表型频率反推携带者频率，以及在关联分析中作为数据质量的对照，都建立在同一个式子上。</p>
+<p>交配方式改变基因型频率而不改变等位基因频率。选型交配与近交都减少杂合子；近交系数 <span class="math inline">\(F\)</span> 是两个等位基因同源相同的概率，由路径法计算，<span class="math inline">\(F_I=\sum(1/2)^n(1+F_A)\)</span>。近交衰退与杂种优势是同一组机制的两种表现：一个纯合化导致隐性有害基因暴露，一个杂交使它们重新被掩盖。</p>
+<p>种群结构把”基因库被分成若干亚群”这件事量化。Wahlund 效应说明合并群体时杂合度会低于 <span class="math inline">\(2pq\)</span>；<span class="math inline">\(F_{ST}=1-H_S/H_T\)</span> 把杂合度的相对减少作为分化程度；<span class="math inline">\(F_{IS}\)</span>、<span class="math inline">\(F_{ST}\)</span>、<span class="math inline">\(F_{IT}\)</span> 构成三个层次的 F 统计量，满足 <span class="math inline">\((1-F_{IT})=(1-F_{IS})(1-F_{ST})\)</span>。PCA 与 STRUCTURE/ADMIXTURE 是发现结构的工具，但都不提供对混合的正式检验。</p>
+<p>有限群体大小带来遗传漂变。Wright–Fisher 模型给出 <span class="math inline">\(E(p')=p\)</span>、<span class="math inline">\(\mathrm{Var}(p')=p(1-p)/(2N)\)</span>；中性等位基因的固定概率等于初始频率，新突变为 <span class="math inline">\(1/(2N)\)</span>，固定所需时间约 <span class="math inline">\(4N\)</span> 代。有效群体大小把真实群体换算成漂变强度等价的理想群体：性比不等时 <span class="math inline">\(N_e=4N_mN_f/(N_m+N_f)\)</span>，群体大小波动时 <span class="math inline">\(N_e\)</span> 是各代大小的调和平均，因此被最小值主导。由 <span class="math inline">\(\theta=4N_e\mu\)</span> 与人类核苷酸多样性 0.001、突变率 <span class="math inline">\(1.2\times10^{-8}\)</span> 可以算出人类 <span class="math inline">\(N_e\)</span> 约两万。</p>
+<p>溯祖理论从今天的样本往回推。两条序列的溯祖时间在以 <span class="math inline">\(2N\)</span> 代为单位时服从指数分布，均值 <span class="math inline">\(2N_e\)</span> 代；<span class="math inline">\(n\)</span> 条序列到最近共同祖先的期望时间是 <span class="math inline">\(4N_e(1-1/n)\)</span> 代，谱系总长 <span class="math inline">\(2\sum_{i=1}^{n-1}1/i\)</span> 个单位。由此得到 <span class="math inline">\(E(S)=\theta\sum_{i=1}^{n-1}1/i\)</span> 与 <span class="math inline">\(E(\pi)=\theta\)</span>，解释了 <span class="math inline">\(\hat\theta_W\)</span> 与 <span class="math inline">\(\hat\theta_\pi\)</span> 的形式，也解释了 Tajima’s <span class="math inline">\(D\)</span> 为什么有意义。群体扩张使内部枝变短、末梢枝变长，收缩相反；重组使基因组各区段拥有不同的谱系，因此可以从溯祖时间的分布反推历史有效群体大小。</p>
+<p>基因流与混合把群体重新连起来。f 统计量的基础是”不重叠的漂变路径协方差为零”；<span class="math inline">\(F_3\)</span> 显著为负说明群体历史不能用二叉树解释，<span class="math inline">\(F_4\)</span> 比率可以估计混合比例。物种间的渗入使基因树与物种树不一致，但不完全谱系分序（祖先多态性在分化后很久才溯祖）同样会造成不一致；ABBA–BABA 检验利用”ILS 下两种不一致模式等概率”这一点把两者分开。</p>
+<p>突变按效应分为有害、有益与中性。中性理论的主张是分子水平的演化变化主要来自中性或近中性突变的随机固定，由此直接推出分子钟：中性替换速率等于突变率，<span class="math inline">\(d=2\mu t\)</span>。近中性理论补充说，轻微有害的突变在大群体里被选择清除、在小群体里表现为中性。</p>
+<p>自然选择是唯一与基因功能直接挂钩的因素。适合度依赖基因型与环境的互作；按表型效应分为定向、稳定与分裂选择，按位点历史分为纯化、正与平衡选择。单基因座模型给出 <span class="math inline">\(\Delta q=2pqs[h+q(1-2h)]/\bar{W}\)</span>，加性情形下 <span class="math inline">\(\Delta q\approx spq\)</span>；固定概率由 <span class="math inline">\(u=(1-e^{-4N_esp})/(1-e^{-4N_es})\)</span> 给出，<span class="math inline">\(4N_es\)</span> 决定选择与漂变谁占主导。<span class="math inline">\(d_N/d_S\)</span> 度量的是已经固定的替换。</p>
+<p>选择留下的信号需要组合判断。选择性扫荡使连锁区域多样性下降、少数单倍型频率升高，搭车效应使衍生等位基因升到高频；背景选择同样压低多样性，但留下的是稀有变异富集；硬扫荡信号强而软扫荡信号弱。<span class="math inline">\(F_{ST}\)</span> 扫描方向未知，LSBL 部分弥补；EHH/iHS 能检出尚未固定的近期选择；McDonald–Kreitman 检验用同义位点作基准抵消人口史，给出正选择驱动的替换比例 <span class="math inline">\(\alpha\)</span>；位点频率谱在选择与人口史下呈现不同偏离，Fay–Wu 的 <span class="math inline">\(H\)</span> 对高频衍生等位基因敏感。平衡选择则由超显性、欠显性、频率依赖选择与空间异质性实现，它们各自对应不同的基因组信号与不同的维持代价。</p>
+</section>
+<section id="思考题" class="level2">
+<h2 class="anchored" data-anchor-id="思考题">思考题</h2>
+<ol type="1">
+<li><p>一个基因座在两个群体中的等位基因频率都是 0.3，但基因型频率明显偏离哈迪-温伯格比例。请说明这组数据能推出什么、不能推出什么，以及要区分”近交”“种群结构”与”选择”各自需要什么额外信息。</p></li>
+<li><p>某项研究在一个大群体中发现某个基因座严重偏离 HWE，研究者据此认为该基因座受选择。请列出至少三种同样能解释这个观测的情形，并说明为什么”偏离 HWE”在基因组关联分析中反而常被当作数据质量问题。</p></li>
+<li><p>隐性遗传病的发病率在群体中为 <span class="math inline">\(1/10\,000\)</span>。请说明为什么携带者频率远高于患者频率，并用这个关系解释：为什么近亲婚配会显著提高这类疾病的发生率，而对显性遗传病的影响要小得多。</p></li>
+<li><p>近交系数 <span class="math inline">\(F\)</span> 定义为”两个等位基因同源相同的概率”。请用这个定义说明：为什么 <span class="math inline">\(F=0\)</span> 不等于”群体里没有纯合子”，以及为什么 <span class="math inline">\(F\)</span> 的计算必须从系谱最上层往下做。</p></li>
+<li><p>选型交配与近交都减少杂合子，但两者的生物学原因不同。请说明两者的区别，并举出一个负选型交配的分子机制。</p></li>
+<li><p>三个城市的 MN 血型数据合并后杂合子偏少。请用 Wahlund 效应解释这个现象，并说明：如果研究者只拿到合并后的数据，会把问题误判成什么；需要什么信息才能避免误判。</p></li>
+<li><p>某两个亚群的 <span class="math inline">\(F_{ST}=0.04\)</span>。请说明这个数字能直接告诉我们什么、不能告诉我们什么；为什么不能直接把它换算成”两个群体分化了多少年”。</p></li>
+<li><p>有效群体大小远小于普查群体大小。请用性比不等与群体大小波动两个机制说明这一点，并解释为什么”物种现在有多少个体”不能用来预测它的遗传多样性。</p></li>
+<li><p>人类有几十亿个体，但遗传学估计的有效群体大小只有两万。请用调和平均的性质解释这个反差，并说明这个事实对保护遗传学有什么直接含义。</p></li>
+<li><p>由 <span class="math inline">\(\theta=4N_e\mu\)</span> 估计 <span class="math inline">\(N_e\)</span> 时必须先独立估计 <span class="math inline">\(\mu\)</span>。请说明为什么两个参数不能同时从序列数据里估计出来，以及如果直接假设 <span class="math inline">\(\mu\)</span> 的值，得到的 <span class="math inline">\(N_e\)</span> 会怎样随这个假设变化。</p></li>
+<li><p>在中性模型下，<span class="math inline">\(\hat\theta_W\)</span> 与 <span class="math inline">\(\hat\theta_\pi\)</span> 的期望相等。请说明两者利用的信息有什么不同，以及”<span class="math inline">\(\hat\theta_\pi\)</span> 明显小于 <span class="math inline">\(\hat\theta_W\)</span>“与”<span class="math inline">\(\hat\theta_\pi\)</span> 明显大于 <span class="math inline">\(\hat\theta_W\)</span>“分别指向什么样的偏离。</p></li>
+<li><p>Tajima’s <span class="math inline">\(D\)</span> 显著为负，研究者据此宣称”该基因座受纯化选择”。请说明这个结论为什么可能不成立，以及要区分”选择”与”群体扩张”需要什么证据。</p></li>
+<li><p>群体扩张使谱系的内部枝变短、末梢枝变长。请解释这个规律的来源，并说明为什么基因组上不同区段的谱系可以用来反推历史有效群体大小。</p></li>
+<li><p>STRUCTURE/ADMIXTURE 的条形图显示某个体”一半颜色 A、一半颜色 B”。请说明为什么这不能直接作为混合的证据，并指出 f 统计量在哪些方面补上了这个缺口。</p></li>
+<li><p><span class="math inline">\(F_3\)</span> 显著为负为什么是混合的证据？请用”不重叠漂变路径协方差为零”这一点说明：为什么二叉树历史下 <span class="math inline">\(F_3\)</span> 必然非负，而混合会破坏这个性质。</p></li>
+<li><p>渗入与不完全谱系分选都会造成基因树与物种树不一致。请说明两者的机制差别，以及 ABBA–BABA 检验为什么能把它们区分开。</p></li>
+<li><p>尼安德特人的基因流在现代人基因组中只留下 1%–2% 的成分。请用渗入片段的三种去向解释这个比例为什么远低于混合发生时的比例，并说明基因组上哪些区域更容易保留外来片段。</p></li>
+<li><p>分子钟之所以成立，是因为中性替换速率等于突变率。请用”每代新突变数 × 每个突变的固定概率”这个推导说明群体大小为什么被约掉，以及这个结论在什么情况下会失效。</p></li>
+<li><p>近中性理论认为”一个突变是中性还是有害”取决于群体大小。请用 <span class="math inline">\(4N_es\)</span> 这个量说明这个观点，并解释为什么同一个突变在大群体与小群体中的命运可以完全不同。</p></li>
+<li><p>加性选择下 <span class="math inline">\(\Delta q\approx spq\)</span>。请说明这个式子里 <span class="math inline">\(pq\)</span> 的含义，以及为什么当一个等位基因接近固定时，即使选择系数很大，频率也几乎不再变化。</p></li>
+<li><p><span class="math inline">\(d_N/d_S&gt;1\)</span> 是正选择的证据。请说明这个指标度量的是什么层次的替换，以及它对”正在上升但尚未固定”的有益突变为什么不敏感；还需要什么信息才能判断适应是否发生在近期。</p></li>
+<li><p>选择性扫荡与背景选择都会造成局部多样性下降。请说明两者在频率谱上留下的信号有什么不同，以及为什么需要联合使用 Tajima’s <span class="math inline">\(D\)</span> 与 Fay–Wu 的 <span class="math inline">\(H\)</span> 才能区分。</p></li>
+<li><p>硬扫荡与软扫荡的基因组信号强度差别很大。请说明为什么在”群体进入新环境”这类情形下软扫荡更可能发生，以及只依赖硬扫荡信号会低估什么。</p></li>
+<li><p>镰刀型血红蛋白等位基因在无疟疾地区是有害的，在疟疾流行区却被维持在较高频率。请用超显性说明这一格局，并把”维持多态性的代价”具体化。</p></li>
+<li><p>欠显性下的演化结果取决于初始频率。请说明这个性质与超显性稳定平衡的差别，并解释为什么倒位多态性需要额外的机制才能维持。</p></li>
+<li><p>熊蜂在有报酬的花上偏好常见颜色型，在无报酬的花上过度访问稀有颜色型。请说明为什么同一类传粉者行为会产生方向相反的选择，以及这如何解释欺骗性传粉兰花的花色多态性。</p></li>
+<li><p>杂种优势与超显性经常被混为一谈。请说明两者在层次上的差别，并指出要把一个杂种优势现象归因于超显性需要什么证据。</p></li>
+<li><p>按蚊 2La 倒位在喀麦隆沿纬度呈现频率梯度。请说明这类”空间异质性维持多态性”的情形与超显性的区别，以及为什么这类结论必须指明环境条件。</p></li>
+<li><p>某个基因座在群体间 <span class="math inline">\(F_{ST}\)</span> 极高，研究者据此认为它受正选择。请说明 <span class="math inline">\(F_{ST}\)</span> 扫描的方向性缺陷，以及位点特异分支长度（LSBL）如何部分弥补它。</p></li>
+<li><p>本章反复出现同一个困境：同一观测可以由多种机制造成。请以 Tajima’s <span class="math inline">\(D\)</span>、基因树不一致与 <span class="math inline">\(F_{ST}\)</span> 离群为例，说明群体遗传学为什么总是要求”联合多种证据”而不是依赖单一统计量。</p></li>
+</ol>
+</section>
+<section id="参考文献" class="level2">
+<h2 class="anchored" data-anchor-id="参考文献">参考文献</h2>
+<ol type="1">
+<li>Goldberg M L, Fischer J, Hood L, Hartwell D. <em>Genetics: From Genes to Genomes</em>. 7th ed.&nbsp;New York: McGraw Hill, 2021. 第 24、25 章.</li>
+<li>Hartl D L, Clark A G. <em>Principles of Population Genetics</em>. 4th ed.&nbsp;Sunderland: Sinauer, 2007.</li>
+<li>Gillespie J H. <em>Population Genetics: A Concise Guide</em>. 3rd ed.&nbsp;Baltimore: Johns Hopkins University Press, 2018.</li>
+<li>Hahn M W. <em>Molecular Population Genetics</em>. New York: Oxford University Press, 2018.</li>
+<li>Nielsen R, Slatkin M. <em>An Introduction to Population Genetics: Theory and Applications</em>. Sunderland: Sinauer, 2013.</li>
+<li>Pritchard J K. <em>An Owner’s Guide to the Human Genome: An Introduction to Human Population Genetics, Variation, and Disease</em>. Cold Spring Harbor: Cold Spring Harbor Laboratory Press, 2018.</li>
+<li>许田, 金力. 遗传学和发育生物学. 北京: 高等教育出版社. 第 5 章.</li>
+<li>Futuyma D J, Kirkpatrick M. <em>Evolution</em>. 4th ed.&nbsp;Sunderland: Sinauer, 2017.</li>
+<li>Hardy G H. Mendelian proportions in a mixed population. <em>Science</em>, 1908, 28(706): 49–50.</li>
+<li>Weinberg W. Über den Nachweis der Vererbung beim Menschen. <em>Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg</em>, 1908, 64: 368–382.</li>
+<li>Ewens W J. The sampling theory of selectively neutral alleles. <em>Theoretical Population Biology</em>, 1974, 5(3): 253–259.</li>
+<li>Watterson G A. On the number of segregating sites in genetical models without recombination. <em>Theoretical Population Biology</em>, 1975, 7(2): 256–276.</li>
+<li>Fu Y X. Statistical properties of segregating sites. <em>Theoretical Population Biology</em>, 1995, 48(2): 172–197.</li>
+<li>Nasrallah J B, Nasrallah M E. Pollen–stigma signaling in the sporophytic self-incompatibility response. <em>The Plant Cell</em>, 1993, 5(10): 1325–1335.</li>
+<li>Charlesworth D, Willis J H. The genetics of inbreeding depression. <em>Nature Reviews Genetics</em>, 2009, 10(11): 783–796.</li>
+<li>Shull G H. The composition of a field of maize. <em>Report of the American Breeders Association</em>, 1908, 4: 296–301.</li>
+<li>Davenport C B. Degeneration, albinism and inbreeding. <em>Science</em>, 1908, 28(718): 454–455.</li>
+<li>Bruce A B. The Mendelian theory of heredity and the augmentation of vigor. <em>Science</em>, 1910, 32(827): 627–628.</li>
+<li>Jones D F. Dominance of linked factors as a means of accounting for heterosis. <em>Genetics</em>, 1917, 2(5): 466–479.</li>
+<li>Wahlund S. Zusammensetzung von Populationen und Korrelationserscheinungen vom Standpunkt der Vererbungslehre aus betrachtet. <em>Hereditas</em>, 1928, 11: 65–106.</li>
+<li>Wright S. The genetical structure of populations. <em>Annals of Eugenics</em>, 1951, 15(4): 323–354.</li>
+<li>Weir B S, Cockerham C C. Estimating F-statistics for the analysis of population structure. <em>Evolution</em>, 1984, 38(6): 1358–1370.</li>
+<li>Hamblin M T, Di Rienzo A. Detection of the signature of natural selection in humans: evidence from the Duffy blood group locus. <em>American Journal of Human Genetics</em>, 2000, 66(5): 1669–1679.</li>
+<li>Cavalli-Sforza L L, Menozzi P, Piazza A. <em>The History and Geography of Human Genes</em>. Princeton: Princeton University Press, 1994.</li>
+<li>Novembre J, Johnson T, Bryc K, et al.&nbsp;Genes mirror geography within Europe. <em>Nature</em>, 2008, 456(7218): 98–101.</li>
+<li>Pritchard J K, Stephens M, Donnelly P. Inference of population structure using multilocus genotype data. <em>Genetics</em>, 2000, 155(2): 945–959.</li>
+<li>Alexander D H, Novembre J, Lange K. Fast model-based estimation of ancestry in unrelated individuals. <em>Genome Research</em>, 2009, 19(9): 1655–1664.</li>
+<li>Rosenberg N A, Pritchard J K, Weber J L, et al.&nbsp;Genetic structure of human populations. <em>Science</em>, 2002, 298(5602): 2381–2385.</li>
+<li>Lawson D J, van Dorp L, Falush D. A tutorial on how not to over-interpret STRUCTURE and ADMIXTURE bar plots. <em>Nature Communications</em>, 2018, 9: 3258.</li>
+<li>Wright S. Evolution in Mendelian populations. <em>Genetics</em>, 1931, 16(2): 97–159.</li>
+<li>Kimura M, Ohta T. The average number of generations until fixation of a mutant gene in a finite population. <em>Genetics</em>, 1969, 61(4): 763–771.</li>
+<li>Kingman J F C. The coalescent. <em>Stochastic Processes and their Applications</em>, 1982, 13(3): 235–248.</li>
+<li>Hudson R R. Gene genealogies and the coalescent process. <em>Oxford Surveys in Evolutionary Biology</em>, 1990, 7: 1–44.</li>
+<li>Wakeley J. <em>Coalescent Theory: An Introduction</em>. Greenwood Village: Roberts &amp; Company, 2009.</li>
+<li>Tajima F. Statistical method for testing the neutral mutation hypothesis by DNA polymorphism. <em>Genetics</em>, 1989, 123(3): 585–595.</li>
+<li>Li H, Durbin R. Inference of human population history from individual whole-genome sequences. <em>Nature</em>, 2011, 475(7357): 493–496.</li>
+<li>Schiffels S, Durbin R. Inferring whole genome history. <em>Nature Reviews Genetics</em>, 2014, 15(3): 149–160.</li>
+<li>Speidel L, Forest M, Shi S, Myers S R. A method for genome-wide genealogy estimation for thousands of samples. <em>Nature Genetics</em>, 2019, 51(9): 1321–1329.</li>
+<li>Mallick S, Li H, Lipson M, et al.&nbsp;The Simons Genome Diversity Project: 300 genomes from 142 diverse populations. <em>Nature</em>, 2016, 538(7624): 201–206.</li>
+<li>Moorjani P, Hellenthal G. Methods for assessing population relationships and history using genomic data. <em>Annual Review of Genomics and Human Genetics</em>, 2023, 24: 305–332.</li>
+<li>Patterson N, Moorjani P, Luo Y, et al.&nbsp;Ancient admixture in human history. <em>Genetics</em>, 2012, 192(3): 1065–1093.</li>
+<li>Peter B M. Admixture, population structure, and F-statistics. <em>Genetics</em>, 2016, 202(4): 1485–1501.</li>
+<li>Wangkumhang P, Hellenthal G. Statistical methods for detecting admixture. <em>Current Opinion in Genetics &amp; Development</em>, 2018, 53: 121–127.</li>
+<li>Green R E, Krause J, Briggs A W, et al.&nbsp;A draft sequence of the Neandertal genome. <em>Science</em>, 2010, 328(5979): 710–722.</li>
+<li>Reich D, Green R E, Kircher M, et al.&nbsp;Genetic history of an archaic hominin group from Denisova Cave in Siberia. <em>Nature</em>, 2010, 468(7327): 1053–1060.</li>
+<li>Iasi L N M, Chintalapati M, Skov L, et al.&nbsp;Neanderthal ancestry through time: insights from genomes of ancient and present-day humans. <em>Science</em>, 2024, 386(6727): eadq3010.</li>
+<li>Aguillon S M, Dodge T O, Preising G A, Schumer M. Introgression. <em>Current Biology</em>, 2022, 32(16): R865–R868.</li>
+<li>Durand E Y, Patterson N, Reich D, Slatkin M. Testing for ancient admixture between closely related populations. <em>Molecular Biology and Evolution</em>, 2011, 28(8): 2239–2252.</li>
+<li>Racimo F, Sankararaman S, Nielsen R, Huerta-Sánchez E. Evidence for archaic adaptive introgression in humans. <em>Nature Reviews Genetics</em>, 2015, 16(6): 359–371.</li>
+<li>Huerta-Sánchez E, Jin X, Asan, et al.&nbsp;Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA. <em>Nature</em>, 2014, 512(7513): 194–197.</li>
+<li>Chen F, Welker F, Shen C C, et al.&nbsp;A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau. <em>Nature</em>, 2019, 569(7756): 409–412.</li>
+<li>Kimura M. Evolutionary rate at the molecular level. <em>Nature</em>, 1968, 217(5129): 624–626.</li>
+<li>King J L, Jukes T H. Non-Darwinian evolution. <em>Science</em>, 1969, 164(3881): 788–798.</li>
+<li>Ohta T. The nearly neutral theory of molecular evolution. <em>Annual Review of Ecology and Systematics</em>, 1992, 23: 263–286.</li>
+<li>Kimura M. The neutral theory of molecular evolution. Cambridge: Cambridge University Press, 1983.</li>
+<li>Quintana-Murci L, Clark A G. Population immunogenetics. <em>Nature Reviews Immunology</em>, 2013, 13(2): 89–100.</li>
+<li>Piel F B, Patil A P, Howes R E, et al.&nbsp;Global distribution of the sickle cell gene and geographical confirmation of the malaria hypothesis. <em>Nature Communications</em>, 2010, 1: 104.</li>
+<li>Fan S, Hansen M E B, Lo Y, Tishkoff S A. Going global by adapting local: a review of recent human adaptation. <em>Science</em>, 2016, 354(6308): 54–59.</li>
+<li>Sabeti P C, Varilly P, Fry B, et al.&nbsp;Genome-wide detection and characterization of positive selection in human populations. <em>Nature</em>, 2007, 449(7164): 913–918.</li>
+<li>Voight B F, Kudaravalli S, Wen X, Pritchard J K. A map of recent positive selection in the human genome. <em>PLoS Biology</em>, 2006, 4(3): e72.</li>
+<li>Charlesworth B, Morgan M T, Charlesworth D. The effect of deleterious mutations on neutral molecular variation. <em>Genetics</em>, 1993, 134(4): 1289–1303.</li>
+<li>Hermisson J, Pennings P S. Soft sweeps: molecular population genetics of adaptation from standing genetic variation. <em>Genetics</em>, 2005, 169(4): 2335–2352.</li>
+<li>Pritchard J K, Di Rienzo A. Adaptation — not by sweeps alone. <em>Nature Reviews Genetics</em>, 2010, 11(10): 665–667.</li>
+<li>McDonald J H, Kreitman M. Adaptive protein evolution at the Adh locus in <em>Drosophila</em>. <em>Nature</em>, 1991, 351(6328): 652–654.</li>
+<li>Eyre-Walker A. Changing effective population size and the McDonald–Kreitman test. <em>Genetics</em>, 2002, 162(4): 2017–2024.</li>
+<li>Ezawa K, Landan G, Graur D. Detecting negative selection on recurrent mutations using gene genealogy. <em>BMC Genetics</em>, 2013, 14: 37.</li>
+<li>Fay J C, Wu C I. Hitchhiking under positive Darwinian selection. <em>Genetics</em>, 2000, 155(3): 1405–1413.</li>
+<li>Zeng K, Fu Y X, Shi S, Wu C I. Statistical tests for detecting positive selection by utilizing high-frequency variants. <em>Genetics</em>, 2006, 174(3): 1431–1439.</li>
+<li>Smithson A, Macnair M R. Negative frequency-dependent selection by pollinators on artificial flowers without rewards. <em>Evolution</em>, 1997, 51(3): 715–723.</li>
+<li>Kapan D D. Three-butterfly system provides a field test of Müllerian mimicry. <em>Nature</em>, 2001, 409(6818): 338–340.</li>
+<li>Enbody E D, Sprehn C G, Abzhanov A, et al.&nbsp;A multispecies BCO2 beak color polymorphism in the Darwin’s finch radiation. <em>Current Biology</em>, 2021, 31(24): 5597–5604.e7.</li>
+<li>Coluzzi M, Sabatini A, della Torre A, Di Deco M A, Petrarca V. Chromosomal differentiation and adaptation to human environments in the <em>Anopheles gambiae</em> complex. <em>Transactions of the Royal Society of Tropical Medicine and Hygiene</em>, 1979, 73(5): 483–497.</li>
+<li>Cheng C, White B J, Collins C, et al.&nbsp;Ecological genomics of <em>Anopheles gambiae</em> along a latitudinal cline: a population-resequencing approach. <em>Genetics</em>, 2012, 190(4): 1413–1426.</li>
+<li>Bergström A, Stringer C, Hajdinjak M, Scerri E M L, Skoglund P. Origins of modern human ancestry. <em>Nature</em>, 2021, 590(7845): 229–237.</li>
+<li>Nielsen R, Akey J M, Jakobsson M, Pritchard J K, Tishkoff S A, Willerslev E. Tracing the peopling of the world through genomics. <em>Nature</em>, 2017, 541(7637): 302–310.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch10_mutation.html" class="pagination-link" aria-label="第十章 突变">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第十章 突变</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch12_quantitative_traits.html" class="pagination-link" aria-label="第十二章 数量性状遗传学">
+        <span class="nav-page-text"><span class="chapter-title">第十二章 数量性状遗传学</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

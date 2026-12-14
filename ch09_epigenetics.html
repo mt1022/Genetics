@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第九章 表观遗传学 – 遗传学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch10_mutation.html" rel="next">
+<link href="./ch08_gene_regulation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-28da8f14bab7ae7df02c79d9e42405d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch09_epigenetics.html"><span class="chapter-title">第九章 表观遗传学</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">遗传学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./preface.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">正文</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01_introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第一章 绪论</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02_mendel_law.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第二章 孟德尔式遗传分析</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03_chromosome_theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第三章 遗传的染色体学说</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04_linkage_recomb.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第四章 连锁与重组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05_DNA_genome.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第五章 DNA 与基因组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06_sequencing_and_genomics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第六章 测序技术与基因组学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07_gene_expression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第七章 基因表达</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第八章 基因表达调控</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09_epigenetics.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第九章 表观遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10_mutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十章 突变</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11_popgen.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十一章 群体遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12_quantitative_traits.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十二章 数量性状遗传学</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">附录</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">概率统计</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/mean_var_cov.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">均值、方差与协方差</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">群体遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/wright_fisher.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Wright–Fisher 模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">数量遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/twins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">双生子法估计遗传率</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/substitution_model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">碱基替换模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#sec-9-1" id="toc-sec-9-1" class="nav-link active" data-scroll-target="#sec-9-1">表观遗传学的定义</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-1-1" id="toc-sec-9-1-1" class="nav-link" data-scroll-target="#sec-9-1-1">概念的由来：从后成论到表观遗传学</a></li>
+  <li><a href="#sec-9-1-2" id="toc-sec-9-1-2" class="nav-link" data-scroll-target="#sec-9-1-2">定义的三个限定词</a></li>
+  <li><a href="#sec-9-1-3" id="toc-sec-9-1-3" class="nav-link" data-scroll-target="#sec-9-1-3">定义的边界</a></li>
+  </ul></li>
+  <li><a href="#sec-9-2" id="toc-sec-9-2" class="nav-link" data-scroll-target="#sec-9-2">细胞命运的决定</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-2-1" id="toc-sec-9-2-1" class="nav-link" data-scroll-target="#sec-9-2-1">特化、决定与分化</a></li>
+  <li><a href="#sec-9-2-2" id="toc-sec-9-2-2" class="nav-link" data-scroll-target="#sec-9-2-2">发育景观模型</a></li>
+  <li><a href="#sec-9-2-3" id="toc-sec-9-2-3" class="nav-link" data-scroll-target="#sec-9-2-3">不对称分裂</a></li>
+  <li><a href="#sec-9-2-4" id="toc-sec-9-2-4" class="nav-link" data-scroll-target="#sec-9-2-4">转录因子组合与表观遗传景观</a></li>
+  </ul></li>
+  <li><a href="#sec-9-3" id="toc-sec-9-3" class="nav-link" data-scroll-target="#sec-9-3">组蛋白修饰</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-3-1" id="toc-sec-9-3-1" class="nav-link" data-scroll-target="#sec-9-3-1">修饰的种类与化学</a></li>
+  <li><a href="#sec-9-3-2" id="toc-sec-9-3-2" class="nav-link" data-scroll-target="#sec-9-3-2">修饰的基因组分布</a></li>
+  <li><a href="#sec-9-3-3" id="toc-sec-9-3-3" class="nav-link" data-scroll-target="#sec-9-3-3">修饰的作用方式</a></li>
+  <li><a href="#sec-9-3-4" id="toc-sec-9-3-4" class="nav-link" data-scroll-target="#sec-9-3-4">主要修饰标记的功能</a></li>
+  </ul></li>
+  <li><a href="#sec-9-4" id="toc-sec-9-4" class="nav-link" data-scroll-target="#sec-9-4">表观遗传标记的维持</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-4-1" id="toc-sec-9-4-1" class="nav-link" data-scroll-target="#sec-9-4-1">复制叉处的核小体拆分</a></li>
+  <li><a href="#sec-9-4-2" id="toc-sec-9-4-2" class="nav-link" data-scroll-target="#sec-9-4-2">读—写—读循环</a></li>
+  <li><a href="#sec-9-4-3" id="toc-sec-9-4-3" class="nav-link" data-scroll-target="#sec-9-4-3">维持的保真度</a></li>
+  </ul></li>
+  <li><a href="#sec-9-5" id="toc-sec-9-5" class="nav-link" data-scroll-target="#sec-9-5">染色质重塑</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-5-1" id="toc-sec-9-5-1" class="nav-link" data-scroll-target="#sec-9-5-1">先锋因子与重塑复合物</a></li>
+  <li><a href="#sec-9-5-2" id="toc-sec-9-5-2" class="nav-link" data-scroll-target="#sec-9-5-2">开放染色质对修饰酶的招募</a></li>
+  <li><a href="#sec-9-5-3" id="toc-sec-9-5-3" class="nav-link" data-scroll-target="#sec-9-5-3">维持与重塑的共用机制</a></li>
+  </ul></li>
+  <li><a href="#sec-9-6" id="toc-sec-9-6" class="nav-link" data-scroll-target="#sec-9-6">DNA 甲基化</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-6-1" id="toc-sec-9-6-1" class="nav-link" data-scroll-target="#sec-9-6-1">为什么是 CpG</a></li>
+  <li><a href="#sec-9-6-2" id="toc-sec-9-6-2" class="nav-link" data-scroll-target="#sec-9-6-2">DNA 甲基转移酶的种类与分工</a></li>
+  <li><a href="#sec-9-6-3" id="toc-sec-9-6-3" class="nav-link" data-scroll-target="#sec-9-6-3">甲基化对基因表达的影响</a></li>
+  <li><a href="#sec-9-6-4" id="toc-sec-9-6-4" class="nav-link" data-scroll-target="#sec-9-6-4">甲基化的靶向机制</a></li>
+  <li><a href="#sec-9-6-5" id="toc-sec-9-6-5" class="nav-link" data-scroll-target="#sec-9-6-5">半甲基化与维持甲基化</a></li>
+  <li><a href="#sec-9-6-6" id="toc-sec-9-6-6" class="nav-link" data-scroll-target="#sec-9-6-6">甲基化系统的物种分布</a></li>
+  </ul></li>
+  <li><a href="#sec-9-7" id="toc-sec-9-7" class="nav-link" data-scroll-target="#sec-9-7">基因组印记</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-7-1" id="toc-sec-9-7-1" class="nav-link" data-scroll-target="#sec-9-7-1">印记的遗传学证据</a></li>
+  <li><a href="#sec-9-7-2" id="toc-sec-9-7-2" class="nav-link" data-scroll-target="#sec-9-7-2">原核移植实验</a></li>
+  <li><a href="#sec-9-7-3" id="toc-sec-9-7-3" class="nav-link" data-scroll-target="#sec-9-7-3">印记的发现</a></li>
+  <li><a href="#sec-9-7-4" id="toc-sec-9-7-4" class="nav-link" data-scroll-target="#sec-9-7-4">印记控制区与差异甲基化区</a></li>
+  <li><a href="#sec-9-7-5" id="toc-sec-9-7-5" class="nav-link" data-scroll-target="#sec-9-7-5">绝缘子模型与非编码 RNA 模型</a></li>
+  <li><a href="#sec-9-7-6" id="toc-sec-9-7-6" class="nav-link" data-scroll-target="#sec-9-7-6">印记基因的成簇</a></li>
+  <li><a href="#sec-9-7-7" id="toc-sec-9-7-7" class="nav-link" data-scroll-target="#sec-9-7-7">印记的建立、维持与重置</a></li>
+  <li><a href="#sec-9-7-8" id="toc-sec-9-7-8" class="nav-link" data-scroll-target="#sec-9-7-8">印记异常与遗传病</a></li>
+  <li><a href="#sec-9-7-9" id="toc-sec-9-7-9" class="nav-link" data-scroll-target="#sec-9-7-9">印记的演化解释</a></li>
+  </ul></li>
+  <li><a href="#sec-9-8" id="toc-sec-9-8" class="nav-link" data-scroll-target="#sec-9-8">表观等位基因</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-8-1" id="toc-sec-9-8-1" class="nav-link" data-scroll-target="#sec-9-8-1">柳穿鱼的 peloria 变异</a></li>
+  <li><a href="#sec-9-8-2" id="toc-sec-9-8-2" class="nav-link" data-scroll-target="#sec-9-8-2">水稻 ACT1 的耐冷表观变异</a></li>
+  <li><a href="#sec-9-8-3" id="toc-sec-9-8-3" class="nav-link" data-scroll-target="#sec-9-8-3">小鼠 agouti 位点</a></li>
+  </ul></li>
+  <li><a href="#sec-9-9" id="toc-sec-9-9" class="nav-link" data-scroll-target="#sec-9-9">代际遗传与跨代遗传</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-9-1" id="toc-sec-9-9-1" class="nav-link" data-scroll-target="#sec-9-9-1">两个概念的界定</a></li>
+  <li><a href="#sec-9-9-2" id="toc-sec-9-9-2" class="nav-link" data-scroll-target="#sec-9-9-2">暴露世代的判定</a></li>
+  <li><a href="#sec-9-9-3" id="toc-sec-9-9-3" class="nav-link" data-scroll-target="#sec-9-9-3">agouti 实验的判定</a></li>
+  </ul></li>
+  <li><a href="#sec-9-10" id="toc-sec-9-10" class="nav-link" data-scroll-target="#sec-9-10">顺式与反式两种范式</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-10-1" id="toc-sec-9-10-1" class="nav-link" data-scroll-target="#sec-9-10-1">顺式机制</a></li>
+  <li><a href="#sec-9-10-2" id="toc-sec-9-10-2" class="nav-link" data-scroll-target="#sec-9-10-2">反式机制</a></li>
+  <li><a href="#sec-9-10-3" id="toc-sec-9-10-3" class="nav-link" data-scroll-target="#sec-9-10-3">本章在全书主线中的位置</a></li>
+  </ul></li>
+  <li><a href="#本章小结" id="toc-本章小结" class="nav-link" data-scroll-target="#本章小结">本章小结</a></li>
+  <li><a href="#思考题" id="toc-思考题" class="nav-link" data-scroll-target="#思考题">思考题</a></li>
+  <li><a href="#参考文献" id="toc-参考文献" class="nav-link" data-scroll-target="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch09_epigenetics.html"><span class="chapter-title">第九章 表观遗传学</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第九章 表观遗传学</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>第八章结束时留下了一个矛盾：分化细胞里的”读或不读”必须既稳定又可逆。稳定，是为了让肝细胞分裂之后还是肝细胞；可逆，是为了让信号到来时细胞能改换身份。第八章给出的机制已经能解释这两件事是怎么做到的——先锋因子打开染色质、增强子整合信号、组合逻辑决定开哪一套基因——但它没有回答一个更难的问题：<strong>这套状态凭什么在细胞分裂之后还在？</strong></p>
+<p>复制叉会把整条染色体拆开重做一遍。DNA 的信息靠碱基互补可以精确复制，那”哪些基因处于打开状态”这件事靠什么复制？如果它只是转录因子浓度决定的，那么转录因子的浓度本身又靠什么维持？如果是靠蛋白与蛋白、蛋白与 DNA 的互相激活，那么每一次复制都会把它冲淡一半，细胞类型在几代之内就会模糊成一片中间态。</p>
+<p>真实的答案是：细胞另有一层不写在序列里的记忆。它附着在 DNA 与组蛋白上，随染色质一起被复制，因此能在分裂之间传递；它又能被专门的酶擦掉重写，因此细胞身份可以改换。这一层记忆就是表观遗传学（epigenetics）要处理的对象。</p>
+<p>本章沿着一条因果链推进。先把”表观”这个词的边界划清楚，因为这个词被用得很滥；再问细胞命运是怎样建立的（特化与不对称分裂），然后依次拆开两类化学标记——组蛋白修饰与 DNA 甲基化——分别看它们怎么写、怎么读、怎么维持、怎么重塑。走到 DNA 甲基化之后会遇到一个更严格的情形：有些标记不仅要在有丝分裂中维持，还要越过减数分裂传给下一代。基因组印记是这类情形里最干净的例子，表观等位基因则把它推到个体与群体的尺度。最后要分清两件常被混为一谈的事——代际遗传与跨代遗传，并回到第八章留下的那个判据：稳定性与可逆性之间，细胞究竟选了什么代价。</p>
+<section id="sec-9-1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-1">表观遗传学的定义</h2>
+<section id="sec-9-1-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-1-1">概念的由来：从后成论到表观遗传学</h3>
+<p>表观遗传学这个词的历史比它今天的用法长得多，而且中间换过几次含义。</p>
+<p>词根来自”后成论”（epigenesis）。这是与”预成论”（preformation）相对的一个古老观点：预成论认为成体的结构早已装在卵或精子里面，发育只是把它展开；后成论认为结构是在发育过程中逐步产生的。1942 年，Conrad Waddington 把 epigenesis 与 genetics 拼成 epigenetics，用来指称”基因与其产物之间的因果相互作用如何把表型带到存在之中”。他的原话是：表观遗传学是生物学的一个分支，研究基因与其产物之间那些把表型带入存在的因果相互作用。</p>
+<p>这个定义今天读起来几乎不像在说”表观遗传”。它没有提序列不变，也没有提可遗传。Waddington 关心的是发育：同一套基因组为什么能长出几百种细胞？他给出的著名图像是”表观遗传景观”（epigenetic landscape）——分化像一个小球在起伏的山坡上滚动，发育初期小球在山顶，山谷逐渐分叉，每条山谷是一种细胞命运，山脊防止小球”跳槽”。这个比喻的生命力在于它准确地表达了分化的两个性质：路径会分岔，而一旦落进某条山谷就很难回头。</p>
+<p>之后的几十年里，这个词一度被用来装一切”用传统遗传学原理解释不了的现象”。1975 年前后，Holliday 与 Riggs 各自独立提出一个更具体的猜想：DNA 胞嘧啶的酶促甲基化可以改变并维持基因表达模式。这给了”表观”一个化学实体。2007 年，Goldberg、Allis 与 Bernstein 在《细胞》上给出了一个被广泛引用的定义：表观遗传学研究的是<strong>任何潜在的、稳定的，并且理想情况下可遗传的基因表达或细胞表型变化，这些变化不伴随 DNA 碱基配对的改变</strong>。本章采用它的更严格版本：表观遗传学研究在不改变 DNA 序列的前提下发生、并能在细胞分裂过程中稳定传递的基因表达或细胞表型变化。</p>
+<blockquote class="blockquote">
+<p><strong>定义里最容易被忽略的是”稳定传递”这四个字。</strong> 一次热休克引起的上百个基因变化不是表观遗传事件，它随信号撤走而消失；只有那些在信号撤走之后仍然留下、并且能在分裂中传给子细胞的状态，才进入本章的范围。</p>
+</blockquote>
+</section>
+<section id="sec-9-1-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-1-2">定义的三个限定词</h3>
+<p>把上面的定义拆开，里面有三个限定词，每一个都划掉了一类容易被误算进来的现象。</p>
+<p><strong>第一，不改变 DNA 序列。</strong> 这一条划掉的是突变。序列变异当然能改变表达，但它有另一套解释框架，用的是第五章到第七章建立的那条主线：DNA 序列→转录→RNA→蛋白。表观遗传要处理的是序列没变而表达变了的情形。这条限定还带来一个方法学上的判据：要把某个表型归因于表观遗传，最严格的证明是”序列完全一致的两份 DNA，表达却不同”。后面柳穿鱼与 agouti 小鼠的例子正是按这个判据设计的。</p>
+<p><strong>第二，能在细胞分裂中稳定传递。</strong> 这一条划掉的是瞬时的信号响应。细胞接收到一个生长因子，几分钟内几十个基因的转录水平改变，这是第八章讲过的调控；它本身不是表观遗传。表观遗传关心的是信号撤走之后还留着的那部分——因为它被写进了染色质的化学状态，下一次分裂时被带到了子细胞里。这条限定把表观遗传与”细胞记忆”绑在了一起：记忆的载体必须是能随染色质复制的分子标记。</p>
+<p><strong>第三，“理想情况下”可遗传。</strong> Goldberg 原文用的是 “potentially stable and, ideally, heritable”。这个”理想情况下”不是客套，它标记了一个真实的难度台阶。有丝分裂中的传递相对容易：亲代染色质与子代染色质由同一条 DNA 复制而来，标记跟着核小体走。减数分裂则隔着两次全基因组的重编程——哺乳动物配子发生与受精后早期胚胎各有一次大规模去甲基化，绝大多数标记被擦掉重来。能穿过这两道擦除的标记极其稀少，印记是其中一类，而且它的传递方式与有丝分裂完全不同：不是”复制后原样维持”，而是”擦掉之后按亲本来源重新写一遍”。</p>
+<p>这三个限定词合起来，把表观遗传定位在”序列之上、细胞分裂之间”这一层。它既不是遗传学的对立面，也不是遗传学的补充，而是遗传学必须补上的一环：如果只有序列，细胞类型无法在分裂中保持；如果只有信号，细胞类型无法在发育中稳定。</p>
+</section>
+<section id="sec-9-1-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-1-3">定义的边界</h3>
+<p>划清了边界，还应该说明几类容易被误算进来的东西。</p>
+<p>第一类是小 RNA 介导的转录后沉默。miRNA 与 siRNA 降低 mRNA 的稳定性或翻译效率，这是第八章 <a href="ch08_gene_regulation.html#sec-8-8-1" class="quarto-xref"><span>三类小 RNA</span></a> 讨论的内容，一般不算表观遗传。原因是它通常不留下能在分裂中传递的染色质状态。<strong>但界线并不绝对</strong>：当小 RNA 引导的沉默发生在转录层面、导致 DNA 甲基化或组蛋白修饰沉积时，它就跨进了表观遗传的范围。本章末尾讲反式范式时会回到这一点。</p>
+<p>第二类是蛋白质构象的自我传播，例如朊病毒（prion）。朊病毒能把自己的错误折叠构象”传染”给同一种蛋白的正常分子，并在细胞分裂中传递表型。从”不改变序列、稳定、可传递”三个条件看它全部满足，所以放在本章的范式讨论里是合适的；但它没有 DNA 或组蛋白作为载体，属于反式机制。</p>
+<p>第三类是随机表达噪声。单细胞里某个基因的表达水平在细胞之间存在连续分布，这是第八章 <a href="ch08_gene_regulation.html#sec-8-1-2" class="quarto-xref"><span>表达谱：把细胞类型变成一个统计量</span></a> 讲过的现象，它本身不是表观遗传状态。但它引出一个真实的问题：表观遗传状态是否稳定，很大程度上取决于噪声会不会被放大成不可逆的命运决定。后面 agouti 小鼠的黄黑斑驳毛色，正是”状态不稳定”在个体层面的可见形式。</p>
+</section>
+</section>
+<section id="sec-9-2" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-2">细胞命运的决定</h2>
+<section id="sec-9-2-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-2-1">特化、决定与分化</h3>
+<p>第八章已经说明分化不是减法：核移植与植物单细胞再生都证明，分化到极致的细胞仍带着构建完整个体的全部信息。差异发生在”读”这一层。但”读”这件事在发育中不是一步完成的，可以拆成三个阶段，这三个阶段的区别恰好是”可逆性”的逐步丧失。</p>
+<p><strong>细胞类型特化</strong>（cell type specification）指细胞在发育过程中获得特定命运的初始倾向。此时命运仍可受外界信号影响而改变——把细胞换到另一种环境里，它会走上另一条路。</p>
+<p><strong>细胞命运决定</strong>（cell fate determination）指命运已经不可逆地固定，即使置于异源环境中也不再改变分化路径。这一步在实验上有明确的判据：把细胞移植到别的部位，它长出来的还是原来那种细胞。</p>
+<p><strong>细胞分化</strong>（cell differentiation）指细胞在形态、结构和功能上执行其特化命运，表达特定基因并获得终末表型的过程。</p>
+<p>三个词按顺序排开，描述的是同一件事的三个时刻：倾向、可固定、执行。表观遗传要解释的正是中间那一步——<strong>从”倾向”到”固定”之间发生了什么，使一个可被推翻的状态变成了一个推不翻的状态</strong>。答案在后面几节会逐层给出：先是转录因子的组合，再是这组转录因子写下的染色质状态，最后是这层状态在分裂中的自我维持。</p>
+</section>
+<section id="sec-9-2-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-2-2">发育景观模型</h3>
+<p>Waddington 的景观图有三个要点值得单独说。</p>
+<p>第一，小球的位置代表细胞状态。发育初期小球在山顶，代表尚未决定命运的受精卵；随着发育推进，地形逐渐分出多条山谷，每条山谷是一种可能的细胞命运，山脊防止小球”跳槽”到其他路径。</p>
+<p>第二，地形不是固定的，而是随发育逐步分岔的。景观后方最初只有一个山谷（单稳态，monostable），随后山谷分叉变成两个（双稳态，bistable），再进一步分成多个（多稳态，multistable）。这暗示了一种机制：分岔不是预先画好的图纸，而是细胞状态本身的不稳定性造成的——一个原本只有一个稳定点的系统，随着参数变化分裂出第二个稳定点，两个稳定点之间的山脊就是新的”边界”。</p>
+<p>第三，也是最容易被现代读者忽略的：这个比喻里的”山脊”在当时的语境下指的是基因产物之间的相互作用网络。Waddington 画景观时，地形的起伏被设想为由基因产物搭出来的。今天我们知道这层地形有一大部分是化学标记与染色质结构搭的——这正是本章的主题。</p>
+<blockquote class="blockquote">
+<p><strong>把景观图翻译成现在的语言：细胞状态是一个多维空间里的点，这个空间里有若干稳定点（山谷），每个稳定点对应一种细胞类型；从一个稳定点走到另一个，必须翻越山脊。表观遗传标记就是山脊的物质基础。</strong></p>
+</blockquote>
+</section>
+<section id="sec-9-2-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-2-3">不对称分裂</h3>
+<p>命运是怎样在细胞之间第一次出现分岔的？最直接的方式是让一次分裂产生两个不同的子细胞。</p>
+<p><strong>不对称细胞分裂</strong>（asymmetric cell division，ACD）指一次分裂产生两个在可测量特征上存在差异的子细胞。这些差异可以体现在一个或多个方面，例如特定基因的 mRNA 表达水平、细胞形态，或细胞内组分的不均等分配。ACD 可以通过外源性或内源性机制建立。</p>
+<p>外源性（extrinsic）机制依赖局部微环境（niche）。干细胞分裂时，一个子细胞留在 niche 里继续接收信号，另一个被推到 niche 之外，信号浓度一变，两条路就分开了。这个机制的好处是不需要细胞内部预先做任何准备，坏处是它要求 niche 的空间结构非常精确——只要有一次分裂的方向偏了，细胞就拿不到信号。</p>
+<p>内源性（intrinsic）机制靠细胞自己在分裂前把关键组分不均等地分配好，主要有四类：细胞命运决定因子等蛋白质在细胞质中的极性分布；RNA 分子的偏向性定位与分配；细胞器的非随机偏向性分配；蛋白质聚集体的偏向性分配。</p>
+<p>这四条背后是同一件事：<strong>分裂前的细胞已经带着极性</strong>。极性使纺锤体定向，极性使某些 mRNA 只留在细胞的一端，极性使老的细胞器与损伤的蛋白聚集体只分给其中一个子细胞。最后一条尤其值得注意——它把”细胞衰老”也变成了一次不对称分配的结果：子细胞之一继承更多的损伤，注定更快衰老，另一个则相对年轻。</p>
+<p>不对称分裂给出的差异是”初始”的，它本身不足以决定命运。它的作用是把两个子细胞放在略有不同的起点上，让后续的信号与转录因子组合把这点差异放大成稳定的分岔。真正的固化，要靠下一节的表观遗传景观。</p>
+</section>
+<section id="sec-9-2-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-2-4">转录因子组合与表观遗传景观</h3>
+<p>细胞类型在分子层面的定义是：多个转录因子在不同细胞中的表达组合决定不同的细胞类型。这句话是第八章 <a href="ch08_gene_regulation.html#sec-8-9-1" class="quarto-xref"><span>同一套零件的不同组合</span></a> 的结论，但它有一个直接的推论：细胞类型特异的转录因子组合是<strong>建立</strong>细胞身份的原因，而细胞类型特异的表观遗传景观是<strong>维持</strong>细胞身份的手段。</p>
+<p>不同细胞类型会建立起细胞类型特异的表观遗传景观——组蛋白修饰与 DNA 修饰的组合——它稳定不同细胞类型之间的基因表达差异，并且能够在随后的细胞分裂过程中维持。这就是第八章留下的那个矛盾的一半答案：稳定性来自这层景观，而不是来自转录因子浓度的恒定。转录因子是”写”的人，景观是写完之后留在纸上的墨迹；下一次分裂时，细胞不必重新”写”，它只需要”读”墨迹。</p>
+<p>于是本章的核心问题可以表述为一句更具体的话：<strong>这层墨迹由什么化学基团构成？它们怎样被写上去、被读出来、被擦掉、并在复制时传给子链？</strong> 下面两节回答这个问题。</p>
+</section>
+</section>
+<section id="sec-9-3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-3">组蛋白修饰</h2>
+<section id="sec-9-3-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-3-1">修饰的种类与化学</h3>
+<p>第八章 <a href="ch08_gene_regulation.html#sec-8-5-4" class="quarto-xref"><span>修饰作为一套注释</span></a> 已经说明核小体的结构：147 bp 的核心颗粒、组蛋白折叠负责组装、N 端尾巴伸在核小体外面负责被修饰。尾巴上的氨基酸残基可以被加上各种化学基团，这些修饰统称组蛋白翻译后修饰（post-translational modification，PTM）。</p>
+<p>种类远比”乙酰化与甲基化”多。按被修饰的残基分，赖氨酸（lysine，K）上的修饰最丰富，可分成三组。<strong>酰化类</strong>包括甲酰化、乙酰化（也可发生在丝氨酸与苏氨酸上）、丙酰化、丁酰化、巴豆酰化、苯甲酰化、2-羟基异丁酰化、羟基丁酰化、乳酰化、丙二酰化、琥珀酰化、戊二酰化；<strong>类泛素化类</strong>包括泛素化、SUMO 化、UFM 化；<strong>其他类</strong>包括甲基化（也可发生在精氨酸上）、生物素化、ADP 核糖基化。非赖氨酸残基上还有血清素化、多巴胺化、O-棕榈酰化、S-棕榈酰化、异构化、羟基化、O-连接 N-乙酰葡糖胺化、脱亚胺化、磷酸化与 N 端乙酰化。</p>
+<p>这个清单值得注意的地方不在于它有多长，而在于两件事。其一，<strong>修饰位点与修饰类型不是一一对应的</strong>：同一个赖氨酸可以被乙酰化，也可以被甲基化或泛素化，而同一个位点上一、二、三甲基化的功能完全不同。H3K27me1 与转录激活相关，H3K27me3 则是抑制标记。其二，<strong>修饰类型的扩张主要由代谢物驱动</strong>：乙酰辅酶 A、琥珀酰辅酶 A、巴豆酰辅酶 A、NAD⁺ 各自对应一类修饰。这意味着细胞代谢状态可以直接改写染色质注释——营养、缺氧、炎症等条件通过改变代谢物浓度，改变修饰的底物供给，从而改变基因表达。这条线是表观遗传学与代谢交叉最紧密的地方。</p>
+<p>这些修饰各自需要三套蛋白协同：<strong>writer</strong>（写入酶，负责把基团加上去）、<strong>eraser</strong>（擦除酶，负责移除）、<strong>reader</strong>（读取蛋白，识别特定修饰并改变染色质功能）。以几行典型条目为例：H3K4me3 的 writer 有 SETD1A/B、MLL1/2，eraser 有 NO66 与 JARID1A/B/C/D，reader 有 HBO1、TAF 家族等；H3K27me3 的 writer 是 EZH1/EZH2，eraser 是 UTX、UTY、JMJD3 等，reader 有 BAHD1 与 CBX 家族；H3K27ac 的 writer 是 KAT3A/KAT3B（即 p300 与 CBP），eraser 是 HDAC1/2，reader 是 BRD4；H3K36me3 的 writer 是 SETD2，eraser 是 JHDM3 家族，reader 有 CtIP 与 MSH6；H3K79me2 的 writer 是 DOT1L，eraser 是 KDM2B，reader 是 53BP1。</p>
+<p>这套三件套的逻辑第八章 <a href="ch08_gene_regulation.html#sec-8-8-2" class="quarto-xref"><span>修饰与 reader</span></a> 已经用 RNA 修饰的例子讲过，组蛋白修饰用的是同一套逻辑。<strong>判据在于有没有 eraser</strong>：有 eraser 的修饰可以随信号反复改写，是”可调”的；没有 eraser 的修饰更像一次性化学标记，一旦写上就只能靠稀释或组蛋白替换去掉。</p>
+</section>
+<section id="sec-9-3-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-3-2">修饰的基因组分布</h3>
+<p>组蛋白修饰在全基因组上的分布有明确的规律，这是把它们当作”注释”的前提。</p>
+<p>按顺式调控元件的类型分：活跃启动子（active promoter）富集 H3K4me3 与 H3K27ac；活跃增强子（active enhancer）富集 H3K27ac 与 H3K4me1；失活基因（inactive genes）富集 H3K27me3 与 H3K9me3。</p>
+<p>按相对于转录起始位点（transcription start site，TSS）的位置分，图谱更细。H3K4me3 在 TSS 附近形成一个尖峰；H3K27ac 同样偏启动子一侧但范围更宽；H3K36me3 覆盖基因体（gene body），在 3′ 端更强；H3K4me1 在增强子处富集；H3K27me3 与 H3K9me3 出现在被沉默的启动子上。</p>
+<p>这个分布规律有三点值得深究。</p>
+<p><strong>第一，它是”可预测”的。</strong> 看到一组修饰的组合，就能推断这段 DNA 处于什么状态——启动子活跃、增强子活跃、还是被沉默。这就是”注释”这个词的含义：修饰不是随机噪声，而是染色质状态的读数。这也解释了为什么第八章讲的功能基因组学方法能把组蛋白修饰当作顺式调控元件的鉴定特征。</p>
+<p><strong>第二，它是”冗余”的。</strong> 同一个活跃启动子同时带 H3K4me3 与 H3K27ac，两者在功能上有重叠。这造成一个反直觉的后果：单看某一种修饰存在与否，往往不能推断转录是否需要它。下一节会看到，H3K4me3 对转录激活而言并非必需。</p>
+<p><strong>第三，它在单细胞层面是异质的。</strong> 组织水平的图谱是成千上万个细胞的平均。真正决定一个细胞身份的是这个细胞里几千个基因各自的修饰状态，而单细胞表观基因组学（single-cell epigenomics）才刚开始让这层图谱在单细胞分辨率上可见。这条线的意义在于：bulk 水平上一致的状态，在单细胞层面可能分成几个亚群——细胞类型的”边界”因此是统计意义上的，而不是一条清晰的线。</p>
+</section>
+<section id="sec-9-3-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-3-3">修饰的作用方式</h3>
+<p>修饰怎样改变染色质功能？可以归为两类。</p>
+<p><strong>直接作用</strong>是物理化学效应。组蛋白尾巴上的赖氨酸残基带正电，与带负电的 DNA 骨架之间存在静电吸引。赖氨酸被乙酰化之后，正电荷被中和，静电吸引减弱，核小体变得松散，DNA 更易被转录机器接触。落在组蛋白核心（core）上的修饰则影响核小体与 DNA 之间、以及组蛋白与组蛋白之间的稳定性，直接改变核小体的装配与解离倾向。</p>
+<p><strong>间接作用</strong>是信息传递。修饰本身不改变结构，但促进或者阻碍 reader 蛋白的结合。reader 带着自己的功能结构域——可以是核小体重塑活性、可以是转录激活结构域、可以是另一种修饰的 writer——于是修饰成了一枚可以被”读”出来并放大成功能后果的标记。</p>
+<p>两者的相对重要性可以用一个经验判断来把握：<strong>电荷效应一般是全局的、弱的、非特异的</strong>（乙酰化在任何位点都能让染色质松一点），<strong>reader 效应是局部的、强的、特异的</strong>（只有带对应结构域的蛋白会被招来）。第八章 <a href="ch08_gene_regulation.html#sec-8-5-4" class="quarto-xref"><span>修饰作为一套注释</span></a> 讲过的”读—写—读”循环就是后者的极端形式：H3K9me3 被 HP1 的 chromo 结构域读取，HP1 又招募 SUV39H1 在相邻核小体上再写一层 H3K9me3，标记自己把自己传播开。</p>
+</section>
+<section id="sec-9-3-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-3-4">主要修饰标记的功能</h3>
+<p>六个主要标记的功能各不相同，把这六条放在一起读，能看出一条重要的方法学原则。</p>
+<p><strong>H3K4me3</strong> 富集在大多数活跃转录基因的启动子，在 TSS 附近有尖峰。它能够招募通用转录因子（如 TFIID 的 TAF 亚基），<strong>但修饰本身对于转录激活并非必需</strong>；它可能增强已激活基因的表达、减少基因表达噪声。此外 H3K4me3 通常出现在 DNA 甲基化水平低的 CpG 富集区域（如 CpG 岛），即使这些区域并不活跃转录；两者在基因组上呈相互排斥的分布模式。</p>
+<p><strong>H3K4me1</strong> 与 H3K27ac 一同富集在活跃增强子附近。值得注意的是，H3K4me1 的 writer 蛋白（KMT2C、KMT2B）与染色质的结合，比修饰本身对于增强子的活性影响更大。</p>
+<p><strong>H3K36me3</strong> 因为延伸中的 RNA 聚合酶 II（RNAPII）能够招募 H3K36 的甲基转移酶 SETD2，所以与活跃转录的区域紧密关联。<strong>这个修饰本身是转录的”后果”，不是原因</strong>；但它可以抑制隐秘转录（cryptic transcription），并影响 RNA 的转录后加工。</p>
+<p><strong>H3K27ac</strong>（以及组蛋白的动态磷酸化）减少组蛋白正电，使核小体与 DNA 的结合变得疏松，促进转录；组蛋白丝氨酸（serine，S）等残基的磷酸化作用类似。</p>
+<p><strong>H3K27me3 与 H2Aub（H2A 泛素化）</strong>是兼性异染色质（facultative heterochromatin）的特征，分别由 PRC2 与 PRC1 导致。</p>
+<p><strong>H3K9me3</strong> 是组成性异染色质（constitutive heterochromatin）的经典特征，在着丝粒、端粒、重复序列等区域富集。HP1 结合 H3K9me3 之后，通过核小体寡聚化（相分离）等方式压缩凝集染色质，抑制基因表达。</p>
+<p>把这六条并排看，会发现一个贯穿全章的判断：<strong>标记与功能之间的因果关系，远比”有标记所以有功能”复杂。</strong></p>
+<ul>
+<li>H3K4me3 与 H3K36me3 都是转录的<strong>读数</strong>多于<strong>原因</strong>：前者对转录激活非必需，后者是 RNAPII 延伸的副产品。</li>
+<li>H3K4me1 的因果点在 writer 的<strong>结合</strong>上，而不在产物上。</li>
+<li>H3K27ac 的作用方式最接近”直接作用”，电荷中和即生效。</li>
+<li>H3K27me3 与 H3K9me3 才是真正的<strong>因果标记</strong>：它们的写入会主动把染色质推向抑制态，并且能自我传播。</li>
+</ul>
+<p>这个区别有直接的实用价值。在做机制推断时，如果把读数型标记当成原因型标记，整条推理会反掉——看到 H3K36me3 升高就认为”细胞主动打开了这条基因”，其实它只说明这条基因刚刚被转录过。反过来，如果把原因型标记当成读数，就会低估它作为治疗靶点的价值。</p>
+</section>
+</section>
+<section id="sec-9-4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-4">表观遗传标记的维持</h2>
+<section id="sec-9-4-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-4-1">复制叉处的核小体拆分</h3>
+<p>现在回到开头的那个问题：复制时，“哪些基因处于打开状态”靠什么复制？</p>
+<p>答案的第一步是核小体在复制叉前被拆开。DNA 复制时，原有的核小体被解离成组蛋白亚复合物，在分子伴侣的协助下，在前导链与后随链上重新组装新的核小体。因此，新合成的 DNA 上有一部分核小体用的是来自亲链、并且携带修饰的组蛋白。</p>
+<p>这里有一个需要说清的技术细节。一种常见的表述是”原有的核小体分解成一个 H3-H4 二聚体以及两个 H2A-H2B 复合物”；Escobar 等人 2021 年的综述给出的模型则是：亲代核小体在复制叉前方被 MCM 解旋酶拆成<strong>一个 (H3–H4)₂ 四聚体与两个 H2A–H2B 二聚体</strong>，随后由 MCM2 等因子回收亲代 H3–H4，新合成的 H3–H4 二聚体则由 ASF1 递送、CAF-1 装载到新 DNA 上。两种说法都承认”亲代 H3–H4 带着修饰回到子链”这一核心结论，差别在于四聚体是否进一步拆成二聚体——目前的证据倾向于：多数核小体的 (H3–H4)₂ 四聚体整体被回收，但在某些情形（尤其是含 H3.3 变体的核小体）下四聚体会被拆开。</p>
+<p>这会带来一个直接的后果：新链上大约一半的核小体是”全新”的，不带任何修饰。也就是说，复制本身把染色质注释稀释了约一半。<strong>如果没有后续的恢复步骤，一个细胞类型的标记在每一轮分裂后都会淡一半，几次分裂之后就不复存在。</strong> 表观遗传状态之所以能稳定，靠的不是”标记不被稀释”，而是”被稀释的标记能被重新补齐”。</p>
+</section>
+<section id="sec-9-4-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-4-2">读—写—读循环</h3>
+<p>补齐这一步由一类特殊的酶完成：<strong>有些组蛋白修饰酶兼具 writer 与 reader 的能力</strong>，既能识别某种修饰，又可以在邻近没有修饰的核小体上写入这种修饰。因此它们可以结合来自亲链的有修饰组蛋白，在新合成的组蛋白上写入修饰，在染色质复制过程中维持组蛋白表观遗传修饰的状态。</p>
+<p>两个最清楚的例子都在第八章 <a href="ch08_gene_regulation.html#sec-8-5-3" class="quarto-xref"><span>区室、常染色质与两种沉默</span></a> 出现过。PRC2 的 EED 亚基用 chromo 结构域读取 H3K27me3，读取之后别构激活 EZH2 的催化活性，于是在相邻核小体上再写一层 H3K27me3。SUV39H1 同样用 chromo 结构域读取 H3K9me3，并催化 H3K9me3 的写入。<strong>标记既是自己的模板，又是自己的产物</strong>——这就是”读—写—读”循环。</p>
+<p>这个循环解释了三件事。</p>
+<p>其一，为什么沉默是稳定的。抑制型标记以自身为模板持续再生，只要起始的一小片标记还在，整片区域就能被重新填满。</p>
+<p>其二，为什么细胞类型特异的标记能跨分裂维持。复制稀释一半，剩下的那一半有修饰的亲代组蛋白正好当模板，让 writer 把新组蛋白补齐。</p>
+<p>其三，也是最容易被忽略的：为什么”稳定”不等于”永久”。writer 与 eraser 始终在竞争同一个位点，标记的稳态水平由两者的相对活性决定，而不是由某一次写入事件决定。只要改变 eraser 或 writer 的活性，或者用先锋因子在局部强行打开，稳态就会移动。<strong>稳定性是一个持续反应的结果，不是一个静态的结构。</strong></p>
+</section>
+<section id="sec-9-4-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-4-3">维持的保真度</h3>
+<p>把上面的机制推到底，会碰到一个定量的追问：复制稀释一半、writer 再补一半，这个过程每次都会引入误差，误差逐代累积，为什么细胞类型不会在几十代之后漂变成一片中间态？</p>
+<p>答案有三层。</p>
+<p><strong>第一层是标记的冗余。</strong> 一个核小体上有多个可修饰位点，一个基因座上又有多个核小体。单个标记的随机丢失不会造成状态翻转，只有当一片区域的标记密度降到阈值以下时，状态才会改变。这把”逐个位点的随机误差”平均成了”区域水平的稳健信号”。</p>
+<p><strong>第二层是转录因子与标记的双向反馈。</strong> 标记并非孤立维持：细胞类型特异的转录因子仍然结合在 DNA 上，它们招募 writer 继续写入标记（下一节会讲这条路径）。因此”标记维持”与”转录因子维持”是互相支撑的两条腿，任何一条单独存在都不够。</p>
+<p><strong>第三层是”边界”的存在。</strong> 异染色质与常染色质之间有屏障蛋白、物理隔离与主动拮抗机制防止沉默扩散。这些边界不是一堵墙，而是持续的对抗；它保证沉默只留在该沉默的地方。</p>
+<p>这三条合起来给出一个判断：<strong>表观遗传维持是”有偏的随机过程被反馈校正”的结果</strong>，它足够稳定以维持细胞类型，又足够可塑以允许重编程。第八章讲的核移植重编程不完全——克隆动物普遍存在发育异常、胎盘缺陷与早衰——正说明这层状态虽然能维持，但要完全复位并不容易：序列容易复制，状态难复制。</p>
+</section>
+</section>
+<section id="sec-9-5" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-5">染色质重塑</h2>
+<section id="sec-9-5-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-5-1">先锋因子与重塑复合物</h3>
+<p>维持回答了”怎么留住”，重塑回答”怎么改掉”。这两件事用的是同一套机器。</p>
+<p><strong>先锋转录因子</strong>（pioneer transcription factor）能在核小体占据的位点上结合，把染色质带到预备态，第八章 <a href="ch08_gene_regulation.html#sec-8-6-2" class="quarto-xref"><span>先锋因子：先打楔子</span></a> 已经讲过它们”先打楔子”的作用。在本章的语境下要补上一步：先锋因子招募染色质重塑复合物改变局部染色质状态。</p>
+<p><strong>染色质重塑复合物</strong>（chromatin remodeler）通过水解 ATP 改变核小体结构，调控染色质的可及性。此外，它们还能与多种其他转录调控因子发生生化相互作用，在生物体发育过程中适时、适地地促进或抑制基因表达程序的激活，从而发挥关键作用。</p>
+<p>重塑复合物被带到特定的染色质区域，主要有两条路径。</p>
+<p>其一，先锋转录因子直接招募重塑复合物，把核小体挪开或挤走，局部染色质打开。</p>
+<p>其二，重塑复合物本身被特定的组蛋白修饰富集——它带着 reader 结构域，被已有的修饰标记招到某一片染色质上——其常规的重塑活性使局部核小体变得不稳定，使得其他转录因子有机会结合。</p>
+<p>第二条路径很值得注意，因为它把”标记”与”重塑”连成了一条闭合的链：<strong>修饰招募重塑复合物，重塑复合物打开核小体，打开的核小体让转录因子结合，转录因子又招募 writer 写新的修饰。</strong> 维持与重塑因此不是两套独立的机器，而是同一套反馈回路的两个方向。</p>
+</section>
+<section id="sec-9-5-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-5-2">开放染色质对修饰酶的招募</h3>
+<p>从”转录因子结合”到”修饰被写入”，中间这一步是重塑的另一半。</p>
+<p>在已激活基因的启动子处，转录因子与开放的染色质共同促进组蛋白修饰酶的招募。具体地说，开放的染色质加上特定的转录因子组合，会促进 p300/CBP（即 KAT3A/KAT3B）被招募到这些位点并沉积 H3K27ac，同时促进 SETD1A/B 被招募并沉积 H3K4me3。</p>
+<p>这里有一个容易混淆的地方：<strong>转录因子招募 writer 的特异性来自蛋白—蛋白相互作用，而不是来自 DNA 序列。</strong> 同一个转录因子在不同细胞里可能招募不同的共激活因子；同一个 writer 也在不同细胞里被不同的因子招来。这正是”组合逻辑”（第八章 <a href="ch08_gene_regulation.html#sec-8-9-1" class="quarto-xref"><span>同一套零件的不同组合</span></a>）在表观遗传层面的延伸——细胞身份不是某个标记决定的，而是”哪些因子、哪些 writer、哪些 reader”在同一个位点上同时出现的组合决定的。</p>
+<p>由此也能推出一个关于”重塑”的说法要小心的地方。上面这两条路径——先锋因子招募重塑复合物、修饰富集重塑复合物——说的是重塑的<strong>触发方式</strong>，而不是重塑的<strong>后果</strong>。重塑让核小体不稳定之后，位点上发生什么取决于随后到来的是激活因子还是抑制因子、招来的是乙酰转移酶还是去乙酰化酶。所以”染色质打开”本身不等于”基因打开”，这一点在第八章 <a href="ch08_gene_regulation.html#sec-8-6-1" class="quarto-xref"><span>打开一段染色质要两步</span></a> 已经强调过：打开与激活是两件事。</p>
+</section>
+<section id="sec-9-5-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-5-3">维持与重塑的共用机制</h3>
+<p>把第四、五两节放在一起，可以得到本章第一条有分量的结论。</p>
+<p>维持靠的是”有修饰的亲代组蛋白当模板，writer 在新组蛋白上补写”。重塑靠的是”转录因子与重塑复合物改变局部核小体状态，开放染色质再招募 writer”。两者共享三样东西：writer、reader、以及以修饰为信号的招募关系。</p>
+<p>于是”稳定”与”可逆”这对矛盾在分子层面并不对立。它们是同一个反馈回路在不同参数下的两种表现：反馈强、边界清晰时，标记稳态保持在原位，细胞类型稳定；反馈被先锋因子或 eraser 打破时，稳态移动到新的位置，细胞改换身份。第八章说调控必须”既能自我维持、又能被外部信号推翻”，本章给出的答案是：自我维持靠的是读—写—读循环，被推翻靠的是先锋因子与 eraser 打断这个循环。</p>
+<p>这也解释了为什么表观遗传状态比序列更难复位。序列的复制是模板驱动的、几乎无误差的；状态的复制是”稀释—补齐”的反馈过程，误差可以累积，也可以被校正。核移植后卵胞质对植入核染色质状态的改写不彻底，正是因为它要在短时间内用卵里的因子把成体细胞的几十年积累的标记全部重写一遍——这件事在正常的发育中需要好几代细胞逐步完成。</p>
+</section>
+</section>
+<section id="sec-9-6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-6">DNA 甲基化</h2>
+<section id="sec-9-6-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-1">为什么是 CpG</h3>
+<p>组蛋白修饰写在蛋白质上，DNA 甲基化写在 DNA 本身。两者在”能写、能读、能擦、能维持”这四件事上结构相同，差别在于载体的稳定性：组蛋白会被替换，DNA 不会。</p>
+<p>具有调控作用的 DNA 甲基化多在 CpG 位点发生。原因很直接：CpG 的反向互补序列也是 CpG，因此可以发生<strong>对称的双链甲基化</strong>。这一点是后面”维持”机制的前提。如果甲基化只发生在一条链上，复制之后新链上就没有模板可以参照，标记会在每次分裂中丢失一半；对称的双链甲基化使每条亲链都带着一份完整的信息，复制后两条子链各自处于”半甲基化”状态，正好能被维持酶识别。</p>
+<p>哺乳动物基因组里 CpG 的分布极不均匀：大部分 CpG 被甲基化，而启动子区域存在一段富含 CpG 的未甲基化片段，称为 <strong>CpG 岛</strong>（CpG island，CGI）。这个分布特征本身有重要的功能含义，下一节会展开。</p>
+</section>
+<section id="sec-9-6-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-2">DNA 甲基转移酶的种类与分工</h3>
+<p>催化胞嘧啶甲基化的酶是 DNA 甲基转移酶（DNA methyltransferase，DNMT），甲基供体是 S-腺苷甲硫氨酸（S-adenosylmethionine，SAM）。哺乳动物有四个成员，分工非常清楚。</p>
+<p><strong>DNMT1</strong> 有催化活性。它的任务是在 DNA 复制之后，识别单甲基化的 CpG 位点，把新合成链上的甲基化补全，因此主要起维持作用。它是四个成员里表达最广、拷贝最保守的一个，结构域从 N 端到 C 端依次包括 DMAP1 结合域、RFTS、CXXC、BAH 与催化结构域，其活性受泛素化与磷酸化调控。</p>
+<p><strong>DNMT2</strong> 有 DNA 甲基转移酶结构域，但没有 DNA 催化活性，主要负责 tRNA 甲基化。这是一个容易引起误会的成员：名字叫甲基转移酶，实际上在 DNA 甲基化里几乎不做事。它的分布也印证了这一点——后面会看到，它是物种分布最广的一个成员，果蝇与家蚕都有 DNMT2，却没有 5-甲基胞嘧啶。</p>
+<p><strong>DNMT3A 与 DNMT3B</strong> 有催化活性，负责<strong>从头</strong>（de novo）DNA 甲基化：在生殖细胞以及植入前胚胎全基因组去甲基化之后，重新建立甲基化图谱。两者的结构域组成与 DNMT1 不同，从 N 端到 C 端为 PWWP、ADD 与催化结构域。这两个结构域不是装饰，它们正是”如何决定写在哪里”的分子基础，下一节会看到 PWWP 与 ADD 各自识别一种组蛋白修饰。</p>
+<p><strong>DNMT3L</strong> 没有 DNA 甲基转移酶活性，但与 DNMT3 形成复合物，起调节作用。它的作用方式值得记住：DNMT3A/3B 与 DNMT3L 会形成二聚体再二聚化成四聚体，DNMT3L 不催化，但会稳定并激活这个复合物。</p>
+</section>
+<section id="sec-9-6-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-3">甲基化对基因表达的影响</h3>
+<p>DNA 甲基化对基因表达的影响分三层。</p>
+<p><strong>第一层，阻断从头甲基化：H3K4me3 与 DNA 甲基化互相排斥。</strong> 大多数哺乳动物持家基因的启动子是富含 CpG 的区域（CpG 岛，CGI）。CFP1 结合 CGI，并招募 SET1 复合物在启动子区域催化 H3K4 甲基化。H3K4me3 随后通过 DNMT3 蛋白的 <strong>ADD 结构域</strong>抑制其 DNA 甲基转移酶活性，从而阻断从头 DNA 甲基化。这就是为什么 H3K4me3 与 DNA 甲基化在基因组上呈相互排斥的分布：CGI 启动子靠”先写 H3K4me3、把 DNMT3 挡在门外”保持未甲基化状态。</p>
+<p><strong>第二层，引导基因体甲基化：H3K36me3 把 DNMT3 带到基因体。</strong> 在转录延伸过程中，RNAPII 的 C 末端结构域（CTD）发生磷酸化，招募组蛋白甲基转移酶 SETD2 到基因体区域，催化 H3K36 的三甲基化。随后 H3K36me3 被 DNMT3 蛋白中的 <strong>PWWP 结构域</strong>特异性识别，从而引导这些从头 DNA 甲基转移酶定位于基因体，促进高效、精准的从头 DNA 甲基化。</p>
+<p>这条路径有一个很有教育意义的结构：<strong>H3K36me3 是转录的后果（上一节已经确认），而它又是基因体 DNA 甲基化的原因。</strong> 转录因此直接”写出”了自己的甲基化注释——这解释了为什么活跃基因的基因体往往高甲基化，而启动子低甲基化。同一个组蛋白标记在两条通路上都是枢纽。</p>
+<p><strong>第三层，启动子与增强子甲基化直接抑制表达。</strong> 如果增强子、启动子附近的 DNA 发生甲基化，会减弱很多转录因子对 DNA 的结合能力，从而抑制基因表达。机制并不神秘：5-甲基胞嘧啶的甲基伸进 DNA 大沟，改变了碱基对在沟内呈现的化学图案，而第八章 <a href="ch08_gene_regulation.html#sec-8-3-1" class="quarto-xref"><span>蛋白怎样读出一段序列</span></a> 已经说明识别螺旋几乎都插在大沟里读图案。图案一变，结合就弱了。</p>
+<p><strong>一个重要的例外必须单独指出。</strong> 很多发育相关基因暂时失活的 CGI 启动子并不是通过 DNA 甲基化抑制的，而是通过 PRC2 介导的、可塑性较高的 H3K27 甲基化来抑制。这一点非常关键：DNA 甲基化一旦写上就很难擦除（在哺乳动物体细胞中只有被动稀释与 TET 酶介导的主动氧化两条路），适合长期、终末的沉默；H3K27me3 有 eraser（UTX、JMJD3），可以随时撤掉，适合发育过程中”暂时关闭、稍后再打开”的基因。<strong>细胞在这两套抑制机制之间的分工，正好对应”难复位”与”可复位”两种需求。</strong></p>
+</section>
+<section id="sec-9-6-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-4">甲基化的靶向机制</h3>
+<p>从上一节已经能看到，DNMT3 靠 ADD 与 PWWP 两个结构域”读”组蛋白修饰来决定位置。但有一大类靶点——转座元件——不是靠组蛋白修饰找的，而是靠专门的识别蛋白。这类靶向主要有三种情形，它们共同回答了一个问题：<strong>在基因组里，甲基化为什么不会随机撒得到处都是？</strong></p>
+<p><strong>第一类，KRAB-ZFP 通路。</strong> KRAB 型锌指蛋白（KRAB-containing zinc finger protein，KRAB-ZFP）识别转座元件——LTR、LINE1、SVA（SINE-VNTR-Alu）——并招募 H3K9 甲基转移酶促进异染色质形成；DNA 甲基化加强抑制作用，并在整个生命周期中持续抑制。具体的分子链条是：KRAB-ZFP 结合靶序列后招募 TRIM28（又称 KAP1），TRIM28 招募 SETDB1 沉积 H3K9me3，再由 SETDB1 与 TRIM28 共同招募 DNMT3A/B 完成从头甲基化；此外 HUSH 复合物（TRIM28 与 MORC2A）也识别 LTR 与 LINE1 并沉默它们。</p>
+<p><strong>第二类，雄性生殖系中的 piRNA 通路。</strong> MIWI2 结合转座元件的转录本并招募 DNMT3，对转座元件进行从头 DNA 甲基化。具体的复合物是 MIWI2/SPOCD1/TEX15 与 DNMT3A/DNMT3L 形成的四聚体，靶向 LINE1。这条通路是”RNA 引导的 DNA 甲基化”在哺乳动物中的形式，与植物中的 RNA 依赖性 DNA 甲基化（RdDM）在逻辑上同源。</p>
+<p><strong>第三类，着丝粒。</strong> 着丝粒蛋白通过与 DNMT3 的 N 端互作招募其至着丝粒，对附近的重复序列进行 DNA 甲基化。具体的链条是：SUV39H1/SUV39H2 先在着丝粒周围沉积 H3K9me3，H3K9me3 所在的 CENP-A 核小体与 CENP-B、CENPNAC 一起构成动粒的组装平台，随后 3B/3A 四聚体经 N 端相互作用被招募，对附近的重复序列进行从头 DNA 甲基化。</p>
+<p>三条通路放在一起，能看出一个共同结构：<strong>DNMT3 本身没有序列特异性，它的靶向完全依赖与之相互作用的蛋白。</strong> 换句话说，“甲基化图谱”不是甲基转移酶自己画出来的，而是由转录因子、锌指蛋白、小 RNA 与染色质蛋白共同指定的。这与第八章讲增强子时的结论完全平行——特异性的来源是组合，而不是某个零件。</p>
+</section>
+<section id="sec-9-6-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-5">半甲基化与维持甲基化</h3>
+<p>甲基化图谱写好之后，维持靠的是半保留复制留下的一条线索。</p>
+<p>DNA 半保留复制之后，新合成的链不带甲基化。DNMT1 识别这种<strong>单链甲基化的 CpG 位点</strong>（hemimethylated CpG），把另一边也甲基化。完整的机制还包括一个专职的识别蛋白：UHRF1 用 SRA 结构域识别半甲基化 CpG，随后泛素化组蛋白 H3 的 K14 与 K18，DNMT1 借此被招募到复制叉处完成补甲基化。</p>
+<p>这个机制解释了 CpG 对称性的意义，也解释了一个更一般的问题：<strong>为什么 DNA 甲基化在体细胞里几乎不需要从头合成？</strong> 因为每次复制留下的半甲基化位点就是现成的模板，DNMT1 只需”照抄另一半”。DNMT3 的从头活性在体细胞里相对低调，它主要在配子发生与胚胎植入前后的两轮重编程中登场。</p>
+<p>顺带说明甲基化如何被擦除。哺乳动物有两条路：一是<strong>被动稀释</strong>，即复制时 DNMT1 缺席或不活跃，半甲基化位点逐代丢失；二是<strong>主动去甲基化</strong>，由 TET 家族双加氧酶把 5-甲基胞嘧啶依次氧化为 5-羟甲基胞嘧啶、5-甲酰胞嘧啶与 5-羧基胞嘧啶，再经碱基切除修复或复制稀释换回未修饰的胞嘧啶。这两条路的存在是下一节印记”必须被保护”的前提——正因为全基因组都在去甲基化，印记控制区才需要专门的保护机制。</p>
+</section>
+<section id="sec-9-6-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-6-6">甲基化系统的物种分布</h3>
+<p>把各物种的 DNMT 家族分布列成一张表（Lyko 综述），它回答的是”DNA 甲基化有多普遍”这个看似平淡的问题。</p>
+<p>人（Homo sapiens）有 DNMT1、DNMT2、DNMT3（3A、3B、3L）；小鼠（Mus musculus）相同；鸡（Gallus gallus）有 DNMT1、DNMT2 与 DNMT3（3A、3B），缺少 3L；水蚤（Daphnia pulex）有 1、2、3；蜜蜂（Apis mellifera）有两个 DNMT1 旁系同源物（1A、1B）、DNMT2 与 DNMT3；家蚕（Bombyx mori）有 DNMT1 与 DNMT2，DNMT3 丢失；黑腹果蝇（Drosophila melanogaster）DNMT1 与 DNMT3 都丢失，只剩 DNMT2；秀丽隐杆线虫（Caenorhabditis elegans）三个都丢失。</p>
+<p>这张表能读出三层信息。</p>
+<p><strong>第一，DNMT2 与 DNA 甲基化不是一回事。</strong> 它在所有列出的物种里几乎都存在，包括几乎没有 5-甲基胞嘧啶的果蝇和线虫。原因前面说过：DNMT2 的真实底物是 tRNA。<strong>这张表如果只按”有几个 DNMT”来读，会得出完全错误的结论。</strong></p>
+<p><strong>第二，DNA 甲基化不是表观遗传的必要条件。</strong> 果蝇与线虫体内 5-甲基胞嘧啶含量极低或检测不到，但它们有完整的组蛋白修饰体系、有小 RNA 沉默通路、有细胞类型特异的染色质状态。<strong>“表观遗传”这个范畴比”DNA 甲基化”宽得多</strong>，把两者等同起来是最常见的错误之一。</p>
+<p><strong>第三，DNMT3L 的分布与胎盘哺乳动物相关。</strong> 人与小鼠有 3L，鸡没有。DNMT3L 的功能是配合 DNMT3A 在生殖系建立印记，缺少它就意味着这套机制在鸟类中不存在。这与下一节的主题直接相连——印记的分子基础在演化上是分批出现的。</p>
+</section>
+</section>
+<section id="sec-9-7" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-7">基因组印记</h2>
+<section id="sec-9-7-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-1">印记的遗传学证据</h3>
+<p>到这里为止，讨论的都是”同一个细胞里，两条同源染色体怎么被区别对待”。基因组印记（genomic imprinting）问的是一个更怪的问题：<strong>两条序列几乎相同的染色体，只因为一个来自父亲、一个来自母亲，表达却不同。</strong></p>
+<p>在讲机制之前，先看两个罕见病的家系，它们会让人自己撞上这个概念。</p>
+<p><strong>家系甲</strong>：女性患者或携带者的后代有一半几率患病，男性患者或携带者的后代都正常。</p>
+<p><strong>家系乙</strong>：男性患者或携带者的后代有一半几率患病，女性患者或携带者的后代都正常。</p>
+<p>两个家系的表现都像”隔代遗传”，很容易被误判为隐性遗传。但隐性的逻辑在这里对不上：隐性性状要求两条等位基因都带致病突变，而这两个家系里携带者明明只有一条。而且隐性病在男女患者后代上的表现应当对称，这里却完全不对称——患者是男是女，决定了后代会不会患病。</p>
+<p>正确的解释需要引入一个新假设：某个基因只有一个亲本来源的等位基因表达，另一个亲本来源的等位基因被沉默。</p>
+<p>对家系甲，假设父本来源的等位基因被沉默（父本印记）。那么只有母本传来的等位基因表达。一个杂合女性携带者（A*/A）的一半卵子带 A*，子代中来自母亲的 A* 会表达，于是有一半几率患病；一个杂合男性携带者的一半精子带 A*，但子代中来自父亲的 A* 不表达，于是后代都正常——虽然其中一半仍然是携带者。</p>
+<p>对家系乙，假设母本来源的等位基因被沉默（母本印记）。推理对称：男性携带者的后代一半患病，女性携带者的后代都正常。</p>
+<p><strong>术语在这里必须说清楚，因为它极易混淆。</strong> 一种常见的记法是把印记（imprinting）理解为沉默（silence）：母本印记基因就是母本等位基因沉默而父本等位基因表达的印记基因；父本印记基因就是父本等位基因沉默而母本等位基因表达的印记基因。文献中这两种用法都有，读到”paternal imprinting”时必须回到上下文确认它指的是”父本来源的等位基因被沉默”还是”印记由父本配子建立”。</p>
+<p>两个家系一旦这样解释，就不再需要”隔代遗传”这个含糊的说法。<strong>隔代不是因为基因没表达，而是因为基因在每一代都表达了，只是表达的是不同亲本来源的那一份。</strong></p>
+</section>
+<section id="sec-9-7-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-2">原核移植实验</h3>
+<p>印记的实验起点来自小鼠的原核移植（pronuclear transfer）。</p>
+<p>研究人员在对刚受精的卵细胞进行原核移植时发现，移植两个母本原核或两个父本原核的受精卵都存在胚胎发育缺陷，而这种缺陷是由染色体的特定区域来自同一个亲本导致的。</p>
+<p>这个结果的含义非常直接。一份来自父亲、一份来自母亲的染色体组，在序列信息上是完备的——两份加起来并不缺什么基因。但胚胎发育需要的不只是”有没有这个基因”，还需要”这个基因从哪一份拷贝上被读”。当两条染色体都来自同一亲本时，某些区域的两份拷贝都沉默，另一些区域的两份拷贝都表达，胚胎因此失败。<strong>这个实验第一次证明，染色体组携带的信息多于 DNA 序列本身——它还带着”从哪来”的标记。</strong></p>
+<p>值得注意的是，这个结论的证明力与第五章那些实验同属一类：它不是直接看到标记，而是通过”人为改变亲本来源”观察到发育失败，从而推断标记存在。</p>
+</section>
+<section id="sec-9-7-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-3">印记的发现</h3>
+<p>印记基因的发现走的是一条典型的遗传学路径：从一个奇怪的突变出发，定位到一个基因，再反推出机制。</p>
+<p>1974 年，Johnson 发现小鼠 17 号染色体上的一段缺失，奇怪的是仅当母本将该缺失突变传给子代时，子代的存活能力才会受到影响。缺失本身在两条染色体上造成的序列损失是一样的，但只有母本传递的那一份才影响表型。</p>
+<p>1991 年，Barlow 等人根据这一缺失突变，通过多种遗传定位方法，发现了第一个印记基因 <strong>Igf2r</strong>；同年在 7 号染色体上发现了另外两个印记基因 <strong>Igf2</strong> 与 <strong>H19</strong>。这三个基因后来成为印记分子机制的两个经典模型：Igf2r 簇对应非编码 RNA 模型，Igf2/H19 簇对应绝缘子模型。</p>
+<p>目前已发现两百多个印记基因，多数印记基因是母本印记基因。</p>
+</section>
+<section id="sec-9-7-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-4">印记控制区与差异甲基化区</h3>
+<p>“从哪来”的标记，化学本质是什么？</p>
+<p>答案是 DNA 甲基化，而且只写在一类特定的区域上。<strong>印记控制区</strong>（imprinting control region，ICR；又称印记中心，imprinting centre，IC）是一类富含 CpG 岛的顺式调控元件，其 DNA 甲基化状态因亲本来源不同而存在差异，并通过这种表观遗传标记调控邻近印记基因的亲本特异性表达。</p>
+<p>ICR 区域在两个亲本等位基因上的甲基化模式不同，这样的差异甲基化区域称为<strong>差异甲基化区</strong>（differentially methylated region，DMR）。数量上的不对称很说明问题：已知的父本甲基化的 ICR 有三个，都在基因间区；而母本有甲基化印记的 ICR 有二十多个，都在启动子区域。这与”多数印记基因是母本印记基因”直接对应——母本 ICR 甲基化 → 母本等位基因被沉默 → 母本印记。</p>
+<p>这里要把”母本甲基化”与”母本印记”的关系说清楚，因为它是本节最容易搞错的一处：<strong>母本甲基化的 ICR 位于启动子，甲基化直接抑制该等位基因的转录，因此母本等位基因沉默，这正是母本印记。父本甲基化的 ICR 位于基因间区，它不直接抑制转录，而是通过绝缘子模型间接决定表达。</strong> 同一个化学标记，在两类 ICR 上的作用机制完全不同。</p>
+</section>
+<section id="sec-9-7-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-5">绝缘子模型与非编码 RNA 模型</h3>
+<p><strong>绝缘子（insulator）模型。</strong> 以 Igf2/H19 簇为例。ICR 位于 Igf2 与 H19 之间，内含 CTCF 结合位点；下游还有一组增强子。</p>
+<p>父本等位基因上，ICR 被甲基化，CTCF 无法结合，绝缘子失效，顺式调控元件（增强子）与印记基因 Igf2 位于同一个拓扑相关结构域（TAD）内，于是增强子激活 <strong>Igf2</strong> 的表达，H19 被沉默。</p>
+<p>母本等位基因上，ICR 未甲基化，CTCF 结合形成绝缘子，把增强子与 Igf2 隔开，增强子只能激活 <strong>H19</strong>，Igf2 被沉默。</p>
+<p>这个模型的漂亮之处在于它把第八章 <a href="ch08_gene_regulation.html#sec-8-6-4" class="quarto-xref"><span>距离无关的边界</span></a> 讲过的”距离无关有前提”直接用上了：增强子与启动子的接触受 TAD 约束，CTCF 绝缘子就是这条边界的分子基础。<strong>印记不是一种全新的调控方式，而是把已有的顺式调控机制（增强子、绝缘子、TAD）接到了一个亲本来源的开关上。</strong></p>
+<p><strong>非编码 RNA（ncRNA）模型。</strong> 另一类印记基因簇的机制由长非编码 RNA 承担。</p>
+<p>印记基因附近存在 lncRNA 基因。lncRNA 启动子的甲基化可以抑制 lncRNA 表达，从而激活印记基因；反之，lncRNA 的表达会招募组蛋白修饰酶，沉默印记基因。</p>
+<p>以 Igf2r 簇为例：父本等位基因上，Airn（lncRNA）启动子未甲基化，Airn 转录并沿顺式方向覆盖邻近基因，招募抑制性组蛋白修饰，沉默包括 Igf2r 在内的多个基因；母本等位基因上，Airn 启动子被甲基化，Airn 不转录，Igf2r 正常表达。Kcnq1 簇中的 Kcnq1ot1 是同一逻辑的另一个例子。</p>
+<p>两个模型并排，可以看出一个共同点：<strong>印记的实现都依赖”ICR 甲基化的有无”这一个二值开关</strong>，只是开关下游接的效应器不同——一个是 CTCF 绝缘子，一个是 lncRNA 转录。这也解释了为什么印记控制区一旦被破坏，后果往往涉及整簇基因而不只是一个基因。</p>
+</section>
+<section id="sec-9-7-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-6">印记基因的成簇</h3>
+<p>印记基因倾向于成簇（cluster）存在，由共同的 ICR 区域调控。</p>
+<p>以小鼠的 Snrpn 簇为例：父本等位基因上，Peg12、Mkrn3、Magel2、Ndn 与 Snurf/Snrpn 表达，U-exons 区域的 ICR 甲基化，Ube3a-ats 这一长非编码 RNA 沿顺式方向延伸；母本等位基因上，这几个蛋白编码基因被抑制，ICR 未甲基化，Ube3a 与 Atp10a 表达。同一段 DNA 上有两套完全不同的表达配置，由一个 ICR 的甲基化状态决定。</p>
+<p>Igf2-H19 簇的结构更简洁：母本等位基因上，CTCF 结合未甲基化的 ICR，H19 表达，Ins2 与 Igf2 被抑制；父本等位基因上，ICR 甲基化，Ins2 与 Igf2 表达，H19 被抑制，下游增强子与 Igf2 处于同一 TAD。</p>
+<p><strong>成簇的意义在于它把”亲本来源”这个信息用最经济的方式传下去</strong>：一个 ICR 的甲基化状态控制一整段染色体区域，避免为每个印记基因单独建立标记。代价是遗传操作上一个位点的破坏会连带影响整簇基因——这正是下一节要讲的疾病机制的来源。</p>
+</section>
+<section id="sec-9-7-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-7">印记的建立、维持与重置</h3>
+<p>印记标记的生命周期分三段，每一段都要解决一个不同的难题。</p>
+<p><strong>第一段，建立。</strong> 种系细胞形成配子时会擦除原有亲本的标记，添加性别特异的标记。也就是说，卵子里写的是”母本印记”，精子里写的是”父本印记”，与这个配子的来源亲本无关——上一代的印记必须先被抹掉，否则印记会在世代间累积出错误。这一步由 DNMT3A 与 DNMT3L 完成，它们在原始生殖细胞之后的配子发生过程中重新建立甲基化。</p>
+<p><strong>第二段，维持。</strong> 受精后合子会发生全基因组范围的去甲基化——这是哺乳动物早期胚胎重编程的核心事件，绝大多数甲基化在此被擦除。但 ICR 不受影响，因为 ICR 含有 ZFP57 的结合位点，可以招募 ZFP57 以及 KAP1（即 TRIM28）复合物，维持 ICR 区域的甲基化状态。</p>
+<p>这一步是印记与普通 DNA 甲基化最关键的区别。<strong>普通甲基化在胚胎重编程中被抹掉，印记甲基化被专门保护下来。</strong> 具体的分子链条是：ZFP57 识别 ICR 上特定甲基化序列，招募 KAP1/TRIM28，后者进一步招募 SETDB1 沉积 H3K9me3，并经 DNMT1 维持 ICR 的甲基化。也就是说，印记的维持借用了异染色质的”读—写—读”机器，把它锁定在一个需要保护的区域上。</p>
+<p><strong>第三段，重置。</strong> 在下一代个体自己的生殖细胞里，印记再次被擦除并按这一代的性别重新建立。这三段首尾相接，构成一个必须每一代都重跑一遍的循环。<strong>印记因此不是”遗传”来的，而是每一代都重新”写”出来的</strong>——它传给子代的不是标记本身，而是”在配子里按性别写标记”这个规则。</p>
+</section>
+<section id="sec-9-7-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-8">印记异常与遗传病</h3>
+<p>印记使经典遗传分析的一个基本假设失效：<strong>杂合子的表型不再由基因型单独决定，还取决于突变来自哪一方。</strong></p>
+<p>对于父本印记基因（父本等位基因不表达），来源于父本的等位基因即使发生突变也不影响表型，因为它是沉默的；但来源于母本的、正在表达的那一份拷贝发生突变则会影响个体的表型。母本印记基因反之。</p>
+<p>这带来两个直接的临床后果。其一，<strong>同一个突变在不同的传递方向上外显率完全不同</strong>——这解释了家系甲乙的不对称。其二，<strong>某些染色体区域的单亲二倍体</strong>（uniparental disomy，两条同源染色体都来自同一亲本）会造成与缺失或突变无关的疾病：序列完全正常，只是两份拷贝都来自同一亲本，于是该沉默的都沉默、该表达的都表达。</p>
+<p>两个最经典的例子都发生在人类 15 号染色体长臂的 15q11-q13 区域。</p>
+<p><strong>Prader–Willi 综合征</strong>（Prader–Willi syndrome，PWS）的表现是发育迟缓、肌张力低下，以及随年龄增长出现的强烈食欲导致的高度肥胖。原因是父本来源的 15q11-q13 缺失：这一区域里父本表达的多个基因（SNRPN、NDN、MAGEL2 等）失去拷贝，母本拷贝本就沉默，于是没有表达。</p>
+<p><strong>Angelman 综合征</strong>（Angelman syndrome，AS）的表现是发育迟缓与智力障碍、典型的笑容与愉悦表情、运动协调障碍、抽搐与睡眠障碍。原因是母本来源的 <strong>UBE3A</strong> 失活：UBE3A 在脑内主要从母本等位基因表达，母本拷贝缺失或失活即导致疾病。</p>
+<p>同一个染色体区域，父本缺失导致 PWS，母本缺失导致 AS——<strong>两份完全不同的疾病，由”哪一份被破坏”决定。</strong> 这是印记最直观的临床证据。</p>
+</section>
+<section id="sec-9-7-9" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-7-9">印记的演化解释</h3>
+<p>一个只表达一份等位基因的机制看起来是纯粹的浪费：另一份拷贝白白沉默，还必须付出重编程与维持的代价。为什么会演化出来？</p>
+<p>主流解释是亲代—子代冲突理论（parent–offspring conflict），也称亲缘理论（kinship theory）。核心逻辑如下。由于哺乳动物子宫内发育，母体对后代投入巨大，导致亲代与子代在资源分配上产生冲突——子代倾向最大化自身获得的资源，而亲代需在生命周期内均衡投资。</p>
+<p>这种冲突延伸到子代体内的父母基因组：母源基因组与母体及未来同胞共享，而父源基因组不与母体共享，且与未来同胞的亲缘关系不确定。因此，父母基因组在资源获取上存在分歧，印记作为这种基因组内部冲突的产物而进化，通常作用于影响亲代资源分配的基因，其中父源基因倾向于促进胎儿生长，母源基因则平衡资源供给。</p>
+<p>这个解释可以给出一个可检验的预测：印记基因应当集中在影响胎儿生长与母体资源分配通路上，而且父本表达的基因多促进生长、母本表达的基因多限制生长。Igf2 与 Igf2r 正是这一预测的原型：Igf2（父本表达）促进胎儿生长，Igf2r（母本表达）编码的受体负责清除 IGF2，限制生长。<strong>两个基因互为拮抗，却由同一个机制（印记）来协调。</strong></p>
+<p>需要补上两点分寸。第一，这个理论预测的是”印记在何处出现”，并不解释印记的分子机制——机制（DNA 甲基化、ICR、绝缘子、lncRNA）与”为什么需要印记”是两个层次的问题。第二，“冲突”指的是父源基因与母源基因之间的利益分歧，不是父亲与母亲之间的冲突。这个误读在通俗文本里极常见，也是 Haig 专门写文章澄清过的问题。</p>
+</section>
+</section>
+<section id="sec-9-8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-8">表观等位基因</h2>
+<section id="sec-9-8-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-8-1">柳穿鱼的 peloria 变异</h3>
+<p>印记的标记在每一代都被擦掉重写。有没有标记能真的”遗传”下去？植物给出了最干净的答案，因为植物的配子发生<strong>不擦除</strong> DNA 甲基化。</p>
+<p>柳穿鱼（<em>Linaria vulgaris</em>）的正常花序是两侧对称的。另一种形态叫 peloria（拉丁语中的”怪物”），是辐射对称的。peloria 变体与野生型的 DNA 序列完全一致，差异出在 <strong>Lcyc</strong> 基因启动子附近的一段转座元件（transposable element，TE）被 DNA 甲基化沉默，连带使 Lcyc 基因一并沉默。</p>
+<p>因为植物配子发生时 DNA 甲基化不会清除，这个启动子附近的 TE 一旦被甲基化就可以遗传上百代。Peloria 变体与野生型的 DNA 序列一致，两者的形态差异是表观修饰不同导致的，这一现象被称为<strong>表观等位基因</strong>（epiallele）：同一个基因座上，序列相同而修饰状态不同、因而表型不同的等位形式。</p>
+<p>这个例子把本章开头的第一个限定词变成了可操作的标准：<strong>序列完全一致的两份 DNA，表达却不同，而且这个差异能遗传。</strong> 顺便补一个植物学背景：植物的 DNA 甲基化不仅发生在 CpG，也发生在 CHG 与 CHH 上下文（H 为 A、T 或 C），因此比哺乳动物多一层复杂度；维持也分三条路，分别由 MET1（CG）、CMT3/SUVH（CHG）与 RNA 依赖性 DNA 甲基化通路（CHH）负责。柳穿鱼的 Lcyc 沉默涉及 TE 附近甲基化的改变，水稻例子里则直接出现了 MET1 与 CMT3 的下调。</p>
+</section>
+<section id="sec-9-8-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-8-2">水稻 ACT1 的耐冷表观变异</h3>
+<p>epiallele 能不能用来育种？2025 年的一项研究给出了一个近乎教科书式的回答。</p>
+<p>研究者以冷敏感水稻品种垦稻 8 号（KD8）为材料，在减数分裂期——水稻对低温最敏感的阶段——进行连续多代的冷胁迫处理，对照组在同样条件下常温培养。实验组逐代留种，得到 KD8-1C、KD8-2C、KD8-3C、KD8-4C 等一系列品系，对照得到 KD8-1N 至 KD8-4N。</p>
+<p>冷胁迫下，DNA 甲基转移酶 <strong>MET1b</strong> 与 <strong>CMT3</strong> 表达下调，使基因组上出现大量冷诱导的 DNA 甲基化变异。在 <strong>ACT1</strong>（acquired cold tolerance 1）基因的启动子区，低甲基化变异使 ACT1 的表达不再受冷胁迫的抑制，从而赋予耐冷性。研究者用 DNA 甲基化编辑技术验证了因果关系。</p>
+<p>这些表观遗传变异在连续多代冷处理中被逐代加强并固定：到第三代已经获得显著耐冷性，且该性状在停止冷处理后至少稳定传递五代。自然变异分析进一步显示，ACT1 启动子区的低甲基化与耐冷性及水稻的地理分布相关——也就是说，育种实验里诱导出的这种状态，在自然群体中本来就存在。</p>
+<p>这个结果的份量需要说清楚。它不是在证明”拉马克是对的”这么简单，而是在分子层面第一次给出了一个完整链条：<strong>环境诱导 → 甲基转移酶下调 → 特定基因座甲基化改变 → 表达改变 → 表型改变 → 稳定遗传并可被选择固定。</strong> 本章前面几节讲的每一步，在这一个实验里都能对上号。</p>
+<p>它同时给出了一个关于”速率”的观察：表观遗传变异的产生速率远高于 DNA 序列突变。这解释了为什么在环境剧变时，表观遗传变异可能提供第一波可遗传变异——细胞或个体不必等一个罕见的序列突变，先用甲基化状态的改变应对。</p>
+</section>
+<section id="sec-9-8-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-8-3">小鼠 agouti 位点</h3>
+<p>动物里最著名的 epiallele 是小鼠 <strong>agouti</strong> 位点。</p>
+<p>agouti 基因通过影响黄色色素的合成调控小鼠毛色。正常情况下，agouti 的表达在毛囊生长周期中有一段短暂开启，皮毛呈现中间黄、两头黑。如果 agouti 基因被沉默，皮毛为黑色；如果表达过高，则全都变成黄色。</p>
+<p><strong>A^VY 等位基因</strong>（agouti viable yellow）在 agouti 基因的上游发生了一次逆转座元件的插入。这个逆转座元件包含一个更高效的启动子，使 agouti 基因过高表达，导致皮毛全部变成金黄色，同时还会让 agouti 在大脑中异位表达，导致肥胖。</p>
+<p>如果这个逆转座元件的启动子被甲基化进入关闭状态，就不再影响 agouti 基因的表达，小鼠恢复正常毛色。</p>
+<p>于是出现了一个非常方便的情形：<strong>同一个基因型的小鼠，毛色从全黄到黄黑相间到全黑，形成一个连续谱。</strong> 因为甲基化发生在胚胎发育过程中且并不彻底，逆转座元件的启动子没有”关死”，小鼠的皮毛呈现出黄黑斑驳的杂色（mottled）。把同基因型的小鼠并排比较，甲基化程度越高的个体毛色越深。</p>
+<p>这个系统之所以重要，不在于它好看，而在于它把”表观状态的不稳定性”变成了肉眼可见的东西。<strong>状态可以维持，可以遗传，也可以在几代之内漂变——同一个位点上，修饰状态本身成了一个有变异的量。</strong></p>
+</section>
+</section>
+<section id="sec-9-9" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-9">代际遗传与跨代遗传</h2>
+<section id="sec-9-9-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-9-1">两个概念的界定</h3>
+<p>环境能不能通过表观遗传影响后代？这是本章最容易被夸大的一处，也是最需要严格定义的一处。这里必须区分两个概念。</p>
+<p><strong>代际遗传</strong>（intergenerational inheritance）：环境因素诱导的表型能传给下一代；即环境暴露的个体及其子代的表型都受到影响。</p>
+<p><strong>跨代遗传</strong>（transgenerational inheritance）：环境因素诱导的表型能传给遗传物质没有直接受到影响的后代。</p>
+<p>两个定义的分界不在”传了几代”，而在”受暴露的那一代里，配子是否也被暴露了”。要理解这个分界，必须把家系画清楚。</p>
+</section>
+<section id="sec-9-9-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-9-2">暴露世代的判定</h3>
+<p>设 F0 是受到环境暴露的个体。</p>
+<p><strong>如果暴露发生在雌性 F0 身上</strong>：F0 怀孕时，子宫里的 F1 胚胎直接受到暴露——它就是被暴露的个体。同时，F1 胚胎体内的原始生殖细胞，也就是将来形成 F2 的那批细胞，同样处在 F0 的子宫环境里，也被直接暴露。因此 F0、F1、F2 三代都算”直接受影响”。要证明跨代遗传，表型必须传到 <strong>F3</strong>。</p>
+<p><strong>如果暴露发生在雄性 F0 身上</strong>：F0 的体细胞被暴露，但 F0 交配时 F1 的细胞尚未形成——F1 由 F0 的精子受精而来，而精子在 F0 体内成熟时已经被暴露。所以 F0 与 F1 算”直接受影响”，F2 则是第一个遗传物质没有直接受到环境影响的世代。要证明跨代遗传，表型必须传到 <strong>F2</strong>。</p>
+<p>这个口径在人类研究中尤其严格，因为人类世代长、暴露史复杂。把”母亲孕期暴露、孩子出现表型”称为跨代遗传，是文献里最常见的错误——按上面的账，那只到 F1。</p>
+</section>
+<section id="sec-9-9-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-9-3">agouti 实验的判定</h3>
+<p>回到 agouti 小鼠。雌性小鼠怀胎期间饲喂富含甲基供体的食物（叶酸、胆碱、甜菜碱、维生素 B12），会使子代 F1 小鼠甚至 F2 后代中基因型为 A^VY 的个体表现出更暗的毛色。原因是甲基供体提高了逆转座元件启动子的甲基化水平，让”关闭状态”维持得更好。</p>
+<p>如果这真的是跨代遗传，实验组小鼠的毛色应该一代比一代更暗——因为每一代都在被”强化”并传给下一代。</p>
+<p>但是没有观察到这样的结果：虽然每一代实验组都比对照组毛色更暗，但没有逐代加深。这表明富甲基供体饮食使逆转座元件的关闭状态维持得更好，但并不能跨代遗传。</p>
+<p><strong>这个阴性结果比阳性结果更有教学价值。</strong> 它演示了一个清晰的判据：逐代加重 → 跨代遗传；逐代不加重（每代只是回到同一个水平）→ 每次都是”这批细胞被重新暴露”的结果，即代际遗传。研究者没有因为”实验组比对照组暗”就宣布跨代遗传，而是先问了一个可证伪的问题：如果跨代，会不会更暗？答案是不会。</p>
+<p>这一节要记住的不是”环境不能跨代影响后代”（这个结论下得太早），而是<strong>做这类判断时必须先数清楚 F0、F1、F2、F3 各自算不算直接暴露</strong>。</p>
+</section>
+</section>
+<section id="sec-9-10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-9-10">顺式与反式两种范式</h2>
+<section id="sec-9-10-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-10-1">顺式机制</h3>
+<p>把本章讲的机制按”信息放在哪里”归类，可以分成两种范式。</p>
+<p><strong>顺式调控机制</strong>的特征是信息就写在这条 DNA 所在的染色质上，因此只能影响这条 DNA 上的基因，并且随 DNA 复制一起传下去。</p>
+<p>DNA 甲基化是典型：DNMT 与 UHRF1 写入并维持甲基化 CpG，甲基化 CpG 被抑制因子识别，基因沉默。组蛋白修饰同理：writers、erasers 与 readers 共同决定修饰的稳态，修饰被 reader 读取后改变染色质。</p>
+<p>顺式机制的关键性质是<strong>它与序列绑定</strong>。这也是它的局限：它只能在”这个基因座上”起作用，无法影响同一条染色体上更远的基因，也无法影响另一条同源染色体。印记是顺式机制的一个特例——它把顺式作用的信息与”亲本来源”绑定。</p>
+</section>
+<section id="sec-9-10-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-10-2">反式机制</h3>
+<p><strong>反式调控机制</strong>的特征是信息由可扩散的分子携带，因此能影响细胞内多条染色体上的多个基因，也能随细胞质传给子细胞。</p>
+<p>反式机制有两个典型例子。</p>
+<p>其一是 <strong>piRNA 反馈环</strong>。piRNA 是 PIWI 蛋白结合的小 RNA，主要功能是压制转座元件。第八章 <a href="ch08_gene_regulation.html#sec-8-8-1" class="quarto-xref"><span>三类小 RNA</span></a> 已经介绍过它在转录后切割与转录沉默两方面的作用。在反式范式里要强调的是它的反馈结构：piRNA 引导 PIWI 蛋白到同源转座元件的转录本上，PIWI 招募抑制性复合物，抑制转座元件的表达，从而减少新的 piRNA 来源；同时已有的 piRNA 又继续指导沉默。<strong>信息以小 RNA 的形式在细胞里扩散，可以在多条染色体上同时生效。</strong> 雄性生殖系中 MIWI2 招募 DNMT3 对 LINE1 从头甲基化，正是这条反馈环接入顺式机制的接口。</p>
+<p>其二是<strong>朊病毒</strong>（prion）。朊病毒蛋白的错误折叠构象可以催化同一种蛋白的正常分子转变构象，因此构象本身成了可传递的信息。这类机制不需要 DNA，也不需要组蛋白，但它满足本章开头的三个限定词：不改变序列、稳定、可传递。</p>
+<p>两种范式的区别不是”哪种更先进”，而是<strong>各自适合什么任务</strong>。顺式机制适合精确的、位点特异的、需要长期维持的沉默；反式机制适合快速、可扩散、可跨染色体的调节。把两者组合起来，才解释得了一个细胞如何在几百个基因座上同时维持几百种不同的状态——顺式机制提供位点特异性，反式机制提供协调。</p>
+</section>
+<section id="sec-9-10-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-9-10-3">本章在全书主线中的位置</h3>
+<p>全书的主线是”什么是基因”与”基因如何决定表型”。第八章把”如何决定表型”推进到了调控层：同一套基因组，不同的读法。本章处理的是这套读法怎样在时间上延续。</p>
+<p>按层次重新排一遍：<strong>组蛋白修饰与 DNA 甲基化是写在染色质上的注释</strong>；<strong>读—写—读循环让注释在复制中被补齐</strong>；<strong>先锋因子与重塑复合物让注释可以被改写</strong>；<strong>印记让注释携带亲本来源并穿过配子</strong>；<strong>epiallele 让注释本身成为可遗传、可选择的变异</strong>。</p>
+<p>由此得到三条判断，它们是本章留给后面各章的接口。</p>
+<p>第一，<strong>“稳定”与”可逆”不是对立面，而是同一个反馈回路在不同参数下的两种表现</strong>。稳定性来自读—写—读循环，可逆性来自 eraser 与先锋因子打断这个循环。代价是：维持需要持续的酶活性，状态无法像序列那样无误差复制。</p>
+<p>第二，<strong>标记与功能之间的因果方向必须逐个判定</strong>。H3K4me3 与 H3K36me3 更像转录的读数，H3K27me3 与 H3K9me3 是真正的因果标记。把读数当原因，整条推理会反掉。</p>
+<p>第三，<strong>跨过减数分裂的传递比有丝分裂难得多</strong>。哺乳动物有两轮全基因组重编程，绝大多数标记被擦掉；印记靠专门的保护机制幸存，其余靠”每一代重新写”。因此在动物里，可跨代遗传的表观状态是稀少的，而植物因为配子发生不清除甲基化，epiallele 可以稳定遗传上百代。</p>
+<p>这条线往下还有两章要接。第十章讲突变：表观状态的维持需要持续的酶活性，而编码这些酶的基因本身会突变——表观遗传的稳定性最终依赖于序列的稳定性。第十一章讲群体遗传：epiallele 给了群体一种变异速率远高于序列突变的可遗传变异来源，它在演化中的地位仍是一个开放问题。</p>
+</section>
+</section>
+<section id="本章小结" class="level2">
+<h2 class="anchored" data-anchor-id="本章小结">本章小结</h2>
+<p>本章要回答的问题，是第八章留下的那个：细胞类型的”读法”凭什么在分裂之后还在。</p>
+<p>第一步是划定边界。表观遗传学研究在不改变 DNA 序列的前提下发生、并能在细胞分裂过程中稳定传递的基因表达或细胞表型变化。这个定义里有三个限定词：序列不变划掉了突变，可稳定传递划掉了瞬时的信号响应，“理想情况下可遗传”则标记了一个真实的难度台阶——有丝分裂的传递靠核小体随 DNA 复制分到子链，减数分裂的传递隔着两轮全基因组重编程。Waddington 1942 年的原始定义并不包含序列不变与可遗传，他关心的是发育；Goldberg 等人 2007 年的定义才把这两个限定词补上。</p>
+<p>第二步是建立。细胞命运在发育中分三个阶段：特化（获得倾向，仍可被改变）、决定（不可逆固定）、分化（执行并获得终末表型）。Waddington 的景观图把这一过程画成小球在起伏山坡上滚动，山谷随发育逐步分岔，从单稳态到双稳态再到多稳态。分岔的起点可以由不对称分裂提供——外源性的 niche 信号，或内源性的极性分布（蛋白质、RNA、细胞器、蛋白聚集体的偏向性分配）。但差异的固化要靠表观遗传景观：多个转录因子的表达组合建立细胞类型，细胞类型特异的组蛋白修饰与 DNA 修饰维持它。</p>
+<p>第三步是组蛋白修饰。种类远不止乙酰化与甲基化：赖氨酸上有一大类酰化修饰、类泛素化修饰、甲基化与 ADP 核糖基化，非赖氨酸残基上还有磷酸化、棕榈酰化、羟基化等；同一个位点可以被不同修饰占据，同一位点的一、二、三甲基化功能不同。分布有明确规律：活跃启动子富集 H3K4me3 与 H3K27ac，活跃增强子富集 H3K27ac 与 H3K4me1，失活基因富集 H3K27me3 与 H3K9me3，基因体富集 H3K36me3。作用方式有直接与间接两种：赖氨酸乙酰化中和正电、削弱与 DNA 骨架的静电吸引，这是直接作用；修饰促进或阻碍 reader 蛋白的结合，这是间接作用。六个主要标记的账各不相同：H3K4me3 对转录激活非必需，H3K36me3 是转录的后果而非原因，H3K4me1 的因果点在 writer 的结合上，H3K27ac 最接近直接作用，只有 H3K27me3 与 H3K9me3 是真正的因果标记并能自我传播。</p>
+<p>第四步是维持。复制叉前，亲代核小体被 MCM 解旋酶拆成一个 (H3–H4)₂ 四聚体与两个 H2A–H2B 二聚体；新合成的 DNA 上约一半核小体是全新的，不带修饰。标记之所以没有逐代淡掉，是因为有些酶兼具 writer 与 reader 的能力——PRC2 的 EED 读 H3K27me3 并激活 EZH2，SUV39H1 读 H3K9me3 并再写一层——它们以亲代有修饰的组蛋白为模板，在新组蛋白上补齐。维持的保真度来自三层：标记的冗余、转录因子与标记的双向反馈、以及边界的存在。</p>
+<p>第五步是重塑。先锋转录因子招募染色质重塑复合物；重塑复合物水解 ATP 改变核小体结构、调控可及性；它还能被特定的组蛋白修饰富集，其常规活性使局部核小体不稳定，给其他转录因子结合的机会。反过来，开放的染色质加上特定的转录因子组合促进 p300/CBP 沉积 H3K27ac、SETD1A/B 沉积 H3K4me3。维持与重塑用的是同一套机器——writer、reader 与以修饰为信号的招募关系——所以”稳定”与”可逆”不是对立面，而是同一个反馈回路在不同参数下的两种表现。</p>
+<p>第六步是 DNA 甲基化。甲基化多发生在 CpG，因为 CpG 的反向互补序列也是 CpG，可以发生对称的双链甲基化，这正是维持机制的前提。四个转移酶分工明确：DNMT1 识别半甲基化 CpG 补全新链，起维持作用；DNMT2 实际负责 tRNA 甲基化；DNMT3A/3B 负责生殖细胞与植入前胚胎重编程之后的从头甲基化；DNMT3L 无催化活性但与 DNMT3 形成复合物。对表达的影响分三层：CFP1 结合 CpG 岛、招募 SET1 催化 H3K4me3，H3K4me3 经 DNMT3 的 ADD 结构域抑制其活性，阻断从头甲基化；延伸中的 RNAPII 招募 SETD2 沉积 H3K36me3，H3K36me3 经 DNMT3 的 PWWP 结构域把酶带到基因体；启动子与增强子甲基化直接削弱转录因子的结合。一个重要的例外是，很多发育相关基因暂时失活的 CGI 启动子靠 PRC2 介导的 H3K27me3 而不是 DNA 甲基化来抑制——因为 H3K27me3 有 eraser 可撤，DNA 甲基化难以复位。靶向靠相互作用蛋白完成：KRAB-ZFP 识别转座元件后经 TRIM28 与 SETDB1 招募 DNMT3；雄性生殖系中 MIWI2 结合转座元件转录本招募 DNMT3；着丝粒蛋白经 N 端互作招募 DNMT3 到着丝粒附近的重复序列。物种分布表说明了两件事：DNMT2 与 DNA 甲基化不是一回事，以及果蝇、线虫几乎没有 5-甲基胞嘧啶却仍有完整的表观遗传体系。</p>
+<p>第七步是基因组印记。两个家系给出的是同一个结论：某个基因只有一个亲本来源的等位基因表达，父本印记即父本等位基因沉默，母本印记即母本等位基因沉默。小鼠原核移植证明，移植两个母本原核或两个父本原核的受精卵都有发育缺陷，缺陷来自染色体的特定区域都源自同一亲本——染色体组携带的信息多于序列本身。印记标记的化学本质是 ICR 的差异甲基化：父本甲基化的 ICR 有三个，都在基因间区；母本甲基化的 ICR 有二十多个，都在启动子区域。两种分子机制分别是绝缘子模型（父本 ICR 甲基化使 CTCF 不能结合，增强子激活 Igf2；母本 ICR 未甲基化，CTCF 结合形成绝缘，增强子只激活 H19）与 ncRNA 模型（lncRNA 启动子甲基化抑制 lncRNA 表达从而激活印记基因，lncRNA 表达则招募组蛋白修饰酶沉默印记基因）。印记基因成簇存在，由共同的 ICR 调控。印记的生命周期分三段：配子发生时擦除旧标记、按性别写新标记；受精后全基因组去甲基化但 ICR 因 ZFP57/KAP1 复合物而受保护；下一代生殖细胞里再次擦除重写。临床后果是同一个突变在不同传递方向上外显率不同，以及 15q11-q13 区域父本缺失导致 Prader–Willi 综合征、母本 UBE3A 失活导致 Angelman 综合征。演化解释是亲代—子代冲突理论：母源基因组与母体及未来同胞共享，父源基因组不与母体共享且与未来同胞亲缘关系不确定，印记作为基因组内部冲突的产物而进化，父源基因倾向促进胎儿生长，母源基因平衡资源供给。</p>
+<p>第八步是表观等位基因。柳穿鱼的 peloria 变体与野生型序列完全一致，差异来自 Lcyc 启动子附近转座元件被 DNA 甲基化沉默；植物配子发生不清除甲基化，所以这个状态可以遗传上百代。水稻的实验给出了完整链条：冷敏感品种在减数分裂期经多代冷胁迫，MET1b 与 CMT3 下调，ACT1 启动子区低甲基化使其表达不再受冷抑制，逐代加强并固定，获得的耐冷性在停止冷处理后至少稳定传递五代，自然变异中 ACT1 低甲基化与耐冷性及地理分布相关。agouti 小鼠的 A^VY 等位基因因上游逆转座元件插入而使 agouti 过高表达，毛色全黄并伴肥胖；该启动子被甲基化则恢复正常毛色；同基因型小鼠因甲基化不彻底而呈黄黑斑驳。</p>
+<p>第九步是区分代际遗传与跨代遗传。代际遗传指暴露个体及其子代的表型都受影响；跨代遗传指表型传给了遗传物质没有直接受影响的后代。雌性暴露时 F1 胚胎与其生殖细胞同时被暴露，因此要传到 F3 才算跨代；雄性暴露时 F2 即为跨代。agouti 实验中，实验组每代都比对照组毛色更暗，但没有逐代加深，说明富甲基供体饮食只是让关闭状态维持得更好，并不构成跨代遗传。</p>
+<p>最后是两种范式。顺式机制把信息写在这条 DNA 所在的染色质上，随 DNA 复制传递，只影响本条 DNA 上的基因；DNA 甲基化与组蛋白修饰都属于此类。反式机制把信息交给可扩散的分子，piRNA 反馈环与朊病毒构象传播是两个例子。顺式提供位点特异性，反式提供协调，两者组合才解释得了细胞如何在几百个基因座上同时维持几百种不同状态。</p>
+<p>本章留给后面两章三个接口：表观状态的维持需要持续的酶活性，而编码这些酶的基因本身会突变；epiallele 提供了一种变异速率远高于序列突变的可遗传变异来源；印记与 epiallele 说明”遗传”这个概念在序列之外还有一层内容，它必须被逐个位点地判定，而不是一概接受或一概否定。</p>
+</section>
+<section id="思考题" class="level2">
+<h2 class="anchored" data-anchor-id="思考题">思考题</h2>
+<ol type="1">
+<li><p>表观遗传的定义里有”不改变序列”“可稳定传递”“理想情况下可遗传”三个限定词。请分别说明每个限定词划掉了哪一类现象，并解释为什么第二个限定词使一次热休克反应不属于表观遗传事件。</p></li>
+<li><p>细胞命运特化、决定与分化三者的区别在于可逆性逐步丧失。请说明：特化与决定之间发生了哪一类分子变化，使一个可被推翻的状态变成推不翻的状态？决定之后细胞还能不能改变身份？用核移植的例子说明你的答案的边界。</p></li>
+<li><p>Waddington 的景观图里，地形随发育从单稳态分岔为双稳态再分岔为多稳态。请用”稳定点”这个概念解释这个图像，并说明它与第八章讲的”读—写—读”循环是什么关系。</p></li>
+<li><p>复制把染色质注释稀释约一半，而细胞类型在几十代分裂后仍然稳定。请列出至少三种能提高维持保真度的机制，并说明为什么单靠”writer 以亲代有修饰组蛋白为模板补写”这一条还不足以保证稳定。</p></li>
+<li><p>本章把 H3K4me3 与 H3K36me3 都归为转录的”读数”而非”原因”，而 H3K27me3 与 H3K9me3 是因果标记。请用这个区别说明：为什么”某基因启动子 H3K4me3 升高”不能推出”该基因被主动激活”？要补什么证据才能建立因果？</p></li>
+<li><p>H3K4me3 与 DNA 甲基化在基因组上相互排斥。请按本章给出的分子链条说明这个排斥是怎么实现的，并解释它对”持家基因启动子为什么长期保持未甲基化”意味着什么。</p></li>
+<li><p>DNMT3 的 ADD 与 PWWP 两个结构域各自识别一种组蛋白修饰。请说明这两条路径分别把 DNMT3 带向基因组上的什么位置，以及为什么”转录的后果”（H3K36me3）能成为”甲基化的原因”。</p></li>
+<li><p>很多发育相关基因暂时失活的 CpG 岛启动子靠 H3K27me3 而不是 DNA 甲基化来抑制。请从”能否擦除”的角度解释这个分工，并说明：如果把这些基因的沉默改成由 DNA 甲基化承担，发育会出什么问题？</p></li>
+<li><p>DNMT3 本身没有序列特异性。请说明 KRAB-ZFP 通路、piRNA 通路与着丝粒通路各自如何给它指定靶点，并据此解释”甲基化图谱为什么不是随机撒出来的”。</p></li>
+<li><p>各物种的 DNMT 分布表里，果蝇与线虫的 DNMT1 与 DNMT3 丢失，却都保留 DNMT2。请据此说明两个结论：为什么不能按”有几个 DNMT”判断一个物种的 DNA 甲基化水平，以及为什么不能把”表观遗传”等同于”DNA 甲基化”。</p></li>
+<li><p>基因组印记的定义是”等位基因的表达取决于其来源亲本”。请用这个定义重新解释本节开头的两个家系：为什么家系甲中男性携带者的后代都正常，却不能说这个突变”消失”了？如果继续追踪这些后代，会看到什么？</p></li>
+<li><p>Igf2/H19 簇用的是绝缘子模型，Igf2r 簇用的是 ncRNA 模型。请说明这两种模型各自需要 ICR 甲基化状态如何变化才能分别沉默 Igf2 与 Igf2r，并解释为什么”一个 ICR 控制一整簇基因”既是经济的设计也是临床上的风险。</p></li>
+<li><p>印记标记在每一代的配子发生中都要被擦除并按性别重写，在受精后的全基因组去甲基化中还要被专门保护。请说明为什么必须擦除（如果上一代的标记被直接传给下一代会出什么问题），以及 ZFP57/KAP1 复合物在其中承担什么任务。</p></li>
+<li><p>亲代—子代冲突理论预测印记基因应当集中在影响母体资源分配的通路上，且父本表达的基因多促进生长。请说明这个理论预测的是印记的哪一层面（机制还是分布），并解释为什么”冲突”指的是父源基因与母源基因之间的利益分歧，而不是父亲与母亲之间的冲突。</p></li>
+<li><p>柳穿鱼的 peloria 变体与野生型 DNA 序列一致，为什么可以说这是一个表观等位基因？植物与哺乳动物在配子发生中对 DNA 甲基化的处理有什么根本差别，这个差别如何解释”epiallele 在植物中可以稳定遗传上百代”？</p></li>
+<li><p>水稻耐冷实验中，ACT1 启动子区低甲基化使 ACT1 的表达不再受冷抑制。请按本章的因果链说明这个实验在哪些环节上提供了因果证据（而不只是相关性），并说明”逐代加强并固定”与”停止冷处理后至少稳定五代”分别说明什么。</p></li>
+<li><p>agouti 小鼠实验中，实验组每一代都比对照组毛色更暗，但没有逐代加深。请按 F0、F1、F2、F3 的暴露账解释：为什么”逐代不加深”排除了跨代遗传？如果换成雄性暴露，判定跨代遗传所需的世代数会变成多少，为什么？</p></li>
+<li><p>顺式机制与反式机制各自把信息放在哪里？请各举一个例子，并说明为什么单靠顺式机制无法解释一个细胞如何在几百个基因座上同时协调地改变状态。</p></li>
+</ol>
+</section>
+<section id="参考文献" class="level2">
+<h2 class="anchored" data-anchor-id="参考文献">参考文献</h2>
+<ol type="1">
+<li>Goldberg M L, Fischer J, Hood L, Hartwell D. <em>Genetics: From Genes to Genomes</em>. 7th ed.&nbsp;New York: McGraw Hill, 2021. 第 20 章.</li>
+<li>Alberts B, Heald R, Johnson A, et al.&nbsp;<em>Molecular Biology of the Cell</em>. 7th ed.&nbsp;New York: W. W. Norton, 2022.</li>
+<li>许田, 金力. 遗传学和发育生物学. 北京: 高等教育出版社. 第 4 章.</li>
+<li>Waddington C H. The epigenotype. <em>Endeavour</em>, 1942, 1: 18–20.</li>
+<li>Waddington C H. <em>The Strategy of the Genes</em>. London: George Allen &amp; Unwin, 1957.</li>
+<li>Goldberg A D, Allis C D, Bernstein E. Epigenetics: a landscape takes shape. <em>Cell</em>, 2007, 128(4): 635–638.</li>
+<li>Cavalli G, Heard E. Advances in epigenetics link genetics to the environment and disease. <em>Nature</em>, 2019, 571(7766): 489–499.</li>
+<li>Millán-Zambrano G, Burton A, Bannister A J, Schneider R. Histone post-translational modifications. <em>Nature Reviews Genetics</em>, 2022, 23(9): 563–580.</li>
+<li>López-Hernández L, Toolan-Kerr P, Bannister A J, Millán-Zambrano G. Dynamic histone modification patterns coordinating DNA processes. <em>Molecular Cell</em>, 2025, 85(2): 225–237.</li>
+<li>Preissl S, Gaulton K J, Ren B. Characterizing cis-regulatory elements using single-cell epigenomics. <em>Nature Reviews Genetics</em>, 2023, 24(1): 21–43.</li>
+<li>Kimura H. Histone modifications for human epigenome analysis. <em>Journal of Human Genetics</em>, 2013, 58(7): 439–445.</li>
+<li>Bannister A J, Kouzarides T. Regulation of chromatin by histone modifications. <em>Cell Research</em>, 2011, 21(3): 381–395.</li>
+<li>Allis C D, Jenuwein T. The molecular hallmarks of epigenetic control. <em>Nature Reviews Genetics</em>, 2016, 17(8): 487–500.</li>
+<li>Margueron R, Reinberg D. The Polycomb complex PRC2 and its mark in life. <em>Nature</em>, 2011, 469(7330): 343–349.</li>
+<li>Bannister A J, Zegerman P, Partridge J F, et al.&nbsp;Selective recognition of methylated lysine 9 on histone H3 by the HP1 chromo domain. <em>Nature</em>, 2001, 410(6824): 120–124.</li>
+<li>Escobar T M, Loyola A, Reinberg D. Parental nucleosome segregation and the inheritance of cellular identity. <em>Nature Reviews Genetics</em>, 2021, 22(6): 379–392.</li>
+<li>Alabert C, Groth A. Chromatin replication and epigenome maintenance. <em>Nature Reviews Molecular Cell Biology</em>, 2012, 13(3): 153–167.</li>
+<li>Stewart-Morgan K R, Petryk N, Groth A. Chromatin replication and epigenetic inheritance. <em>Chromosoma</em>, 2020, 129(3–4): 199–214.</li>
+<li>Gourisankar S, Krokhotin A, Wenderski W, Crabtree G R. Context-specific functions of chromatin remodellers in development and disease. <em>Nature Reviews Genetics</em>, 2024, 25(5): 340–361.</li>
+<li>Atlasi Y, Stunnenberg H G. The interplay of epigenetic marks during stem cell differentiation and development. <em>Nature Reviews Genetics</em>, 2017, 18(11): 643–658.</li>
+<li>Balsalobre A, Drouin J. Pioneer factors as master regulators of the epigenome and cell fate. <em>Nature Reviews Molecular Cell Biology</em>, 2022, 23(7): 449–464.</li>
+<li>Lyko F. The DNA methyltransferase family: a versatile toolkit for epigenetic regulation. <em>Nature Reviews Genetics</em>, 2018, 19(2): 81–92.</li>
+<li>Smith Z D, Hetzel S, Meissner A. DNA methylation in mammalian development and disease. <em>Nature Reviews Genetics</em>, 2025, 26(1): 7–30.</li>
+<li>Greenberg M V C, Bourc’his D. The diverse roles of DNA methylation in mammalian development and disease. <em>Nature Reviews Molecular Cell Biology</em>, 2019, 20(10): 590–607.</li>
+<li>Schübeler D. Function and information content of DNA methylation. <em>Nature</em>, 2015, 517(7534): 321–326.</li>
+<li>Wu X, Zhang Y. TET-mediated active DNA demethylation: mechanism, function and beyond. <em>Nature Reviews Genetics</em>, 2017, 18(9): 517–534.</li>
+<li>Mattei A L, Bailly N, Meissner A. DNA methylation: a historical perspective. <em>Trends in Genetics</em>, 2022, 38(7): 676–707.</li>
+<li>Tucci V, Isles A R, Kelsey G, Ferguson-Smith A C. Genomic imprinting and physiological processes in mammals. <em>Cell</em>, 2019, 176(5): 952–965.</li>
+<li>Peters J. The role of genomic imprinting in biology and disease: an expanding view. <em>Nature Reviews Genetics</em>, 2014, 15(8): 517–530.</li>
+<li>Eggermann T, Monk D, Perez de Nanclares G, et al.&nbsp;Imprinting disorders. <em>Nature Reviews Disease Primers</em>, 2023, 9: 33.</li>
+<li>Reik W, Walter J. Genomic imprinting: parental influence on the genome. <em>Nature Reviews Genetics</em>, 2001, 2(1): 21–32.</li>
+<li>Haig D. The kinship theory of genomic imprinting. <em>Annual Review of Ecology and Systematics</em>, 2000, 31: 9–32.</li>
+<li>Haig D. Coadaptation and conflict, misconception and muddle, in the evolution of genomic imprinting. <em>Heredity</em>, 2014, 113(2): 96–103.</li>
+<li>Li X, Ito M, Zhou F, et al.&nbsp;A maternal-zygotic effect gene, Zfp57, maintains both maternal and paternal imprints. <em>Developmental Cell</em>, 2008, 15(4): 547–557.</li>
+<li>Quenneville S, Verde G, Corsinotti A, et al.&nbsp;In embryonic stem cells, ZFP57/KAP1 trimethylates histone H3 on lysine 9 at imprinted domains. <em>EMBO Journal</em>, 2011, 30(12): 2534–2543.</li>
+<li>Buiting K. Prader–Willi and Angelman syndromes: genetic and epigenetic aspects. <em>European Journal of Human Genetics</em>, 2010, 18(8): 842–848.</li>
+<li>Cubas P, Vincent C, Coen E. An epigenetic mutation responsible for natural variation in floral symmetry. <em>Nature</em>, 1999, 401(6750): 157–161.</li>
+<li>Song X, et al.&nbsp;Inheritance of acquired adaptive cold tolerance in rice through DNA methylation. <em>Cell</em>, 2025. doi:10.1016/j.cell.2025.04.036</li>
+<li>Waterland R A, Jirtle R L. Transposable elements: targets for early nutritional effects on epigenetic gene regulation. <em>Molecular and Cellular Biology</em>, 2003, 23(15): 5293–5300.</li>
+<li>Morgan H D, Sutherland H G E, Martin D I K, Whitelaw E. Epigenetic inheritance at the agouti locus in the mouse. <em>Nature Genetics</em>, 1999, 23(3): 314–318.</li>
+<li>Daxinger L, Whitelaw E. Understanding transgenerational epigenetic inheritance via the gametes in mammals. <em>Nature Reviews Genetics</em>, 2012, 13(3): 153–162.</li>
+<li>Horsthemke B. A critical view on transgenerational epigenetic inheritance in humans. <em>Nature Communications</em>, 2018, 9: 2973.</li>
+<li>Skinner M K. Environmental epigenetics and disease susceptibility. <em>Nature Reviews Endocrinology</em>, 2011, 7(3): 161–171.</li>
+<li>Ozata D M, Gainetdinov I, Zoch A, et al.&nbsp;PIWI-interacting RNAs: small RNAs with big functions. <em>Nature Reviews Genetics</em>, 2019, 20(2): 89–108.</li>
+<li>Prusiner S B. Prions. <em>Proceedings of the National Academy of Sciences</em>, 1998, 95(23): 13363–13383.</li>
+<li>Jaenisch R, Bird A. Epigenetic regulation of gene expression: how the genome integrates intrinsic and environmental signals. <em>Nature Genetics</em>, 2003, 33(Suppl): 245–254.</li>
+<li>Bird A. Perceptions of epigenetics. <em>Nature</em>, 2007, 447(7143): 396–398.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch08_gene_regulation.html" class="pagination-link" aria-label="第八章 基因表达调控">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第八章 基因表达调控</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch10_mutation.html" class="pagination-link" aria-label="第十章 突变">
+        <span class="nav-page-text"><span class="chapter-title">第十章 突变</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

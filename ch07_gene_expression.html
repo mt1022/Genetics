@@ -171,6 +171,26 @@ ul.task-list li input[type="checkbox"] {
   <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第八章 基因表达调控</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09_epigenetics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第九章 表观遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10_mutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十章 突变</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11_popgen.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十一章 群体遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12_quantitative_traits.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十二章 数量性状遗传学</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -208,9 +228,22 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-5-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-5-label">数量遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/twins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">双生子法估计遗传率</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./appendices/substitution_model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">碱基替换模型</span></a>
@@ -524,7 +557,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="sec-7-5-4" class="level3">
 <h3 class="anchored" data-anchor-id="sec-7-5-4">剪接体与一次换岗</h3>
-<p>剪接信号写在序列里。5′ 剪接位点（供体位点）在内含子 5′ 端几乎总是 GU，共有序列为 GURAGU；3′ 剪接位点（受体位点）在内含子 3′ 端几乎总是 AG；两者之间有一个分支点，共有序列为 YURAC，其中那个 A 就是发起攻击的碱基；分支点下游是一段富含嘧啶的多聚嘧啶区，为 YYYYYYYYYYCAG。图中的 Y、R、N 不是碱基，而是 IUPAC 简并符号：R 表示嘌呤（A 或 G），Y 表示嘧啶（C 或 U），N 表示任意碱基，此外还有 S、W、M、K、B、D、H、V 分别表示”强配对”“弱配对”“氨基”“酮基”“非 A”“非 C”“非 G”“非 U”。<strong>这套符号在剪接位点、启动子与转录因子结合位点的表示里天天出现，把 Y 当成某个具体碱基照抄，读者就无法判断指的是 C 还是 U。</strong></p>
+<p>剪接信号写在序列里。5′ 剪接位点（供体位点）在内含子 5′ 端几乎总是 GU，共有序列为 GURAGU；3′ 剪接位点（受体位点）在内含子 3′ 端几乎总是 AG；两者之间有一个分支点，共有序列为 YURAC，其中那个 A 就是发起攻击的碱基；分支点下游是一段富含嘧啶的多聚嘧啶区，为 YYYYYYYYYYCAG。这里的 Y、R、N 不是碱基，而是 IUPAC 简并符号：R 表示嘌呤（A 或 G），Y 表示嘧啶（C 或 U），N 表示任意碱基，此外还有 S、W、M、K、B、D、H、V 分别表示”强配对”“弱配对”“氨基”“酮基”“非 A”“非 C”“非 G”“非 U”。<strong>这套符号在剪接位点、启动子与转录因子结合位点的表示里天天出现，把 Y 当成某个具体碱基照抄，读者就无法判断指的是 C 还是 U。</strong></p>
 <p>执行剪接的是剪接体，核心是五个 snRNP：U1、U2、U4、U5、U6，外加 NTC 与 NTR 等蛋白复合物。分工很明确：U1 识别 5′ 剪接位点，靠 snRNA 与 GU 配对；U2 识别分支点，使那个 A 突出出来、便于攻击；U6 替换 U1，重新与 5′ 剪接位点配对，验证位点是否正确。装配顺序是：U1 结合 5′ 位点，U2 结合分支点，U4／U6·U5 三联体进入，U4 与 U6 解离，U6 取代 U1，U2 与 U6 共同构成活性中心，第一次转酯形成套索，第二次转酯连接外显子，剪接体解聚、组分回收。</p>
 <p>这里有一个值得强调的事实：剪接的催化核心是 RNA。U2 与 U6 的 snRNA 在活性中心里直接参与催化金属离子的配位，蛋白主要承担结构支撑与调控。这与 <a href="#sec-7-6-3" class="quarto-xref"><span>核糖体：一台 RNA 催化的机器</span></a> 要讲的核糖体互相呼应——细胞里两台最核心的信息处理机器，都用 RNA 做催化。</p>
 <p>剪接完成后，一组蛋白结合在剪接点上，形成外显子连接复合物（exon junction complex, EJC）。它标记”这段已经剪好”，参与出核，并在翻译时被核糖体清除。若核糖体在 EJC 上游就遇到终止密码子，说明这是提前终止，这条 mRNA 会被无义介导的降解（nonsense-mediated decay, NMD）清除。<strong>剪接与翻译因此不是两个先后独立的步骤，剪接留下的标记要在翻译时被核验。</strong></p>

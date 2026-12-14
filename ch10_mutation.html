@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第十章 突变 – 遗传学</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch11_popgen.html" rel="next">
+<link href="./ch09_epigenetics.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-28da8f14bab7ae7df02c79d9e42405d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "没有结果",
+    "search-matching-documents-text": "匹配的文档",
+    "search-copy-link-title": "复制搜索链接",
+    "search-hide-matches-text": "隐藏其它匹配结果",
+    "search-more-match-text": "更多匹配结果",
+    "search-more-matches-text": "更多匹配结果",
+    "search-clear-button-title": "清除",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "提交",
+    "search-label": "搜索"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">跳至主要内容</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="工具栏">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="展开或折叠侧边栏导航" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch10_mutation.html"><span class="chapter-title">第十章 突变</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="搜索" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="网站">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">遗传学</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="搜索"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">欢迎</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./preface.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">前言</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">正文</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01_introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第一章 绪论</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02_mendel_law.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第二章 孟德尔式遗传分析</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03_chromosome_theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第三章 遗传的染色体学说</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04_linkage_recomb.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第四章 连锁与重组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05_DNA_genome.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第五章 DNA 与基因组</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06_sequencing_and_genomics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第六章 测序技术与基因组学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07_gene_expression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第七章 基因表达</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08_gene_regulation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第八章 基因表达调控</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09_epigenetics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第九章 表观遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10_mutation.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第十章 突变</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11_popgen.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十一章 群体遗传学</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12_quantitative_traits.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第十二章 数量性状遗传学</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">附录</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">概率统计</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/mean_var_cov.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">均值、方差与协方差</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">群体遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/wright_fisher.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Wright–Fisher 模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">数量遗传学</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/twins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">双生子法估计遗传率</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">分子演化</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices/substitution_model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">碱基替换模型</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目录</h2>
+   
+  <ul>
+  <li><a href="#sec-10-1" id="toc-sec-10-1" class="nav-link active" data-scroll-target="#sec-10-1">遗传变异及其类型</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-1-1" id="toc-sec-10-1-1" class="nav-link" data-scroll-target="#sec-10-1-1">突变、变异与多态性</a></li>
+  <li><a href="#sec-10-1-2" id="toc-sec-10-1-2" class="nav-link" data-scroll-target="#sec-10-1-2">按尺度划分的变异类型</a></li>
+  <li><a href="#sec-10-1-3" id="toc-sec-10-1-3" class="nav-link" data-scroll-target="#sec-10-1-3">生殖系突变与体细胞突变</a></li>
+  <li><a href="#sec-10-1-4" id="toc-sec-10-1-4" class="nav-link" data-scroll-target="#sec-10-1-4">祖先型与衍生型等位基因</a></li>
+  </ul></li>
+  <li><a href="#sec-10-2" id="toc-sec-10-2" class="nav-link" data-scroll-target="#sec-10-2">DNA 的自发损伤</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-2-1" id="toc-sec-10-2-1" class="nav-link" data-scroll-target="#sec-10-2-1">脱嘌呤与脱嘧啶</a></li>
+  <li><a href="#sec-10-2-2" id="toc-sec-10-2-2" class="nav-link" data-scroll-target="#sec-10-2-2">脱氨基与 5-甲基胞嘧啶</a></li>
+  <li><a href="#sec-10-2-3" id="toc-sec-10-2-3" class="nav-link" data-scroll-target="#sec-10-2-3">碱基氧化损伤</a></li>
+  <li><a href="#sec-10-2-4" id="toc-sec-10-2-4" class="nav-link" data-scroll-target="#sec-10-2-4">细胞内自发损伤的定量</a></li>
+  </ul></li>
+  <li><a href="#sec-10-3" id="toc-sec-10-3" class="nav-link" data-scroll-target="#sec-10-3">DNA 复制错误</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-3-1" id="toc-sec-10-3-1" class="nav-link" data-scroll-target="#sec-10-3-1">复制错配与校对</a></li>
+  <li><a href="#sec-10-3-2" id="toc-sec-10-3-2" class="nav-link" data-scroll-target="#sec-10-3-2">碱基互变异构化</a></li>
+  <li><a href="#sec-10-3-3" id="toc-sec-10-3-3" class="nav-link" data-scroll-target="#sec-10-3-3">链滑动与插入缺失</a></li>
+  <li><a href="#sec-10-3-4" id="toc-sec-10-3-4" class="nav-link" data-scroll-target="#sec-10-3-4">简单重复序列的不稳定性</a></li>
+  </ul></li>
+  <li><a href="#sec-10-4" id="toc-sec-10-4" class="nav-link" data-scroll-target="#sec-10-4">化学与物理诱变因素</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-4-1" id="toc-sec-10-4-1" class="nav-link" data-scroll-target="#sec-10-4-1">碱基类似物</a></li>
+  <li><a href="#sec-10-4-2" id="toc-sec-10-4-2" class="nav-link" data-scroll-target="#sec-10-4-2">羟基化试剂</a></li>
+  <li><a href="#sec-10-4-3" id="toc-sec-10-4-3" class="nav-link" data-scroll-target="#sec-10-4-3">烷化剂</a></li>
+  <li><a href="#sec-10-4-4" id="toc-sec-10-4-4" class="nav-link" data-scroll-target="#sec-10-4-4">脱氨基试剂</a></li>
+  <li><a href="#sec-10-4-5" id="toc-sec-10-4-5" class="nav-link" data-scroll-target="#sec-10-4-5">加成物</a></li>
+  <li><a href="#sec-10-4-6" id="toc-sec-10-4-6" class="nav-link" data-scroll-target="#sec-10-4-6">嵌入剂</a></li>
+  <li><a href="#sec-10-4-7" id="toc-sec-10-4-7" class="nav-link" data-scroll-target="#sec-10-4-7">紫外线与电离辐射</a></li>
+  </ul></li>
+  <li><a href="#sec-10-5" id="toc-sec-10-5" class="nav-link" data-scroll-target="#sec-10-5">DNA 损伤修复</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-5-1" id="toc-sec-10-5-1" class="nav-link" data-scroll-target="#sec-10-5-1">损伤、修复与突变的关系</a></li>
+  <li><a href="#sec-10-5-2" id="toc-sec-10-5-2" class="nav-link" data-scroll-target="#sec-10-5-2">碱基切除修复</a></li>
+  <li><a href="#sec-10-5-3" id="toc-sec-10-5-3" class="nav-link" data-scroll-target="#sec-10-5-3">核苷酸切除修复</a></li>
+  <li><a href="#sec-10-5-4" id="toc-sec-10-5-4" class="nav-link" data-scroll-target="#sec-10-5-4">错配修复</a></li>
+  <li><a href="#sec-10-5-5" id="toc-sec-10-5-5" class="nav-link" data-scroll-target="#sec-10-5-5">跨损伤合成</a></li>
+  <li><a href="#sec-10-5-6" id="toc-sec-10-5-6" class="nav-link" data-scroll-target="#sec-10-5-6">双链断裂修复</a></li>
+  </ul></li>
+  <li><a href="#sec-10-6" id="toc-sec-10-6" class="nav-link" data-scroll-target="#sec-10-6">减数分裂重组的分子机制</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-6-1" id="toc-sec-10-6-1" class="nav-link" data-scroll-target="#sec-10-6-1">重组的起点：Spo11 催化的双链断裂</a></li>
+  <li><a href="#sec-10-6-2" id="toc-sec-10-6-2" class="nav-link" data-scroll-target="#sec-10-6-2">链侵入与两条下游通路</a></li>
+  <li><a href="#sec-10-6-3" id="toc-sec-10-6-3" class="nav-link" data-scroll-target="#sec-10-6-3">双 Holliday 结的解离与交换</a></li>
+  <li><a href="#sec-10-6-4" id="toc-sec-10-6-4" class="nav-link" data-scroll-target="#sec-10-6-4">基因转换</a></li>
+  <li><a href="#sec-10-6-5" id="toc-sec-10-6-5" class="nav-link" data-scroll-target="#sec-10-6-5">分支迁移</a></li>
+  </ul></li>
+  <li><a href="#sec-10-7" id="toc-sec-10-7" class="nav-link" data-scroll-target="#sec-10-7">染色体结构变异</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-7-1" id="toc-sec-10-7-1" class="nav-link" data-scroll-target="#sec-10-7-1">结构变异的类型与来源</a></li>
+  <li><a href="#sec-10-7-2" id="toc-sec-10-7-2" class="nav-link" data-scroll-target="#sec-10-7-2">非等位交换</a></li>
+  <li><a href="#sec-10-7-3" id="toc-sec-10-7-3" class="nav-link" data-scroll-target="#sec-10-7-3">缺失</a></li>
+  <li><a href="#sec-10-7-4" id="toc-sec-10-7-4" class="nav-link" data-scroll-target="#sec-10-7-4">重复</a></li>
+  <li><a href="#sec-10-7-5" id="toc-sec-10-7-5" class="nav-link" data-scroll-target="#sec-10-7-5">倒位</a></li>
+  <li><a href="#sec-10-7-6" id="toc-sec-10-7-6" class="nav-link" data-scroll-target="#sec-10-7-6">易位</a></li>
+  <li><a href="#sec-10-7-7" id="toc-sec-10-7-7" class="nav-link" data-scroll-target="#sec-10-7-7">罗伯逊易位</a></li>
+  </ul></li>
+  <li><a href="#sec-10-8" id="toc-sec-10-8" class="nav-link" data-scroll-target="#sec-10-8">转座元件</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-8-1" id="toc-sec-10-8-1" class="nav-link" data-scroll-target="#sec-10-8-1">转座元件的发现与定义</a></li>
+  <li><a href="#sec-10-8-2" id="toc-sec-10-8-2" class="nav-link" data-scroll-target="#sec-10-8-2">转座元件的普遍性与基因组大小</a></li>
+  <li><a href="#sec-10-8-3" id="toc-sec-10-8-3" class="nav-link" data-scroll-target="#sec-10-8-3">反转录转座子</a></li>
+  <li><a href="#sec-10-8-4" id="toc-sec-10-8-4" class="nav-link" data-scroll-target="#sec-10-8-4">DNA 转座子</a></li>
+  <li><a href="#sec-10-8-5" id="toc-sec-10-8-5" class="nav-link" data-scroll-target="#sec-10-8-5">自主与非自主元件</a></li>
+  <li><a href="#sec-10-8-6" id="toc-sec-10-8-6" class="nav-link" data-scroll-target="#sec-10-8-6">转座元件对基因组的危害</a></li>
+  <li><a href="#sec-10-8-7" id="toc-sec-10-8-7" class="nav-link" data-scroll-target="#sec-10-8-7">宿主对转座元件的抑制</a></li>
+  <li><a href="#sec-10-8-8" id="toc-sec-10-8-8" class="nav-link" data-scroll-target="#sec-10-8-8">转座元件与宿主的协同演化</a></li>
+  </ul></li>
+  <li><a href="#sec-10-9" id="toc-sec-10-9" class="nav-link" data-scroll-target="#sec-10-9">染色体数目变异</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-9-1" id="toc-sec-10-9-1" class="nav-link" data-scroll-target="#sec-10-9-1">非整倍性的类型</a></li>
+  <li><a href="#sec-10-9-2" id="toc-sec-10-9-2" class="nav-link" data-scroll-target="#sec-10-9-2">非整倍性的起源与表型效应</a></li>
+  <li><a href="#sec-10-9-3" id="toc-sec-10-9-3" class="nav-link" data-scroll-target="#sec-10-9-3">性染色体非整倍性</a></li>
+  <li><a href="#sec-10-9-4" id="toc-sec-10-9-4" class="nav-link" data-scroll-target="#sec-10-9-4">整倍性变异与单倍体</a></li>
+  <li><a href="#sec-10-9-5" id="toc-sec-10-9-5" class="nav-link" data-scroll-target="#sec-10-9-5">多倍体</a></li>
+  <li><a href="#sec-10-9-6" id="toc-sec-10-9-6" class="nav-link" data-scroll-target="#sec-10-9-6">异源多倍体与物种形成</a></li>
+  </ul></li>
+  <li><a href="#sec-10-10" id="toc-sec-10-10" class="nav-link" data-scroll-target="#sec-10-10">基因组变异的检测与分析</a>
+  <ul class="collapse">
+  <li><a href="#sec-10-10-1" id="toc-sec-10-10-1" class="nav-link" data-scroll-target="#sec-10-10-1">从基因组测序到重测序</a></li>
+  <li><a href="#sec-10-10-2" id="toc-sec-10-10-2" class="nav-link" data-scroll-target="#sec-10-10-2">变异的分类与注释</a></li>
+  <li><a href="#sec-10-10-3" id="toc-sec-10-10-3" class="nav-link" data-scroll-target="#sec-10-10-3">拷贝数变异</a></li>
+  <li><a href="#sec-10-10-4" id="toc-sec-10-10-4" class="nav-link" data-scroll-target="#sec-10-10-4">人群中的变异图景</a></li>
+  </ul></li>
+  <li><a href="#本章小结" id="toc-本章小结" class="nav-link" data-scroll-target="#本章小结">本章小结</a></li>
+  <li><a href="#思考题" id="toc-思考题" class="nav-link" data-scroll-target="#思考题">思考题</a></li>
+  <li><a href="#参考文献" id="toc-参考文献" class="nav-link" data-scroll-target="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="路径"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch01_introduction.html">正文</a></li><li class="breadcrumb-item"><a href="./ch10_mutation.html"><span class="chapter-title">第十章 突变</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第十章 突变</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>第九章结束时留下了一个接口：表观遗传状态的维持依赖一批酶的持续活性，而编码这些酶的基因本身会突变。这句话反过来读，就是本章的主题。前面九章处理的都是”已有的信息怎样被读出来”——序列如何复制、如何转录、如何翻译、如何被调控、如何在分裂之间延续。这一章处理的是信息的另一面：<strong>序列本身怎样改变，以及细胞用什么代价把这些改变控制在可承受的范围内。</strong></p>
+<p>这件事的分量需要先说清楚。第五章把 DNA 描述成一台高保真的信息存储装置：半保留复制、碱基互补、3′→5′ 外切校对（<a href="ch05_DNA_genome.html#sec-5-7-4" class="quarto-xref"><span>校对与方向的选择</span></a> ）。但高保真不等于无误差。DNA 分子在水溶液里本身就是不稳定的——嘌呤与嘧啶会自发脱离，胞嘧啶会自发脱掉氨基，活性氧会氧化碱基。这些反应不需要任何外源因素，每时每刻都在每个细胞里发生。按一个二倍体哺乳动物细胞 24 小时内被修复的自发损伤计，光脱嘌呤就有约 18 000 处。<strong>每一个细胞每天要面对几十万个化学损伤事件，而绝大多数都被修复掉了。</strong> 突变不是这些损伤本身，而是这些损伤逃过修复之后的结局。</p>
+<p>因此本章的论证链是一条”漏斗”：最上游是各种来源的 DNA 损伤与错配（自发化学反应、复制错误、外源诱变剂），中间是修复系统（碱基切除修复、核苷酸切除修复、错配修复、跨损伤合成、双链断裂修复），只有漏过修复的那一小部分才成为突变。突变一旦固定，就以三种尺度出现：单个碱基的替换与插入缺失、染色体片段的重排、以及整条染色体的增减。再往上一层，减数分裂重组与转座元件提供了两条”主动”的变异来源——它们不是损伤的副产物，而是被细胞或元件主动制造出来的。最后，基因组（重）测序技术把这些变异从抽象概念变成了可以逐个位点计数的对象。</p>
+<p>理解这条漏斗有一个直接的用处：它把”突变”从一个笼统的词拆成了若干个可以分别追问的问题。某个突变是损伤没修好，还是复制时插错了，还是修复本身选错了链？它是碱基层面的化学事件，还是染色体的机械断裂？是自发的，还是被诱导的？这些问题对应不同的机制，也对应不同的后果。</p>
+<section id="sec-10-1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-1">遗传变异及其类型</h2>
+<section id="sec-10-1-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-1-1">突变、变异与多态性</h3>
+<p>三个词经常被混用，但它们各自指的对象不同，混用会带来实质性的错误。</p>
+<p><strong>突变</strong>（mutation）强调”变化的过程与事件”：DNA 序列发生了一次改变。<strong>变异</strong>（variation）强调”变化之后的状态”：个体之间、细胞之间在序列上存在差异。<strong>多态性</strong>（polymorphism）强调”变异在群体中的分布”：某个变异在群体中的频率高到一定程度（通常以 1% 为操作性界线），就不再被当作一个罕见事件，而被当作群体中并存的一种状态。</p>
+<p>这三个词的层次差别在实践上很要紧。一个个体的每一个体细胞都可能携带若干体细胞突变，但这些突变大多不会传给下一代，因此它们不构成群体意义上的”变异”，也不构成”多态性”。反过来，一个在群体中频率为 30% 的 SNP 对携带者来说既是一次历史上的突变事件，也是当前群体中的一种常见变异。</p>
+<p>对遗传学来说，变异是所有后续分析的前提。没有序列变异，就无法作图、无法定位基因、无法做关联分析、无法研究演化。第五章 <a href="ch05_DNA_genome.html#sec-5-4-4" class="quarto-xref"><span>大小、数目与复杂度的脱钩</span></a> 提到的 C 值悖论在这里换了一个方向：基因组大小不预测复杂度，但变异的<strong>数量与类型</strong>确实与遗传分析的可行性直接相关。</p>
+</section>
+<section id="sec-10-1-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-1-2">按尺度划分的变异类型</h3>
+<p>按影响范围可以划出一套口径，这是基因组学里最通用的一套分类。</p>
+<p><strong>单核苷酸变异</strong>（single-nucleotide variant，SNV；群体中频率较高时称单核苷酸多态性，single-nucleotide polymorphism，SNP）：同一位置上单个核苷酸存在差别。</p>
+<p><strong>插入缺失</strong>（insertion–deletion，indel）：小片段的插入或缺失，尺度上小于 50 bp。</p>
+<p><strong>结构变异</strong>（structural variation，SV）：类型多样，包括插入、缺失、重复与易位；尺度从约 50 bp 到数兆碱基。</p>
+<p>同一批变异还有另一套说法。<strong>点突变</strong>（point mutation）指 SNV 加上 1 bp 的插入缺失。另有一套按发生部位而非按尺度的区分：SNP 通常用于生殖系（germline）变异，SNV 通常用于体细胞（somatic）变异。需要特别说明的是，这一条属于”惯例，并非定义”——这一点应当记住。文献里两者互换使用的情形很多，判断时要看上下文而不是看缩写。</p>
+<p>按尺度分类的用处在于它与检测技术直接对应：SNV 与小 indel 可以由短读长测序通过比对直接读出；结构变异则跨越了短读长的分辨极限，需要长读长、配对末端、光学图谱或多种信号联合推断（<a href="ch06_sequencing_and_genomics.html#sec-6-4-1" class="quarto-xref"><span>长读长要跨越的正是重复序列</span></a> ）。这也解释了为什么同一个个体的基因组里，“点突变的数量”总是远大于”结构变异的数量”，而”结构变异影响的碱基总数”却可以超过点突变——数量与影响范围是两个不同的量。</p>
+</section>
+<section id="sec-10-1-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-1-3">生殖系突变与体细胞突变</h3>
+<p>同一个细胞里发生的突变，按它能否传给下一代分成两类。</p>
+<p><strong>生殖系突变</strong>（germline mutation）发生在生殖细胞或其前体中，能通过配子传给子代，因此它进入群体的变异库，是遗传学与演化研究的对象。</p>
+<p><strong>体细胞突变</strong>（somatic mutation）发生在体细胞中，只影响该细胞及其后代细胞，不传给下一代。它是肿瘤发生的分子基础，也是嵌合现象的来源（本章第九节会回到这一点）。</p>
+<p>这条区分不只是概念上的。它对”突变率”这个量的定义有直接影响：只有生殖系突变率才是可遗传的突变率。体细胞突变在同一个体内可以累积到很高的数量，尤其在分裂频繁的组织中，但这些突变随着个体死亡而消失。</p>
+</section>
+<section id="sec-10-1-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-1-4">祖先型与衍生型等位基因</h3>
+<p>关于 SNP 还有一条重要的方法：通过物种间的比较，可以推断哪个等位基因是<strong>祖先型</strong>（ancestral），哪个是通过突变后来获得的<strong>衍生型</strong>（derived）。</p>
+<p>为什么可以这样推断？因为如果一个变异位点在近缘物种中全部是 A，只有人类群体中既有 A 又有 G，那么 A 更可能是祖先状态，G 是人类谱系中新发生的突变。这叫做外群比较（outgroup comparison），它把”哪一个先出现”这个本来无法直接观察的时间顺序，转成了一个可以用序列比对回答的问题。</p>
+<p>祖先型与衍生型的判定是后续所有演化分析的基础。只有知道哪个是衍生型，才能讨论选择作用在哪个方向上（<a href="ch04_linkage_recomb.html#sec-4-8-5" class="quarto-xref"><span>基因树与物种树</span></a> 讲过的基因树与物种树也是同一逻辑的延伸）。这一条也说明了一件事：变异不只是分析的输入，它本身携带时间信息。</p>
+</section>
+</section>
+<section id="sec-10-2" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-2">DNA 的自发损伤</h2>
+<section id="sec-10-2-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-2-1">脱嘌呤与脱嘧啶</h3>
+<p>DNA 最常见的一类自发损伤不是碱基被改写，而是碱基干脆掉下来。</p>
+<p><strong>脱嘌呤</strong>（depurination）指嘌呤（A、G）与脱氧核糖之间的糖苷键自发水解，碱基脱离，留下一个空位。<strong>脱嘧啶</strong>（depyrimidination）是嘧啶（C、T）的同类反应，只是速率低得多。留下的空位称为<strong>脱嘌呤／脱嘧啶位点</strong>（apurinic/apyrimidinic site，AP site）。</p>
+<p>AP 位点的危险之处在于它让复制失去了模板。DNA 聚合酶走到这里时，没有碱基可以配对，只能随机插入一个核苷酸，或者干脆停下。随机插入就意味着可能错配，可能成为突变。脱嘌呤之所以排在自发损伤的第一位，理由就在这里：<strong>它是最频繁的一类损伤，也是最依赖”复制时恰好没被发现”的一类损伤。</strong></p>
+<p>这里需要补一条化学背景。脱嘌呤之所以快，是因为 N-糖苷键在酸性或中性条件下都不稳定；DNA 在细胞内以中性环境为主，但这条反应仍然自发进行，只是速率较低。第五章讲 DNA 的化学结构时，强调过磷酸二酯键的稳定性；糖苷键是 DNA 骨架上少数几个不需要酶催化就能自发断裂的键之一。</p>
+</section>
+<section id="sec-10-2-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-2-2">脱氨基与 5-甲基胞嘧啶</h3>
+<p>第二类自发损伤是碱基上的氨基脱掉。</p>
+<p>除胸腺嘧啶以外的三种碱基都带氨基侧链，都能发生脱氨基。腺嘌呤脱氨基变成次黄嘌呤（hypoxanthine，H），次黄嘌呤与胞嘧啶配对；胞嘧啶脱氨基变成尿嘧啶（U），尿嘧啶与腺嘌呤配对；鸟嘌呤脱氨基变成黄嘌呤（xanthine，X）。胸腺嘧啶之所以例外，原因很简单：它没有氨基侧链。</p>
+<p>这些反应的直接后果是碱基错配。胞嘧啶脱氨基形成 U-G 错配，如果复制前没被修复，U 会在下一轮复制中与 A 配对，最终把 C·G 变成 T·A。</p>
+<p>这一节最需要记住的是<strong>5-甲基胞嘧啶</strong>（5-methylcytosine，5mC）的那条特殊路径。第九章 <a href="ch09_epigenetics.html#sec-9-6-1" class="quarto-xref"><span>为什么是 CpG</span></a> 已经说明，哺乳动物基因组中大量 CpG 位点被甲基化，形成 5mCpG。5mC 可以自发脱氨基变成 T，于是 5mCpG 变成 TpG，与之配对的链上是 CpA。结果是：5mC 脱氨基造成的损伤是 T·G 错配，而<strong>普通胞嘧啶脱氨基造成的是 U·G 错配</strong>。这个差别是致命的，因为细胞很容易认出 U 是”不该出现在 DNA 里的碱基”（DNA 正常只含 T），从而用尿嘧啶糖苷酶把它切掉；而 T 是 DNA 的正常组分，细胞无法单凭碱基本身判断它是不是错进来的。</p>
+<p>因此哺乳动物基因组中 C&gt;T 突变发生的频率高于其他类型的转换，而且这种超额主要集中在甲基化的 CpG 位点上。这是一个”表观遗传标记带来的突变代价”的典型例子：甲基化本身不改变序列，但它让序列更容易在特定位点上改变。第九章 <a href="ch09_epigenetics.html#sec-9-6-5" class="quarto-xref"><span>半甲基化与维持甲基化</span></a> 提到 CpG 岛启动子之所以要长期保持未甲基化，这一条也是理由之一。</p>
+</section>
+<section id="sec-10-2-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-2-3">碱基氧化损伤</h3>
+<p>第三类自发损伤来自活性氧（reactive oxygen species，ROS）。细胞呼吸与炎症反应都会产生超氧阴离子、羟自由基与过氧化氢，它们能氧化 DNA 碱基。</p>
+<p>最常被提到的是 <strong>8-氧鸟嘌呤</strong>（8-oxoguanine，8-oxoG）。它与腺嘌呤配对，于是一次 G·C 在复制之后变成 T·A——这是一个<strong>颠换</strong>（transversion，嘌呤换成嘧啶或反之）。这一条值得记住，因为自发氧化损伤产生的主要是颠换，而自发脱氨基产生的主要是转换（transition，嘌呤换嘌呤或嘧啶换嘧啶）。<strong>突变谱因此携带来源信息</strong>——这不是事后推断，而是化学机制决定的。</p>
+<p>另一个例子是<strong>胸腺嘧啶乙二醇</strong>（thymine glycol）。它不引起错配，因此不致突变，但它会阻断 DNA 复制与转录。这一点值得单独理解：损伤的后果不只有”变成突变”这一种，<strong>有些损伤的代价是让复制直接停下</strong>。这两种后果需要的应对策略完全不同——前者要靠修复，后者要靠跨损伤合成（本章第五节）。</p>
+</section>
+<section id="sec-10-2-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-2-4">细胞内自发损伤的定量</h3>
+<p>把上面几类损伤换成数字，才能看出修复系统的负担有多重。下面的数字给出了一个二倍体哺乳动物细胞在 24 小时内，由细胞内正常化学反应产生并被修复的 DNA 损伤数。</p>
+<p>按反应类型分四组。<strong>水解</strong>：脱嘌呤约 18 000 处，脱嘧啶约 600 处，胞嘧啶脱氨基约 100 处，5-甲基胞嘧啶脱氨基约 10 处。<strong>氧化</strong>：8-氧鸟嘌呤约 1 500 处，环饱和嘧啶（胸腺嘧啶乙二醇、胞嘧啶水合物）约 2 000 处，脂质过氧化产物（M1G、乙烯基-A、乙烯基-C）约 1 000 处。<strong>S-腺苷甲硫氨酸的非酶促甲基化</strong>：7-甲基鸟嘌呤约 6 000 处，3-甲基腺嘌呤约 1 200 处。<strong>亚硝化多胺与肽的非酶促甲基化</strong>：O6-甲基鸟嘌呤约 20–100 处。</p>
+<p>这组数字有三个用途。</p>
+<p>第一，它给出了”自发损伤”这个概念以量级：每天几万处，其中脱嘌呤一项就占了一半以上。</p>
+<p>第二，它解释了为什么后面第五节要讲四套修复机制。不同类型的损伤需要不同的识别方式——AP 位点要靠”缺碱基”来认，8-oxoG 要靠”碱基形状不对”来认，O6-甲基鸟嘌呤要靠”配对不对”来认。没有一套机制能识别所有损伤。</p>
+<p>第三，它给出一个反直觉的推论：S-腺苷甲硫氨酸（SAM）是细胞内最重要的甲基供体，第九章 <a href="ch09_epigenetics.html#sec-9-6-2" class="quarto-xref"><span>DNA 甲基转移酶的种类与分工</span></a> 讲 DNMT 用它给 DNA 加甲基；但 SAM 同时也是一个<strong>内源性诱变剂</strong>，它会非酶促地给 DNA 碱基加上甲基。细胞内最核心的代谢物之一同时是最主要的内源损伤来源之一，这个矛盾在演化上只能靠修复来平衡。</p>
+</section>
+</section>
+<section id="sec-10-3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-3">DNA 复制错误</h2>
+<section id="sec-10-3-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-3-1">复制错配与校对</h3>
+<p>第二类变异来源是复制本身。即使 DNA 聚合酶完全正确地识别了模板，复制过程中引入的错误碱基如果没有被及时校对，也会成为突变。</p>
+<p>第五章 <a href="ch05_DNA_genome.html#sec-5-7-2" class="quarto-xref"><span>复制体的分工</span></a> 与 <a href="ch05_DNA_genome.html#sec-5-7-4" class="quarto-xref"><span>校对与方向的选择</span></a> 已经讲过复制体的分工与校对机制：多数 DNA 聚合酶具有 3′→5′ 外切核酸酶活性，错配的 3′ 末端会被切除并重新合成；此外 DNA 聚合酶的合成方向只能是 5′→3′，这个约束本身就与校对的准确率有关。</p>
+<p>校对不是万能的，原因有两层。其一，校对外切活性只能切除刚掺入的错误碱基，对已经延伸出去的错配无能为力；其二，校对只能判断”新掺入的碱基与模板配不配”，无法判断”模板本身对不对”。模板上如果有 8-oxoG，聚合酶会忠实地按它的配对偏好掺入 A，校对看不出问题。</p>
+</section>
+<section id="sec-10-3-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-3-2">碱基互变异构化</h3>
+<p>第二类复制错误来自碱基本身的化学性质。碱基的互变异构体之间存在快速的可逆互变现象，称为<strong>互变异构化</strong>（tautomerization）。</p>
+<p>每种碱基都有两种主要互变异构形式。常见的酮式与氨基式与 Watson–Crick 配对一致，而稀有的烯醇式与亚氨基式则会改变氢键的给体与受体位置，从而使配对规则改变：稀有的亚氨基胞嘧啶会与腺嘌呤配对，稀有的烯醇式胸腺嘧啶会与鸟嘌呤配对。这一现象可以概括为”碱基的同分异构体之间快速的可逆性互变”。</p>
+<p>这条机制的重要性在于它说明<strong>标准的碱基配对规则本身不是绝对的</strong>。第五章 <a href="ch05_DNA_genome.html#sec-5-2-2" class="quarto-xref"><span>碱基配对</span></a> 讲碱基配对时强调的是四种碱基对的氢键图案；互变异构化说明这四种图案之外还存在稀有形式，而这些稀有形式正是自发转换突变的化学来源。它还解释了后面第四节要讲的碱基类似物为什么有效——碱基类似物之所以能诱变，正是因为它们更容易采取稀有的互变异构形式。</p>
+</section>
+<section id="sec-10-3-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-3-3">链滑动与插入缺失</h3>
+<p>第三类复制错误发生在重复序列上，机制是<strong>链滑动</strong>（strand slippage）。</p>
+<p>复制进行到一段含有重复的序列时，新合成的子链可能从模板上短暂解开并重新退火。若重新退火时子链的位置比原来靠后一段，那么子链上会多出一段重复序列；若靠前，则会少一段。结果是一次复制就引入了一个插入或一个缺失。</p>
+<p>这个机制与第三节讲的自发损伤有本质区别。脱嘌呤、脱氨基、氧化损伤都是<strong>化学反应</strong>——它们改变化学键或碱基结构。链滑动是<strong>机械过程</strong>——它不改变任何化学键，只改变子链与模板的相对位置。因此它产生的后果不是碱基替换，而是拷贝数的改变。</p>
+</section>
+<section id="sec-10-3-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-3-4">简单重复序列的不稳定性</h3>
+<p>链滑动在简单重复序列上尤其容易发生，因为重复单元的序列相似性让滑动的错位配对在能量上代价很小。</p>
+<p><strong>简单重复序列</strong>（simple sequence repeat，SSR；又称微卫星，microsatellite）指一种简单串联重复 DNA 序列，其重复单位一般为 1～6 个核苷酸，由 10～100 个左右重复单位串联组成，在整个基因组中分布广且密度高；DNA 复制时很容易通过链滑动导致拷贝数发生变化。</p>
+<p>由此得到一个重要推论：<strong>SSR 的突变率远高于单核苷酸位点</strong>，而且突变形式是拷贝数的整数倍变化。这一特性使 SSR 成为群体遗传学与法医学中极其有用的标记——多态性高、易于分型。它同时也解释了第九章 <a href="ch09_epigenetics.html#sec-9-8-3" class="quarto-xref"><span>小鼠 agouti 位点</span></a> 提到的”同一个基因型的小鼠毛色呈连续谱”：状态可以遗传，也可以在几代内漂变。微卫星不稳定性的病理后果也很明确：错配修复缺陷的肿瘤（林奇综合征）表现出广泛的微卫星不稳定性（microsatellite instability，MSI），因为滑动产生的插入缺失本来该由错配修复系统纠正。</p>
+</section>
+</section>
+<section id="sec-10-4" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-4">化学与物理诱变因素</h2>
+<section id="sec-10-4-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-1">碱基类似物</h3>
+<p>前面两节讲的都是细胞内部自发的损伤。外源因素同样能提高突变率，它们统称<strong>诱变剂</strong>（mutagen）。第一类诱变剂是碱基类似物：结构与正常碱基相似，能被 DNA 聚合酶当成正常底物掺入，但更容易发生错配。</p>
+<p><strong>5-溴尿嘧啶</strong>（5-bromouracil，5BU）是胸腺嘧啶的类似物，5 位上的甲基换成了溴。它有两个互变异构体：一个倾向与腺嘌呤配对，另一个倾向与鸟嘌呤配对。掺入后的复制因此可能把 A·T 变成 G·C，或者反向。</p>
+<p><strong>2-氨基嘌呤</strong>（2-aminopurine，2-AP）是腺嘌呤的类似物。它既能与胸腺嘧啶配对，也能与胞嘧啶配对，因此可能引起 A·T 与 G·C 之间的转换。</p>
+<p>碱基类似物这一类诱变剂的共同点值得强调：它们本身并不破坏 DNA，而是<strong>利用了配对规则的化学可塑性</strong>。回想第三节讲过的互变异构化——5BU 与 2-AP 之所以有效，正是因为它们比天然碱基更容易采取稀有的互变异构形式。这两类机制的原理是同一条。</p>
+</section>
+<section id="sec-10-4-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-2">羟基化试剂</h3>
+<p>第二类是羟基化试剂，以羟胺（hydroxylamine）为代表。胞嘧啶被羟基化之后，氢键给体与受体的位置改变，转而与腺嘌呤配对；DNA 复制之后引入 C·G 到 T·A 的转换。</p>
+<p>这类试剂的特点是<strong>高度专一</strong>：羟胺主要修饰胞嘧啶，因此诱发的突变类型也集中。它在实验遗传学里的价值正在于这种专一性——想要专门研究某一类转换时，羟胺是最直接的工具。</p>
+</section>
+<section id="sec-10-4-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-3">烷化剂</h3>
+<p>第三类是烷化剂，最常提到的是<strong>甲基磺酸乙酯</strong>（ethyl methanesulfonate，EMS，又称乙基甲磺酸酯）。它给鸟嘌呤的 O6 位加上一个乙基，使修饰后的鸟嘌呤在复制时与胸腺嘧啶配对，最终产生 G·C 到 A·T 的转换。EMS 是目前实验遗传学中最常用的化学诱变剂之一。</p>
+<p>这个机制有一个需要单独说明的特点：O6-烷基鸟嘌呤是一个<strong>没有引起 DNA 链扭曲</strong>的损伤。细胞里负责识别”结构异常”的修复系统未必能发现它，它主要靠一类专门的蛋白——O6-甲基鸟嘌呤-DNA 甲基转移酶（MGMT）——直接把烷基转移到蛋白自身的半胱氨酸上而”自杀式”地解除损伤。这类修复不切 DNA、不补 DNA，是修复系统里最特殊的一支。</p>
+</section>
+<section id="sec-10-4-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-4">脱氨基试剂</h3>
+<p>第四类是脱氨基试剂，以亚硝酸（nitrous acid）为代表。它把腺嘌呤变成次黄嘌呤（与胞嘧啶配对），产生 A·T 到 G·C 的转换；把胞嘧啶变成尿嘧啶（与腺嘌呤配对），产生 C·G 到 T·A 的转换。</p>
+<p>亚硝酸诱变与第二节讲的自发脱氨基在化学上是同一件事，区别只是速率：自发脱氨基在体温与中性 pH 下很慢（每个细胞每天约 100 处胞嘧啶脱氨基），亚硝酸把它提高到可以直接做实验的水平。<strong>诱变剂基本都是把某条自发反应加速。</strong> 这一点可以作为整节的一条总纲。</p>
+</section>
+<section id="sec-10-4-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-5">加成物</h3>
+<p>第五类是能与碱基形成共价加成物（adduct）的化合物，代表是黄曲霉毒素 B1（aflatoxin B1）。它与鸟嘌呤的 N7 位形成加成物；这个加成物不稳定，可以从 DNA 骨架上脱落，留下一个脱嘌呤位点。</p>
+<p>这一条把两种机制连在了一起：加成物本身阻断 DNA 复制与转录，加成物脱落后又变成第二节讲过的 AP 位点。<strong>同一个化合物通过两条路径致病：一条是”停”，一条是”错”。</strong></p>
+</section>
+<section id="sec-10-4-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-6">嵌入剂</h3>
+<p>第六类是嵌入剂（intercalating agent），以吖啶（acridine）类染料与原黄素（proflavin）为代表。它们是扁平的多环分子，可以插入 DNA 相邻碱基对之间。</p>
+<p>嵌入的后果是机械性的：复制时模板链上多出一个”假碱基”，聚合酶会在这位点上多插入一个核苷酸；或者聚合酶跳过它，少插入一个。结果是一次复制引入一个碱基对的插入或缺失。在编码区，一个碱基对的插入或缺失会造成<strong>移码</strong>（frameshift），因为阅读框被整体挪动了一个位置。因此嵌入剂引起的是碱基的插入或缺失，而不是碱基的替换——这与前面几类诱变剂造成点突变的情形不同。</p>
+<p>嵌入剂与前五类诱变剂的差别值得单独指出。前五类改变化学键或碱基的化学结构，属于<strong>化学损伤</strong>；嵌入剂不改变任何化学键，只改变 DNA 的几何形状，属于<strong>构象干扰</strong>。因此它产生的突变类型是插入缺失，而不是碱基替换——这与第三节讲过的链滑动在后果上同类，只是机制不同。</p>
+</section>
+<section id="sec-10-4-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-4-7">紫外线与电离辐射</h3>
+<p>物理因素同样是诱变剂，主要有两条。</p>
+<p><strong>紫外线</strong>（ultraviolet，UV）使相邻的嘧啶形成共价连接，主要有两种产物：<strong>环丁烷嘧啶二聚体</strong>（cyclobutane pyrimidine dimer，CPD，其中最常见的是 TT 二聚体）与 <strong>6-4 光产物</strong>（6-4 photoproduct）。二聚体使 DNA 双螺旋局部变形，阻断复制与转录；修复时可能发生错误，例如把 TT 读成 TC，产生转换。紫外线因此是皮肤癌的主要环境诱因之一。</p>
+<p><strong>电离辐射</strong>（X 射线、γ 射线）能量高得多，能直接打断 DNA 骨架，造成<strong>单链断裂</strong>（single-strand break，SSB）与<strong>双链断裂</strong>（double-strand break，DSB）。双链断裂的修复难度最大，因为它把两条链的信息同时破坏了；未正确修复的双链断裂往往引起大片段的变异——这正是第八节要讲的染色体结构变异的主要来源之一。</p>
+<p>这里要补一条重要的分寸：相对于自然界中的射线，人工施加的高剂量紫外或 X 射线会引起更多更严重的突变。这句话提醒的是剂量关系——<strong>诱变剂的作用是剂量的函数，不存在”有或无”的界限</strong>。紫外与电离辐射在低剂量下由修复系统处理，高剂量下则超出修复能力，这正是损伤—修复—突变这条漏斗在极端条件下的表现。</p>
+</section>
+</section>
+<section id="sec-10-5" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-5">DNA 损伤修复</h2>
+<section id="sec-10-5-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-1">损伤、修复与突变的关系</h3>
+<p>把前面三节讲的损伤来源与后面要讲的修复机制串起来，中间需要一个明确的判据。全章最重要的一条判据是：<strong>没有成功修复的损伤与错配才会成为突变。</strong></p>
+<p>这句话可以反过来读：每一次突变都意味着某处修复失败了。因此讨论任何一种突变，都应该能指出它对应哪一类损伤、哪一套修复机制、以及修复为什么没起作用。这条判据也解释了修复系统的进化意义——修复不是为了防止损伤（损伤由化学规律决定，无法阻止），而是为了把损伤转化为突变之前把它处理掉。</p>
+<p>把损伤类型与修复通路一一对应，可以列成一张总览：</p>
+<ul>
+<li>脱氨、碱基类似物、氧化、甲基化等<strong>小规模碱基改变</strong> → 碱基切除修复（BER）</li>
+<li>嘧啶二聚体、较大加成物等<strong>使 DNA 螺旋变形的损伤</strong> → 核苷酸切除修复（NER）</li>
+<li>复制错误、插入缺失环等<strong>碱基配对错误</strong> → 错配修复（MMR）</li>
+<li>单链断裂 → 单链断裂修复</li>
+<li>双链断裂 → 非同源末端连接（NHEJ）或同源重组（HR）</li>
+</ul>
+<p>这里还有一条容易被忽略的时间维度：损伤发生在”复制叉受阻时”与发生在”复制叉之外”，细胞的处理方式不同——前者对应跨损伤合成与同源重组，后者对应 NHEJ。<strong>同一种损伤，在细胞周期的不同阶段，细胞的处理方式不同。</strong> 这是第五、六小节的核心。</p>
+</section>
+<section id="sec-10-5-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-2">碱基切除修复</h3>
+<p><strong>碱基切除修复</strong>（base excision repair，BER）处理的是单个碱基的化学改变，步骤分四步。</p>
+<p>第一步，<strong>DNA 糖苷酶</strong>（DNA glycosylase）识别有问题的碱基，并把碱基从糖苷键上切下来，形成一个脱嘌呤或脱嘧啶位点（AP 位点）。不同的糖苷酶识别不同类型的问题碱基——尿嘧啶糖苷酶认 U，8-氧鸟嘌呤糖苷酶（OGG1）认 8-oxoG，3-甲基腺嘌呤糖苷酶认 3mA。<strong>专一性在这一层就已经分配好了</strong>，与第二节讲过的”不同损伤需要不同识别方式”完全对应。</p>
+<p>第二步，<strong>AP 内切酶</strong>（AP endonuclease）与磷酸二酯酶切除 AP 位点的戊糖与磷酸，形成一个单碱基缺口。</p>
+<p>第三步，DNA 聚合酶以另一条链作为模板合成新的核苷酸。</p>
+<p>第四步，DNA 连接酶把切口（nick）连接起来，完成修复。</p>
+<p>BER 的设计逻辑是”只动一个碱基”：损伤范围小，修复范围也小，代价最低。这与下一小节的 NER 形成对照。</p>
+</section>
+<section id="sec-10-5-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-3">核苷酸切除修复</h3>
+<p><strong>核苷酸切除修复</strong>（nucleotide excision repair，NER）处理的是 BER 无法处理的大损伤，最典型的是嘧啶二聚体与大型加成物。这些损伤的特点是让 DNA 双螺旋局部变形，细胞识别它们的依据正是这种变形，而不是碱基本身。</p>
+<p>步骤同样分四步：核酸内切酶在损伤位点两侧引入切口；随后损伤的 DNA 片段被 DNA 解旋酶驱离；DNA 聚合酶利用另一条链补齐缺失的片段；DNA 连接酶把切口连起来，完成修复。</p>
+<p>与 BER 的差别只有一处：切除的范围。BER 切一个碱基，NER 切一段寡核苷酸。这个差别带来两个后果。其一，NER 的代价更高，需要重新合成几十个核苷酸；其二，NER 的适用范围更广——它不关心损伤的化学本质，只关心”这里 DNA 形状不对”。</p>
+<p>真核生物中 NER 过程有更多多功能特化的蛋白质参与。例如 XPC 负责识别损伤，XPF–ERCC1 与 XPG 负责在两侧切口，TFIIH 提供解旋酶活性。这一点值得强调，它的意义在于说明真核的修复不是一条单线通路，而是若干个可以相互替代的亚通路——这一点在临床上有直接对应：着色性干皮病（xeroderma pigmentosum）的不同互补组对应 NER 通路上不同基因的突变，患者对紫外线极度敏感、皮肤癌风险极高。</p>
+</section>
+<section id="sec-10-5-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-4">错配修复</h3>
+<p><strong>错配修复</strong>（mismatch repair，MMR）校正的是新合成 DNA 子链中的错误，而不是化学损伤。它要解决的核心难题是：<strong>怎样知道哪一条链是”新的”？</strong> 两条链的序列本来就该互补，一个错配摆在眼前，MMR 必须判断是左边错了还是右边错了。</p>
+<p>细菌的答案是<strong>甲基化</strong>。大肠杆菌的 Dam 甲基转移酶给 GATC 序列的腺嘌呤加上甲基，但这个过程有滞后：DNA 复制之后的一小段时间里，新合成链上的 GATC 还没有来得及甲基化，于是出现半甲基化状态。MutS 识别 DNA 中的错配，MutL 与 MutH 识别新合成的链（依据正是半甲基化的 GATC），并通过核酸酶活性把新合成的 DNA 链局部移除，再由聚合酶重新合成。</p>
+<p>真核生物不用甲基化作路标，而是靠<strong>滑动钳的朝向</strong>。真核的 MutS 同源物是 MSH2–MSH6（识别小错配）与 MSH2–MSH3（识别插入缺失环），MutL 同源物是 MLH1–PMS2。PCNA 是滑动钳，它在复制叉上有一个确定的朝向，MLH1–PMS2 通过与 PCNA 的相互作用被带到<strong>新合成链</strong>上，于是定向地只在子链上切口。这条机制可以概括为”通过滑动钳的朝向判断新合成的 DNA 链”。</p>
+<p>这个差别值得注意：细菌用化学标记（甲基化），真核用几何信息（滑动钳朝向）。<strong>同一个逻辑问题的两种解法，各自与细胞的其他结构相容。</strong> 真核没有 Dam 式的滞后甲基化机制（真核的 DNA 甲基化是 CpG 型的，而且由 DNMT1 紧随复制维持），所以它必须换一个路标。</p>
+<p>MMR 的生理意义有两层。其一，它把复制的保真度从聚合酶校对的基础上再提高一个数量级左右——校对只能切掉刚掺入的错误，MMR 能处理已经延伸出去的错配。其二，它处理链滑动造成的插入缺失环，这正是第四节讲过的微卫星不稳定性的”刹车”。MMR 缺陷的肿瘤因此呈现 MSI 表型，这是临床上判断林奇综合征的关键指标。</p>
+</section>
+<section id="sec-10-5-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-5">跨损伤合成</h3>
+<p>前面四套机制都是”先把损伤修好，再继续复制”。但损伤不可能总在复制到来之前修好。<strong>跨损伤合成</strong>（translesion synthesis，TLS）就是为这种情况准备的应急方案。</p>
+<p>损伤没能及时修复时，DNA 复制会在损伤位点停滞。为了保障 DNA 复制的顺利进行，<strong>跨损伤 DNA 聚合酶</strong>接替常规的复制 DNA 聚合酶进行这一段的合成，之后再换回正常复制的 DNA 聚合酶。</p>
+<p>跨损伤聚合酶属于 Y 家族（如人类的 Pol η、Pol ι、Pol κ、Rev1）与 B 家族的 Pol ζ。它们有两个共同性质：没有 3′→5′ 校对活性，因此保真度低；活性位点更开阔，能容纳变形或加成的碱基。</p>
+<p>跨损伤聚合酶可以分成两类。有些可以识别特定的损伤，添加正确的碱基——典型例子是 Pol η 跨越环丁烷胸腺嘧啶二聚体时能正确插入两个 A，这是”正确型”；有些只能做出 “good guesses”，在损伤的位置插入可能正确的碱基——这是”猜测型”。这个区分很重要：<strong>TLS 不等于”随便插一个”</strong>，它是一组在保真度与前进能力之间做了不同权衡的酶。</p>
+<p>于是得到一条贯穿本节的判断。修复系统里存在两条路线：一条是”停下来修好再走”，准确但慢；一条是”先走过去再说”，快但可能出错。前者对应 BER、NER、MMR，后者对应 TLS。<strong>细胞在保真度与完整性之间做了一个明确的取舍：宁可带着损伤往前走，也不能让复制彻底停摆。</strong> 这个取舍的代价就是突变。</p>
+</section>
+<section id="sec-10-5-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-5-6">双链断裂修复</h3>
+<p>最严重的一类损伤是双链断裂。两条链同时断开，互补信息丢失，细胞必须依靠别的来源来修复。</p>
+<p><strong>非同源末端连接</strong>（non-homologous end joining，NHEJ）直接把断端接上。它”简单粗暴”，不要求序列同源，因此速度快，但会在 DSB 位点发生随机的碱基缺失与插入。<strong>同源重组</strong>（homologous recombination，HR）利用同源染色体或姐妹染色单体作为模板，对损伤位点进行精确修复。</p>
+<p>NHEJ 的核心蛋白是 <strong>Ku 蛋白</strong>（Ku70–Ku80 异源二聚体），它结合到断端并招募 DNA-PKcs，随后加工末端、填补缺口、连接。值得指出的是，Ku 蛋白同样参与抗原受体基因成熟过程中的 <strong>V(D)J 重组</strong>——这是同一套机器被挪用到另一个生理过程中：免疫系统故意制造双链断裂，再用 NHEJ 把它接上，从而在有限的一段序列里产生几乎无穷多种抗体与 T 细胞受体。</p>
+<p><strong>选择 NHEJ 还是 HR，取决于处理 DSB 的核酸酶</strong>。判据是：在 S 期与 G2 期，介导 HR 修复的核酸酶活性更高，占主导地位，因而这两个阶段主要通过 HR 修复。同时 HR 需要另一条靠近的同源染色体才能进行；有丝分裂 S 期 DNA 复制后，两条姐妹染色单体通过着丝粒在一起，为 HR 的发生提供了便利。</p>
+<p>这个逻辑非常干净。G1 期细胞只有两条分开的同源染色体，且没有姐妹染色单体，HR 缺乏可用模板，NHEJ 成为唯一选择；S/G2 期有了姐妹染色单体，HR 既可用又有更高的酶活性，于是成为主导。<strong>细胞周期的阶段直接决定了修复策略，而策略又决定了突变的后果</strong>——同样的双链断裂，在 G1 期修复更可能留下插入缺失，在 S/G2 期修复更可能无痕。</p>
+<p>HR 通路的所有步骤中，<strong>链侵入</strong>（strand invasion）是最难自发发生的一步，需要 RecA/Rad51 蛋白的协助进行。下一节讲减数分裂重组时会看到，同一个步骤在那里再次出现，而且是整个减数分裂重组的关键。</p>
+</section>
+</section>
+<section id="sec-10-6" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-6">减数分裂重组的分子机制</h2>
+<section id="sec-10-6-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-6-1">重组的起点：Spo11 催化的双链断裂</h3>
+<p>第四章 <a href="ch04_linkage_recomb.html#sec-4-2-4" class="quarto-xref"><span>交换的分子机制</span></a> 已经从遗传学角度讨论过交换的分子机制，但当时只能给出”交换需要 DNA 断裂”这个层面的推断。现在可以把这条链补完。</p>
+<p>减数分裂重组是减数分裂过程中的关键步骤，通过同源染色体联会发生，并且倾向于发生在非姐妹染色单体之间。这里用的是”倾向于”而不是”只”——这一点值得注意，因为它解释了为什么减数分裂重组能在两条同源染色体之间交换信息，而不是在姐妹染色单体之间做无意义的交换。</p>
+<p><strong>减数分裂过程中 Spo11 复合物催化 DSB 的形成，促进重组的发生。</strong> Spo11 是一种拓扑异构酶样的蛋白，它像 DNA 拓扑异构酶 II 一样切断 DNA，但留下一个与 DNA 5′ 端共价连接的蛋白中间体，随后被切除，留下 3′ 单链尾巴。这个断裂是<strong>主动制造的</strong>，不是损伤的副产物——这一点把减数分裂重组与上一节的 DSB 修复彻底区分开：细胞用同一类 DNA 断裂，一处是事故，一处是程序。</p>
+<p>由此可以得到一条重要的统一视角：<strong>第四章讲的交换与本章讲的双链断裂修复，用的是同一套分子机器。</strong> Rad51 与 RecA、链侵入、分支迁移、Holliday 结——这些名词在两条通路上都会出现。差别在于双链断裂由谁制造、模板是谁、结果被允许成什么。</p>
+</section>
+<section id="sec-10-6-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-6-2">链侵入与两条下游通路</h3>
+<p>DSB 形成之后，3′ 单链尾巴被 RPA 包被，再由 Rad51（以及减数分裂特异的 DMC1）替换，形成核蛋白丝。核蛋白丝在同源染色体上搜索序列相同的区域，找到之后<strong>链侵入</strong>（strand invasion）——入侵链与被入侵的 dsDNA 配对，形成 D 环（displacement loop），并以被入侵的 dsDNA 为模板进行复制。</p>
+<p>入侵之后有两条可能的下游途径。</p>
+<p><strong>合成依赖退火模型</strong>（synthesis-dependent strand annealing，SDSA）：新合成的链被释放，回到原来断裂的分子上，与另一侧的断端退火。结果是<strong>两条染色体之间不发生交换</strong>。</p>
+<p><strong>双链断裂修复模型</strong>（double-strand break repair，DSBR）：入侵链不释放，第二个断端也被捕获，形成 <strong>double Holliday junction</strong>（双 HJ）。双 HJ 的消解方式决定是否发生染色体交换（crossover）。</p>
+<p>这两条通路的关系值得单独说明：它们都以链侵入开始，分岔点在”入侵链是否被释放”。SDSA 的产物是<strong>基因转换</strong>（gene conversion）而不伴随交换；DSBR 的产物取决于双 HJ 怎么解离，可能是交换也可能只是基因转换。第四章 <a href="ch04_linkage_recomb.html#sec-4-2-3" class="quarto-xref"><span>交换发生在四线期</span></a> 讲过”交换发生在四线期”，本节给出的正是它的分子解释——两条非姐妹染色单体各发生一次断裂并互相侵入，所以最终只有两条染色单体参与交换。</p>
+</section>
+<section id="sec-10-6-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-6-3">双 Holliday 结的解离与交换</h3>
+<p>双 HJ 怎样解离决定交换是否发生。</p>
+<p>两条 DNA 链在每组箭头所示位置发生 DSB 并交换后连接。如果一边是中间断开（黄色箭头），另一边是上下外侧（绿色箭头）断开，就会发生染色体交换（crossover）；如果两边都是按照相同的方式断开再连接，那么不会发生交换。</p>
+<p>关键在于：Holliday 结是一个四链交叉结构，它可以在两个方向上被切开。<strong>只有两个结按相反方向切开，产物才是交换型；两个结按相同方向切开，产物是非交换型。</strong> 承担这一切割的是一类专门的核酸酶，称为 HJ 解离酶（resolvase），在细菌中是 RuvC，在真核中包括 GEN1、MUS81–EME1 等。</p>
+<p>这条机制也解释了第四章 <a href="ch04_linkage_recomb.html#sec-4-3-3" class="quarto-xref"><span>重组率的上限</span></a> 讲过的”重组率上限”：一次交换事件在一个二价体上只涉及四条染色单体中的两条，另外两条永远是亲本型；同时交换与不交换的两种解离方式并存，说明<strong>交换不是链侵入的必然结果，而是解离方式的一个分支</strong>。</p>
+</section>
+<section id="sec-10-6-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-6-4">基因转换</h3>
+<p>基因转换（gene conversion）是重组的另一个重要产物，它指的是异源双链 DNA 错配的核苷酸对在修复校正过程中，一个等位基因变为它的另一个等位基因的现象。</p>
+<p>机制是这样的。链侵入形成异源双链体（heteroduplex）区域——这段双链的一条链来自这条染色体，另一条链来自那条染色体。如果两条同源染色体在这个区域有序列差异，异源双链体里就会出现错配。随后错配修复系统进来”纠正”这个错配，<strong>但它无从知道哪一条链是对的</strong>，只能选一条链作为模板去改另一条。结果是一个等位基因变成了另一个等位基因。</p>
+<p>一个直观的例子是：杂合体 Bb 在异源双链体区域经错配修复后，可能变成 BB 或 bb。第四章 <a href="ch04_linkage_recomb.html#sec-4-6-6" class="quarto-xref"><span>四分子中的意外：基因转换</span></a> 已经从四分子分析的角度讨论过这个”意外”——3:1 或 1:3 的分离比，本节给出的是它的分子解释。</p>
+<p>这里有一个必须单独强调的差别：<strong>与有丝分裂中的 MMR 不同，减数分裂中 MMR 不区分新旧链，而是随机选择一条链作为模板修复另一条链。</strong> 这一点是基因转换得以发生的前提。回想第五节讲过的 MMR：它在有丝分裂里之所以有意义，是因为必须定向地校正”新合成链”，否则会把正确的模板改错。减数分裂重组的语境完全不同——异源双链体的两条链来自两条同源染色体，没有新旧之分，因此 MMR 的定向性在这里被主动取消。<strong>同一套酶，在不同的生理语境下被赋予不同的行为。</strong></p>
+<p>双链断裂修复模型与合成依赖退火模型都会形成异源双链体，因此两条通路都能产生基因转换——<strong>基因转换是重组的共同副产物，交换则只是其中一条通路的分支结果。</strong></p>
+</section>
+<section id="sec-10-6-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-6-5">分支迁移</h3>
+<p>异源双链体区域的大小决定了基因转换的频率与长度，而它可以被主动扩大。</p>
+<p><strong>分支迁移</strong>（branch migration）指 Holliday 结的交叉点沿 DNA 移动。部分重组相关蛋白利用 ATP 水解释放的能量催化分叉的迁移，使得异源双链体区域显著延长至几千 bp，增加基因转换发生的可能性。</p>
+<p>Holliday 结有两种构象：开放形式与闭合形式的 Holliday Junction。分支迁移只能在开放形式上进行，因此需要解旋酶类蛋白先把结撑开，再推动它移动。</p>
+<p>这一节把重组的三个量连成了一条因果链：链侵入决定异源双链体的<strong>位置</strong>，分支迁移决定它的<strong>长度</strong>，而长度决定异源双链体里有多少个可能错配的位点，从而决定基因转换的<strong>概率与长度</strong>。第四章 <a href="ch04_linkage_recomb.html#sec-4-3-4" class="quarto-xref"><span>遗传图距与物理距离</span></a> 讨论过遗传图距与物理距离不严格对应的原因之一，正是基因转换——它可以在没有任何交换的情况下改变等位基因的分离比。</p>
+</section>
+</section>
+<section id="sec-10-7" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-7">染色体结构变异</h2>
+<section id="sec-10-7-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-1">结构变异的类型与来源</h3>
+<p>前面几节讨论的损伤、错配与修复都发生在碱基与短片段的尺度上。当损伤与修复的失败累积到染色体水平，就出现<strong>染色体畸变</strong>（chromosomal aberration）。第三章 <a href="ch03_chromosome_theory.html#sec-3-2-6" class="quarto-xref"><span>结构变异：缺失、重复、倒位与易位</span></a> 已经给出过四类结构变异的定义，本节把机制补上。</p>
+<p>先看分类。<strong>染色体数目变异</strong>指一条或几条甚至整套染色体的丢失或增加；<strong>染色体结构变异</strong>指一条或几条染色体内部序列重新组织。</p>
+<p>四类结构变异：</p>
+<ul>
+<li><strong>缺失</strong>（deletion）：染色体或 DNA 分子发生部分丢失的现象。</li>
+<li><strong>倒位</strong>（inversion）：某一染色体发生两次断裂后，两个断裂点之间的片段旋转 180° 后重接，造成染色体上基因顺序重排的过程。</li>
+<li><strong>重复</strong>（duplication）：染色体增加了与本身相同的部分区段的现象。</li>
+<li><strong>易位</strong>（translocation）：一条染色体的一个片段转接到染色体组中另一条染色体上。</li>
+</ul>
+<p>它们的共同来源是<strong>染色体双链断裂</strong>。第五节讲过，DSB 可以由电离辐射、活性氧、复制叉崩溃等造成；细胞若用 NHEJ 把断端直接接上，就可能把错误的端点接在一起，从而产生缺失、倒位、重复或易位。所以结构变异不是一类独立的机制，而是双链断裂错误修复的后果。</p>
+</section>
+<section id="sec-10-7-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-2">非等位交换</h3>
+<p>第二条来源是<strong>非等位交换</strong>（non-equal crossover），又称<strong>异位重组</strong>（ectopic recombination）。</p>
+<p>正常的交换发生在两条同源染色体的对应位置。非等位交换则发生在<strong>不同位置</strong>的相似序列之间——两条染色体在联会时没有对齐，或者两个不相关的位点因为序列相似而错误配对。交换的结果是其中一条染色体多出一段，另一条少一段。</p>
+<p>这里有两个问题：为什么会发生非等位交换？什么样的区域容易发生非等位交换？答案是<strong>简单重复序列（SSR）与转座元件（transposable element）</strong>。这两类序列在基因组里有大量拷贝，序列彼此相似，联会时容易找错对象。下一节会讲，转座元件因此成了结构变异的重要来源——它同时是插入突变的来源与异位重组的底物。</p>
+<p>从这一点可以引出一条贯穿本章的判断：<strong>重复序列是基因组的结构风险。</strong> 它们为链滑动、非等位交换与转座提供底物，因此是变异的高发区。第五章 <a href="ch05_DNA_genome.html#sec-5-4-3" class="quarto-xref"><span>基因组的组织：基因密度与重复序列</span></a> 讲过基因密度与重复序列的分布；本节给出的是这个分布的变异后果。</p>
+</section>
+<section id="sec-10-7-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-3">缺失</h3>
+<p>缺失的遗传学效应取决于缺失的位置、大小与剂量状态。</p>
+<p>大多数情况下缺失可能没有什么影响，比如发生在基因间区，或者缺失处于杂合状态。</p>
+<p><strong>纯合缺失突变体</strong>（Del/Del 或 Del/Y，Del 表示携带大片段缺失的染色体）：个体生存必需基因缺失致死；缺失区域越大，致死的可能性越大。</p>
+<p><strong>杂合缺失突变体</strong>（Del/+）：会出现<strong>单倍剂量不足</strong>（haploinsufficiency）——剩下的一个野生型拷贝产生的产物不够用。另一条野生型染色体上对应的基因拷贝对突变更敏感。</p>
+<p>这里有两个层次要分清。第一层是”缺失是否影响表型”，答案是通常不影响，因为大多数缺失落在基因间区。第二层是”一旦影响，为什么这么严重”，答案是剂量：缺失直接改变了基因的拷贝数，而拷贝数与表达量之间通常不是线性关系——半数剂量往往达不到半数功能。</p>
+<p>缺失还有一个容易被忽略的遗传学后果：它改变了遗传图距。<strong>在 Del/+ 杂合体中，发生缺失的区域在减数分裂 I 期染色体联会配对时形成缺失环，环内不发生重组</strong>，因此缺失区域的基因在遗传作图时无法区分，因而不能确定缺失环中基因之间的遗传图距；同时缺失区域两端的基因之间的遗传图距会低估基因之间的实际距离。</p>
+<p>这条推论很有意思：缺失本身是染色体层面的变异，却直接干扰了遗传作图。它提醒我们，遗传图距是重组事件的计数，而不是物理距离的度量（<a href="ch04_linkage_recomb.html#sec-4-3-4" class="quarto-xref"><span>遗传图距与物理距离</span></a> ）——任何改变重组机会的结构变异，都会让图距失真。</p>
+</section>
+<section id="sec-10-7-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-4">重复</h3>
+<p>重复按排列方式分两类：<strong>串联重复</strong>（tandem duplication），重复区段紧邻原区段，可以是相同方向也可以是相反方向；<strong>非串联重复</strong>（non-tandem duplication），重复区段插在基因组别处。</p>
+<p>重复的表型效应可以用一个提问引出：又没缺什么片段，重复可能有什么危害呢？答案是<strong>基因表达量超出正常剂量也可能导致异常表型</strong>。</p>
+<p>最经典的例子是果蝇的 <strong>Bar 眼</strong>。果蝇 X 染色体 16A 区域的重复使得下一个基因的增强子位于第二个重复拷贝之前，导致 <strong>Bar 基因</strong>的过高表达，形成棒状眼。这个例子的机制值得细看：它不是”多一份拷贝所以多一份产物”那么简单，而是<strong>重复改变了顺式调控元件与基因的相对位置</strong>——增强子原本只作用于一份拷贝，重复之后它落在第二份拷贝的上游，于是两份拷贝都受它调控。第八章 <a href="ch08_gene_regulation.html#sec-8-6-3" class="quarto-xref"><span>增强子的定义与三种鉴定</span></a> 讲增强子时强调过”距离无关”是有前提的，这个例子正好说明前提被破坏时会发生什么。</p>
+<p>重复区域本身又成了下一轮非等位交换的底物。一个经典的例子是<strong>双棒眼</strong>（double Bar）：重复区域内的非等位交换导致重复区域拷贝数进一步增加，Bar 基因的表达量更高，眼睛进一步变窄。<strong>重复创造了新的重复底物，于是拷贝数变异变成一个自我放大的过程。</strong> 这条机制在第九小节讲拷贝数变异时会再次出现。</p>
+</section>
+<section id="sec-10-7-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-5">倒位</h3>
+<p>倒位按着丝粒的位置分两类：<strong>臂间倒位</strong>（pericentric inversion），倒位区段跨越着丝粒；<strong>臂内倒位</strong>（paracentric inversion），倒位区段在一条臂内，不涉及着丝粒。</p>
+<p>倒位看上去似乎无害：跟缺失与重复相比，它不多不少，刚刚好。但这个直觉是错的：<strong>倒位可能破坏已有的基因结构</strong>——如果两个断裂点落在基因内部或调控序列上，倒位就直接破坏了这些序列。</p>
+<p>倒位更重要的效应出现在减数分裂。<strong>发生倒位的区域在减数分裂 I 期染色体联会配对时形成倒位环</strong>，环内发生重组会产生严重的后果。</p>
+<p>以臂间倒位为例。倒位杂合子在减数分裂 I 期形成倒位环后，若环内发生一次交换，产生的四条染色单体中有两条是重组型。这两条重组型染色单体同时携带<strong>重复与缺失</strong>——因为倒位环内的交换把两份不同的片段接到了同一条染色单体上。</p>
+<p>臂内倒位的情形更极端。环内交换产生的两条重组型染色单体是<strong>双着丝粒染色体</strong>（dicentric）与<strong>无着丝粒染色体</strong>（acentric）。前者有两个着丝粒，在后期 I 会被拉向两极而断裂；后者没有着丝粒，不能附着纺锤丝，会被丢失。</p>
+<p>因此结论是：如果倒位环内发生重组，重组型配子染色体会携带缺失与重复，与其他正常配子形成的合子很有可能由于多个基因的剂量异常而死亡，无法发育成正常的成体。<strong>由于只有亲本型配子能够传给后代，倒位表现为重组抑制，同时会导致杂合子生育力降低。</strong></p>
+<p>这里有一个容易混淆的地方需要说清。倒位抑制重组的原因不是”环内不发生重组”——环内是发生交换的。真正的原因是<strong>环内交换产生的重组型产物本身不可存活</strong>，于是后代中只剩下亲本型。缺失环则相反，环内确实不发生重组（因为缺失的区段没有配对的对象）。这两种”重组抑制”机制不同，结论却相似。</p>
+</section>
+<section id="sec-10-7-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-6">易位</h3>
+<p><strong>同其他染色体结构变异类似，易位大多数情况下并不会影响个体的生长发育，除非易位的断裂点刚好破坏了某个基因的结构或调控序列。</strong></p>
+<p>易位最著名的病理后果是<strong>基因融合</strong>。最典型的例子是白血病：白血病由造血干／祖细胞在发育成熟过程中的不同阶段发生分化阻滞、凋亡障碍和恶性增殖引起的一组异质性造血系统恶性肿瘤；易位导致两个基因的编码序列被接到一起，编码的融合蛋白扰乱细胞正常分裂。这条机制与第八章讲过的转录调控完全不同：它不改变表达量，而是<strong>产生了一个新的蛋白质</strong>。</p>
+<p>易位更大的遗传学后果出现在减数分裂。<strong>纯合子中易位染色体的联会配对正常；杂合子中易位染色体的联会异常</strong>，形成<strong>十字形环</strong>（cruciform）。</p>
+<p>易位杂合子在减数分裂时，十字形结构按三种方式分离：</p>
+<ul>
+<li><strong>Adjacent-1（相邻型 1）</strong>：相邻的非同源染色体移向同一极；同源着丝粒移向相反两极，得到两个染色体组成不平衡的配子。</li>
+<li><strong>Adjacent-2（相邻型 2）</strong>：同源染色体移向同一极，违反了减数分裂 I 中同源染色体应分离的原则，发生的概率较小，得到的配子染色体组成同样是不平衡的。</li>
+<li><strong>Alternative（交替型）</strong>：易位染色体移向同一极，正常的染色体移向另一极，得到的两种配子染色体组成平衡。</li>
+</ul>
+<p>三种分离方式可以用易位杂合子在减数分裂时形成的十字形结构来区分：Adjacent-1 是十字的上下两臂分开，Adjacent-2 是左右两臂分开，Alternative 是交错分开。</p>
+<p>易位染色体中着丝粒分离异常导致产生的配子染色体组成不平衡，部分基因缺失而另外一部分基因重复，形成的合子很有可能不能存活。只有不到 50% 通过 Alternate 模式分离的配子是平衡的，导致杂合子生育力明显降低。在玉米里可以直观地看到：易位杂合子植株的穗上籽粒稀疏——<strong>育性降低在植物里就表现为穗上籽粒稀疏</strong>；同样的表现在动物里对应的是反复流产。</p>
+<p>易位杂合子测交时还有一个特殊的遗传学现象：由于只有 Alternate 型分离模式能产生平衡的配子（WT1+WT2；易位 1+易位 2），使得不同染色体上的基因座表现出<strong>假连锁</strong>（pseudo-linkage）。这一点特别值得理解：两个本来位于不同染色体上的基因，在易位杂合子里表现为连锁，因为不平衡的配子被淘汰，只剩下同时携带”两条正常染色体”或”两条易位染色体”的配子。<strong>它不是真实的连锁，而是配子选择造成的统计假象</strong>——与倒位的”重组抑制”是同一类现象。</p>
+</section>
+<section id="sec-10-7-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-7-7">罗伯逊易位</h3>
+<p><strong>罗伯逊易位</strong>（Robertsonian translocation）是一种特殊类型的交互易位：两个端着丝粒染色体在着丝粒处发生断裂以后，一个染色体的长臂与另一条染色体的短臂发生交换，结果形成一个中着丝粒染色体和一个由两个短臂愈合而成的较小染色体（几乎不含基因）。后者在减数分裂过程中丢失，并且在丢失以后，对带有该易位染色体的个体没有明显的影响。</p>
+<p>罗伯逊易位的临床意义来自它与<strong>唐氏综合征</strong>（Down syndrome）的联系。约 4% 的唐氏综合征病例源于罗伯逊易位，常见的是 14 号与 21 号染色体之间的 t(14q21q) 易位。具体来说，携带 t(14q21q) 的表型正常个体，在形成配子时若按 Adjacent-1 方式分离，会产生同时携带 14q21q 与 21 号染色体的配子；这个配子与正常配子结合后，受精卵含有一条正常的 14 号染色体、两条正常的 21 号染色体与一条 14q21q，实际上拥有三份 21 号染色体长臂，于是发育成唐氏综合征。</p>
+<p>唐氏综合征的临床表型可以逐项列出：所有患者都有一定程度的发育迟缓与特征性面容；常见的表现包括行为/精神表现（注意力缺陷/多动症、自闭症谱系）、甲状腺功能减退、阻塞性睡眠呼吸暂停、听力损失、复发性中耳炎、屈光不正与斜视、眼科疾病（白内障、圆锥角膜）、心脏疾病、肠胃疾病（乳糜泻、巨结肠）、血液疾病（白血病、缺铁性贫血）、自身免疫性疾病与肥胖等。文献中特别指出：“Fetuses with DS are at increased risk of miscarriage, and approximately 1 of 7, ranging studies have reported an increased risk of stillbirth.” 也就是说，21 三体的胎儿在宫内就有相当比例被淘汰——<strong>非整倍体的表型严重度与它的宫内致死率是同一件事的两面。</strong></p>
+</section>
+</section>
+<section id="sec-10-8" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-8">转座元件</h2>
+<section id="sec-10-8-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-1">转座元件的发现与定义</h3>
+<p>本章前面七节讲的变异来源都是”被动”的：损伤是化学规律造成的，复制错误是聚合酶保真度有限的代价，染色体断裂是修复失败的产物。转座元件（transposable element，TE）完全不同——它是一类<strong>主动</strong>制造变异的 DNA 序列。</p>
+<p>Barbara McClintock（1902–1992）在玉米中发现可移动遗传因子，并因此获得 1983 年诺贝尔生理学或医学奖，获奖理由是”for her discovery of mobile genetic elements”。这个工作最初被冷落了二十多年，因为它与当时”基因是染色体上固定位置的单位”这一共识直接冲突。回顾 TE 研究的范式转变，它的意义在于提醒：<strong>一个现象从”异常”变成”主流”，往往需要技术手段与认识框架同时到位。</strong></p>
+<p>转座元件是生物体内非游离的、能自主复制的并且能在基因组内移动位置的功能性 DNA 片段；长度一般在 100 bp～10 kb，拷贝数因类型而异。</p>
+<p>这个定义里的三个限定都值得咀嚼。“非游离”指它不是质粒或游离病毒，而是整合在染色体上的。“能自主复制”排除了单纯的插入序列。“能在基因组内移动位置”是它与所有其他序列的区别。</p>
+</section>
+<section id="sec-10-8-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-2">转座元件的普遍性与基因组大小</h3>
+<p>转座元件在不同类型的原核、真核生物中普遍存在。系统发育分析显示”TE 在几乎所有测序的物种中普遍存在”。</p>
+<p>它不只普遍，而且数量巨大。<strong>动物基因组中转座元件的占比与基因组大小线性相关；植物亦是如此。</strong> 这里有一个自然的追问：基因组多倍化为何不是最主要的原因？这个追问的答案在第九小节——多倍化确实能一次性把基因组加倍，但它在演化中发生的频率远低于转座元件的累积，因此转座元件才是基因组大小变异的主要来源。</p>
+<p>具体到人类，基于 T2T-CHM13 参考基因组，转座元件约占 46%，其中 I 类（逆转座元件）包括 LTR 逆转座子约 9%、LINE 约 21%、SINE 中的 Alu 约 13%、SVA 不足 1%；II 类 DNA 转座子约 3%。作为对照，蛋白编码序列只占约 3%。</p>
+<p>这组数字把第五章 <a href="ch05_DNA_genome.html#sec-5-4-4" class="quarto-xref"><span>大小、数目与复杂度的脱钩</span></a> 的 C 值悖论换了一个视角：<strong>基因组里绝大部分序列不是基因，而其中又有相当一部分是可移动的。</strong> 这与第九章讲过的”基因组大部分处于关闭状态”是同一件事的两个侧面——宿主必须持续压制这些元件，否则基因组稳定性无从谈起。</p>
+</section>
+<section id="sec-10-8-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-3">反转录转座子</h3>
+<p>转座元件按中间产物分成两大类。<strong>反转录转座子</strong>（retrotransposon，又称 retroelement）通过 RNA 中间产物转座；<strong>DNA 转座子</strong>（DNA transposon）以 DNA 为中间产物。</p>
+<p>证明反转录转座经过 RNA 中间体的是一个漂亮的实验。实验设计是：Ty1 原本在质粒上，且包含人工引入的内含子序列；转座到基因组后不含内含子序列。这说明 Ty1 转录生成的中间产物<strong>经过剪接</strong>才反转录为 cDNA 整合到基因组中——只有 RNA 才会被剪接，DNA 不会。这个实验的逻辑与第五章 <a href="ch05_DNA_genome.html#sec-5-1-3" class="quarto-xref"><span>纯化与酶解：艾弗里的排除法</span></a> 讲过的排除法是同一类：<strong>用一个只有 RNA 才有的加工痕迹作为路标，反推中间产物的化学本质。</strong></p>
+<p>反转录转座子的转座机制类似”复制—粘贴”：原本的 TE 拷贝不变，转录成 RNA，再由<strong>逆转录酶</strong>（reverse transcriptase，RT）反转录成 cDNA，最后由整合酶插入新的位点。拷贝数因此可以增加。</p>
+<p>LTR 逆转座子的结构与反转录病毒高度相似，都带长末端重复序列（long terminal repeat，LTR）与 gag、pol 基因。两者可以逐项比较：反转录病毒是能编码反转录酶的 RNA 病毒，病毒 RNA 基因组可反转录为病毒 DNA 并整合在宿主染色体中一同复制；反转录病毒编码病毒<strong>包膜</strong>（envelope）与<strong>衣壳</strong>（capsid）蛋白，可以组装成病毒颗粒，能够离开宿主细胞感染新的细胞，而反转录转座子缺乏部分功能基因，不具有感染其他细胞的能力。</p>
+<p>这个比较其实说的是同一件事：<strong>反转录转座子可以看作”留在细胞内的反转录病毒”</strong>，或者是”失去了出芽能力的内源性反转录病毒”。第九章讲过的内源性反转录病毒（ERV）在基因组中的存在正是这条关系的直接证据。</p>
+<p>非 LTR 逆转座元件包括 <strong>LINE</strong>（long interspersed nuclear element）与 <strong>SINE</strong>（short interspersed nuclear element）。LINE-1 是人类基因组中唯一仍具有自主转座活性的逆转座子，它自己编码 ORF1p 与 ORF2p（后者兼有内切酶与逆转录酶活性），通过”靶标引物逆转录”（target-primed reverse transcription，TPRT）完成插入。<strong>Alu</strong> 是最丰富的 SINE，约 300 bp，它不编码转座所需的蛋白，而是<strong>借用 LINE-1 的分子机器</strong>完成转座——这就是第八章讲过的”非自主”元件的含义。<strong>SVA</strong> 是另一种 SINE，约 2 kb，由 CCCTCT 重复、Alu 样区段、VNTR 与 SINE-R 组成。</p>
+</section>
+<section id="sec-10-8-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-4">DNA 转座子</h3>
+<p><strong>DNA 转座子以 DNA 为中间产物进行转座。</strong> 转座酶识别转座子两端的<strong>反向重复序列</strong>（inverted repeat，IR），切除转座子，转移到新的位点。</p>
+<p>这里有一个很好的追问：与逆转座元件相比，DNA 转座子在基因组中跳跃的机制类似”剪切—粘贴”，岂不是拷贝数没法增加？看原来的位置怎么修复！</p>
+<p>答案在供体位点的修复方式。转座之后，原来的位点用<strong>姐妹染色单体或同源的相同位置含有转座子的染色体</strong>修复，那么原来的位点仍旧含有转座子——拷贝数净增一个；若使用同源位置<strong>不含</strong>转座子的同源染色体修复，则供体位点不含转座子，才是真正的”剪切—粘贴”。</p>
+<p>这个机制的巧妙之处在于：DNA 转座子能不能增加拷贝数，取决于修复时选了哪个模板。<strong>同一种转座机制，因为宿主修复路径的选择不同，可以表现为剪切—粘贴也可以表现为复制—粘贴。</strong> 这与第五节讲过的”DSB 用 HR 还是 NHEJ 修复”是同一套逻辑的延伸：转座留下的断点是一个双链断裂，它的修复方式决定了元件的最终命运。</p>
+</section>
+<section id="sec-10-8-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-5">自主与非自主元件</h3>
+<p>按能否独立完成转座，转座元件分成<strong>自主</strong>（autonomous）与<strong>非自主</strong>（non-autonomous）两类。</p>
+<p>自主元件可以独立地在基因组中转座引起插入突变，还可以<strong>活化对应的非自主因子</strong>使其转座——这一点很关键：自主元件的存在使一批本身没有转座能力的序列也获得了移动的能力。</p>
+<p>非自主元件缺乏转座所需的关键基因，它们本身不能独立转座，只能借助自主元件编码的转座酶或逆转录酶。</p>
+<p>这个二分在两类元件上都成立。Class I 中，LINE-1 是自主的，Alu 与 SVA 是非自主的（它们借 LINE-1 的 ORF2p）。Class II 中，带转座酶基因的 DNA 转座子是自主的，而只保留两端反向重复的元件（miniature inverted-repeat transposable element，MITE）是非自主的。</p>
+<p><strong>“自主/非自主”这个二分法提醒我们：基因组的可移动性不只属于那些能自己转座的元件。</strong> 一个元件只要保留了末端的识别信号，就能搭上别人的车。这解释了为什么一个基因组里能动的元件类型远多于能自己编码转座机器的类型。</p>
+</section>
+<section id="sec-10-8-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-6">转座元件对基因组的危害</h3>
+<p>转座元件对宿主基因组的危害分三类。</p>
+<p><strong>扰乱基因表达</strong>（disruption of gene expression）：TE 插入基因内部，破坏基因结构；TE 插入基因调控序列，影响基因表达；TE 自身激活表达干扰其他基因的正常表达。</p>
+<p><strong>TE 产物的毒性</strong>（toxic effects of TE products）：TE 编码的蛋白质如核酸内切酶可能切割基因组 DNA，导致基因组不稳定；TE 转录本以及来自 TE 的染色体外 DNA 拷贝可能引发免疫反应，导致自身免疫疾病。</p>
+<p>第二条特别值得注意。TE 的转录本与染色体外 DNA 拷贝（例如 LINE-1 逆转录过程中形成的 cDNA）会被细胞的先天免疫系统识别为”非己核酸”，触发干扰素通路。这把转座元件与自身免疫疾病直接连了起来，也解释了为什么细胞必须把 TE 压制在转录沉默状态——<strong>不只是为了防插入突变，也是为了防免疫激活。</strong> 这与第九章 <a href="ch09_epigenetics.html#sec-9-10-2" class="quarto-xref"><span>反式机制</span></a> 讲过的反式范式是同一件事的临床面。</p>
+<p><strong>促进异位重组</strong>（ectopic recombination）：不同 TE 拷贝之间序列相似，促进非等位交换发生，导致染色体结构变异。</p>
+<p>第三条把第八节讲过的结构变异机制与转座元件连了起来。<strong>同一个元件既是插入突变的来源，又是结构变异的底物。</strong> Alu 之所以是引起人类基因组缺失最常见的原因之一，正是因为它在基因组里有上百万个拷贝，彼此相似。</p>
+</section>
+<section id="sec-10-8-7" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-7">宿主对转座元件的抑制</h3>
+<p>宿主对 TE 的抑制是多层次的，主要有三条。</p>
+<p>其一，<strong>piRNA 通路</strong>。piRNA cluster 转录出来的 piRNA 可以降解 TE 的 mRNA。第九章 <a href="ch09_epigenetics.html#sec-9-8-1" class="quarto-xref"><span>柳穿鱼的 peloria 变异</span></a> 与 <a href="ch09_epigenetics.html#sec-9-10-2" class="quarto-xref"><span>反式机制</span></a> 已经讲过 piRNA 反馈环；这里要强调的是它的靶标就是 TE。</p>
+<p>其二，<strong>DNA 甲基化与抑制性组蛋白修饰</strong>。KRAB-ZFP 识别 TE 序列，招募多种蛋白甲基化 TE 的 DNA，并建立抑制性组蛋白修饰。第九章 <a href="ch09_epigenetics.html#sec-9-6-4" class="quarto-xref"><span>甲基化的靶向机制</span></a> 已经详细讲过这条通路：KRAB-ZFP → TRIM28 → SETDB1（H3K9me3）→ DNMT3A/B。</p>
+<p>其三，<strong>长期失活与突变累积</strong>。基因组中大多数 TE 处于失活状态，在长期演化中积累有害突变，变成失去转座功能的拷贝。</p>
+<p>第三条常被忽略，但它的意义很大：<strong>抑制不只是主动防御，也是时间的结果。</strong> 一个 TE 拷贝一旦失去转座必需的关键位点，它就成了基因组里的”化石”，只留下序列相似性——而序列相似性恰恰是第八节讲过的异位重组的底物。<strong>于是被压制的 TE 从”主动威胁”变成了”被动威胁”，危害形式从插入突变变成了结构变异。</strong></p>
+</section>
+<section id="sec-10-8-8" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-8-8">转座元件与宿主的协同演化</h3>
+<p>转座元件不只是有害的，它对宿主也有三条贡献。</p>
+<p><strong>TE 可以提供顺式元件，调控宿主基因表达。</strong> 很多增强子、启动子与绝缘子原本是 TE 的一部分，被宿主”征用”后成为调控网络的组件。第八章 <a href="ch08_gene_regulation.html#sec-8-6-3" class="quarto-xref"><span>增强子的定义与三种鉴定</span></a> 讲增强子鉴定时提到，候选增强子常落在转座元件富集区，本节给出了一层解释。</p>
+<p><strong>TE 可以成为宿主基因的一部分（co-option），为宿主的蛋白质编码基因贡献特定的结构域。</strong> 人类基因组中大量基因含有的结构域（如 Syncytins、Env 样蛋白）来自反转录病毒。</p>
+<p><strong>TE 的蛋白质编码基因以及非编码 RNA 基因可以被宿主驯化，成为新基因的来源。</strong> 这条把 TE 的角色从”变异来源”扩展到”演化创新的原材料”。</p>
+<p>可以把这种关系概括为”TE 扩张与宿主防御之间的军备竞赛”。这个框架与第九章 <a href="ch09_epigenetics.html#sec-9-10-3" class="quarto-xref"><span>本章在全书主线中的位置</span></a> 的结论可以对接：<strong>TE 是基因组里最重要的变异来源之一，它的活性受宿主的表观遗传压制，而宿主的压制又会被 TE 的逃逸策略反制。</strong> 变异与压制在演化上是一对持续对抗的力量。</p>
+</section>
+</section>
+<section id="sec-10-9" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-9">染色体数目变异</h2>
+<section id="sec-10-9-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-1">非整倍性的类型</h3>
+<p><strong>非整倍性</strong>（aneuploidy）指细胞中染色体数目不是染色体组基数的整数倍。相对地，<strong>整倍性</strong>（euploidy）指染色体数目是染色体基数的整数倍。</p>
+<p>按增减的方向与幅度，常见的非整倍体有四种：</p>
+<ul>
+<li><strong>缺对染色体性</strong>（nullisomy）：在二倍体中缺少一对同源染色体，染色体数目为 2n−2。</li>
+<li><strong>单体性</strong>（monosomy）：在二倍体的体细胞中，有一对同源染色体缺失其中一条，染色体数目为 2n−1。</li>
+<li><strong>三体性</strong>（trisomy）：二倍体中某一对同源染色体增加了一条染色体，染色体数目为 2n+1。</li>
+<li>四体性（tetrasomy）：2n+2。</li>
+</ul>
+<p>人群非整倍体的发生率可以列成一张表：常染色体方面，21 三体（唐氏综合征）约 1/700，13 三体（帕套综合征）约 1/5 000，18 三体（爱德华氏综合征）约 1/10 000；女性性染色体方面，XO 单体（特纳综合征）约 1/5 000，XXX/XXXX/XXXXX 三体、四体、五体合计约 1/700；男性性染色体方面，XYY 约 1/10 000（表型记为”正常”），XXY/XXXY/XXXXY/XXXXXY/XXXXXXY 合计约 1/500（克兰费尔特综合征）。</p>
+<p>这张表里有一个明显的规律：<strong>常染色体三体中只有 21 三体能在活产中达到较高频率，13 三体与 18 三体低得多，其他常染色体三体几乎见不到。</strong> 这说明非整倍体的表型严重度随染色体大小与基因密度增加而加重——被额外携带的基因越多，剂量失衡越严重，宫内致死率越高。</p>
+</section>
+<section id="sec-10-9-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-2">非整倍性的起源与表型效应</h3>
+<p>非整倍体来自<strong>不分离</strong>（nondisjunction）。</p>
+<p>非整倍体主要通过两条途径产生。<strong>减数分裂不分离</strong>：第一次减数分裂不分离时，一对同源染色体在后期 I 一起移向同一极，产生的四个配子中两个为 n+1，两个为 n−1；第二次减数分裂不分离时，两条姐妹染色单体在后期 II 不分开，产生的四个配子中一个为 n+1、一个为 n−1、两个正常。染色体非整倍的配子也属于染色体组成不平衡的配子（unbalanced gamete），因为畸变染色体上的基因拷贝数过多或过低。</p>
+<p><strong>有丝分裂不分离或染色体丢失导致非整倍嵌合体</strong>（mosaicism）。如果发生在早期卵裂，个体就会由两种或多种核型的细胞组成。一个经典例子是果蝇：X 染色体有丝分裂丢失导致果蝇雌雄嵌合体（gynandromorph）的出现，一半雌性，一半雄性；正常细胞为 w⁺m⁺/wm，部分体细胞丢失携带野生型等位基因的 X 染色体，因此表现出白眼（w）与小翅（m）。</p>
+<p>这个例子把两个概念连在了一起：嵌合体与第三章 <a href="ch03_chromosome_theory.html#sec-3-7-3" class="quarto-xref"><span>三花猫：可见的嵌合</span></a> 讲过的三花猫（可见的嵌合）是同一类现象——<strong>有丝分裂过程中的染色体事件，在个体上留下可见的斑块。</strong> 嵌合的程度取决于事件发生的时刻：发生在第一次卵裂时，两个细胞系各占一半；发生得越晚，比例越小。</p>
+<p>植物比动物更能容忍非整倍性。经典的例子是曼陀罗（Datura）：<strong>每条染色体都可以形成三体；不同染色体的三体对表型的影响不同。</strong> 曼陀罗有 12 对染色体，Blakeslee 与 Belling 在 1920 年代就系统地分离出每条染色体的三体，并发现每种三体有各自独特的形态特征——这些形态特征甚至被用来给每条染色体命名（“Rolled”、“Glossy”、“Buckling”等）。<strong>植物能容忍非整倍体，与它的基因剂量调控方式有关：植物的基因组在多倍化后能迅速失去或沉默多余拷贝，因此对单条染色体的增减有更大的缓冲空间。</strong></p>
+<p>非整倍性的表型效应可以归纳成一句话：<strong>基因剂量失衡</strong>。多一条染色体意味着多出一整套基因，其中一部分的表达量会随之上升；这些基因的上调又会通过调控网络影响更多下游基因。人类非整倍体几乎都表现为多器官发育异常，正说明剂量平衡是发育的核心约束。</p>
+</section>
+<section id="sec-10-9-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-3">性染色体非整倍性</h3>
+<p>性染色体非整倍性是特例，它相对温和的原因与它仍然有后果的原因都值得说清。</p>
+<p><strong>由于性染色体失活机制以及 Y 染色体上基因数目通常较少，性染色体非整倍性的影响较小。</strong> X 染色体失活（X chromosome inactivation，XCI）把多余的 X 压到转录沉默状态，于是 XXX 与 XXXX 个体的细胞里只有一条 X 在表达；Y 染色体基因少，XYY 个体的额外 Y 几乎不带来剂量问题。</p>
+<p><strong>但也不是完全没有。</strong> 主要有两条。</p>
+<p>其一，<strong>PAR 区域的基因不受 XCI 影响</strong>。PAR 是<strong>伪常染色体区</strong>（pseudoautosomal region），位于 X 与 Y 染色体的同源区段，是两条性染色体在减数分裂时发生交换的区域。PAR 上的基因在 X 与 Y 上都有拷贝，因此不受 X 失活调控。于是 XO 个体中 PAR 区域基因剂量不足，XXY 个体中 PAR 区域基因相对于 XY 个体过表达。</p>
+<p>其二，<strong>生殖细胞中 X 染色体不失活</strong>。卵母细胞与精母细胞里 X 染色体不发生失活，于是 XO 个体中 X 染色体所有基因剂量不足（生殖细胞只有一条 X），XXY 中 X 染色体基因相对于正常个体加倍。这直接解释了为什么性染色体非整倍体几乎都伴随生殖系统异常。</p>
+<p>两个临床综合征与这两条机制一一对应。</p>
+<p><strong>特纳综合征</strong>（Turner syndrome）：染色体核型多为 45,XO，少数为性染色体嵌合型所致的综合征。患者呈女性体态，但卵巢发育不全，身材矮小，蹼状颈，宽胸。XO 的病因与 PAR 剂量不足、生殖细胞 X 剂量不足两条都相关：身材矮小与 PAR 上的 <em>SHOX</em> 基因剂量不足有关，卵巢发育不全与生殖细胞中 X 基因剂量不足有关。</p>
+<p><strong>克兰费尔特综合征</strong>（Klinefelter syndrome）：常见核型为 47,XXY，患者以体型较高、睾丸小、第二性征发育不良、不育为特征。XXY 的额外 X 在体细胞中被失活，但 PAR 基因剂量增加，且生殖细胞中 X 不失活，两者共同造成表型。</p>
+<p>这一节给出的核心判断是：<strong>“剂量补偿”不是绝对的。</strong> 第三章 <a href="ch03_chromosome_theory.html#sec-3-7-4" class="quarto-xref"><span>三种策略</span></a> 讲过三种剂量补偿策略，本节展示了它们各自留下的缺口——X 失活有漏网的 PAR 区段，Y 染色体基因少所以额外 Y 影响小，生殖细胞里 X 失活不发生。<strong>补偿机制的每一个例外，都对应一类临床表型。</strong></p>
+</section>
+<section id="sec-10-9-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-4">整倍性变异与单倍体</h3>
+<p>整倍性变异是整套染色体组数目的变化。</p>
+<p><strong>单倍体</strong>（haploid）在自然界的例子是蜜蜂：蜂王孤雌生殖产生单倍体雄蜂。单倍体育种在作物改良中有重要应用：在花药或花粉的离体培养中，单倍体细胞经<strong>秋水仙素</strong>（colchicine）处理加倍成二倍体，即得到纯合二倍体植株；筛选过程用除草剂抗性等标记。</p>
+<p>秋水仙素的作用机制是<strong>抑制有丝分裂纺锤体形成以及胞质分裂，导致染色体数目加倍</strong>。这个机制很直接：染色体在中期已经复制好，但纺锤体不形成，着丝粒不分裂，细胞停在中期；随后核膜重建，两套染色体留在一个核里。秋水仙素在植物育种中的应用始于 1937 年，是多倍体育种的技术基础。</p>
+<p><strong>多倍体</strong>（polyploid）指染色体组数超过两套。</p>
+</section>
+<section id="sec-10-9-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-5">多倍体</h3>
+<p>多倍体按染色体组的来源分两类。</p>
+<p><strong>同源多倍体</strong>（autopolyploid）：同一物种的染色体组加倍形成的细胞或个体。形成途径是：二倍体减数分裂 I 不分离 → 形成 2n 配子 → 两个 2n 配子结合 → 四倍体。</p>
+<p><strong>异源多倍体</strong>（allopolyploid）：由不同物种的染色体组杂交形成的多倍体，或远缘杂交经过染色体加倍形成的多倍体。形成路径是：两个物种的配子（n₁ 与 n₂）杂交形成不育的二倍体杂种（n₁+n₂），经秋水仙素加倍成可育的四倍体（2n₁+2n₂），再与亲本回交可形成新的物种。</p>
+<p>这两条路径的差别在减数分裂上的表现完全不同。<strong>同源多倍体减数分裂时联会混乱，异源多倍体减数分裂时联会正常。</strong> 原因在染色体组的同源性：异源四倍体的 2n₁ 与 2n₂ 各自有同源配对对象，每个染色体都能找到自己的同源染色体；同源四倍体的每个染色体有四个拷贝，联会时可能形成三价体或四价体。</p>
+<p><strong>三倍体通常不育。</strong> 机制在于：三倍体减数分裂形成的四个配子中，对于每组同源染色体，两个含有两条染色体，两个含有一条染色体；非同源染色体分离的形式不同，导致配子大多数情况下为非整倍体。需要分清的是：这里的”两条”与”一条”是就同一组同源染色体而言的，而各组之间的分配彼此独立，因此一个配子几乎不可能在每一组上都恰好分到一条染色体。</p>
+<p>三倍体的应用是<strong>无子西瓜</strong>：三倍体在自然界中可以自发形成，例如通过 4n 与 2n 杂交形成；三倍体无子西瓜就是利用这一机制。三倍体结籽极少，因此吃起来方便。</p>
+<p><strong>四倍体通常可育。</strong> 四倍体减数分裂联会配对有三种可能的方式，除了最后一种情况以外一般都能产生正常的配子；成功的四倍体生物一般有机制保证尽可能形成两个二价体（bivalents）。这一点值得细看：四倍体的每个染色体有四个拷贝，理想情况是它们两两配成两个二价体（1-2 与 3-4），这样每个配子得到两个拷贝，染色体数保持；也可以配成一个四价体（1-2-3-4），此时分离仍然可以是均衡的 2:2；最糟的是配成一个三价体加一个单价体（1-2-3 与 4），这时分离不均衡，产生非整倍体配子。<strong>因此可育的四倍体必须控制联会方式——这是多倍体演化的一个关键约束。</strong></p>
+</section>
+<section id="sec-10-9-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-9-6">异源多倍体与物种形成</h3>
+<p>异源多倍体是植物物种形成的一种重要机制，两个经典例子可以说明这一点。</p>
+<p>第一个例子是<strong>小麦属</strong>（<em>Triticum</em>）与山羊草属（<em>Aegilops</em>）的演化历史。普通小麦是异源六倍体（AABBDD，2n=6x=42），由三个二倍体祖先经过两次杂交与染色体加倍形成。小麦属与山羊草属的分歧、乌拉尔图小麦（AA）与山羊草（BB）的杂交形成四倍体小麦（AABB，2n=4x=28），再与粗山羊草（DD）杂交加倍形成六倍体普通小麦。一项研究通过 795 份小麦材料的全基因组序列，揭示普通小麦起源于里海南岸西南部，并经历了约 3 300 年的缓慢物种形成过程，其间与近缘种持续发生基因流。</p>
+<p>第二个例子是<strong>芸薹属</strong>（<em>Brassica</em>）的”三角”关系，由禹氏三角（U’s triangle）概括：三个二倍体物种——甘蓝（<em>B. oleracea</em>，2n=18，n=9）、黑芥（<em>B. nigra</em>，2n=16，n=8）、芜菁/大白菜（<em>B. rapa</em>，2n=20，n=10）——两两杂交并加倍，形成三个异源四倍体：埃塞俄比亚芥（<em>B. carinata</em>，2n=34，n=9+8=17）、甘蓝型油菜/芜菁甘蓝（<em>B. napus</em>，2n=38，n=9+10=19）、芥菜（<em>B. juncea</em>，2n=36，n=8+10=18）。</p>
+<p>这个三角的价值在于它是<strong>可验证的</strong>：三个异源四倍体的染色体数正好等于两个亲本单倍体染色体数之和。<em>B. napus</em> 的 n=19 恰好是 9+10，<em>B. carinata</em> 的 n=17 恰好是 9+8，<em>B. juncea</em> 的 n=18 恰好是 8+10。<strong>染色体计数在这个体系里成了一部可读的历史</strong>——每一条染色体都带着它来自哪个祖先的记录。</p>
+<p>异源多倍体与物种形成的关系可以这样概括：远缘杂交产生不育的二倍体杂种（因为来自两个物种的染色体彼此不能同源配对），染色体加倍之后每条染色体都有了同源配对对象，杂种恢复可育，从而与两个亲本发生生殖隔离，成为一个新物种。<strong>这条路径在几代之内就能完成物种形成，速度远快于渐进式的遗传分化。</strong> 这也是为什么多倍化在植物中如此普遍——被子植物中相当一部分物种是近期多倍体。</p>
+</section>
+</section>
+<section id="sec-10-10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-10-10">基因组变异的检测与分析</h2>
+<section id="sec-10-10-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-10-1">从基因组测序到重测序</h3>
+<p>前面九节讲的都是变异怎么产生。第十节讲怎么把它们看见。第六章已经介绍了测序技术的原理，本节只需要把两条路线分清。</p>
+<p><strong>基因组测序</strong>（genome sequencing，或 de novo 测序）指对一个物种的参考基因组进行首次测序与组装：把 DNA 打断成片段，读出序列，再用算法把它们拼回染色体。<strong>重测序</strong>（resequencing）指在已有参考基因组的前提下，对同一个物种的不同个体进行测序，然后把读段比对到参考序列上，找出差异。</p>
+<p>两者的技术目标完全不同。de novo 测序要解决的是”序列长什么样、怎么拼起来”，第六章 <a href="ch06_sequencing_and_genomics.html#sec-6-5" class="quarto-xref"><span>组装：没有坐标的拼图</span></a> 已经详细讲过组装的困难；重测序要解决的是”这个个体与参考相比哪里不一样”，因此它的难点不在组装，而在比对与变异检出。</p>
+<p>这个区分在实践上有直接影响。de novo 测序的深度通常要求高（几十倍），因为每一条读段都要参与拼装；重测序的深度可以低得多，因为有参考基因组作骨架。但低深度会带来新的问题：杂合位点的等位基因可能只被抽样到一条读段，从而被误判为纯合。<strong>测序深度与变异检出的灵敏度之间是一个统计问题</strong>，第六章 <a href="ch06_sequencing_and_genomics.html#sec-6-4-5" class="quarto-xref"><span>准确率是统计问题，不是物理定律</span></a> 已经讲过这一条。</p>
+</section>
+<section id="sec-10-10-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-10-2">变异的分类与注释</h3>
+<p>拿到重测序数据之后，下一步是把差异归类。Ensembl 的变异分类体系（Sequence Ontology）把变异分成两大组。</p>
+<p><strong>序列变异</strong>：SNV（单个核苷酸的替换）、indel（小片段插入或缺失）、置换（一个区段被另一个区段替换，替换的序列与原序列不相似）、缺失/插入（inversion）、减缩（一个序列变异导致参考序列的一个区段被缺失）。</p>
+<p><strong>结构变异</strong>：SV（大规模变异，通常为拷贝数变异或转座子插入）、CNV（拷贝数变异，一个区段被复制或缺失 1 到 100 次）、转座子插入（转座子插入造成的变异）。</p>
+<p>这个体系里值得注意的是它按尺度与按机制混合分类：indel 与置换按尺度，SV 与转座子插入按机制。<strong>分类体系本身带着工具与历史痕迹</strong>——结构变异最早只能用细胞遗传学看到，因此被单独归为一类；后来测序把尺度下探到 50 bp，分类界线也随之移动（第一节讲过的”大于 1 kb”到”大于 50 bp”的定义变迁）。</p>
+<p>变异注释（annotation）则是回答”这个变异落在了什么功能元件上”。第六章 <a href="ch06_sequencing_and_genomics.html#sec-6-7" class="quarto-xref"><span>注释：把字符串变成知识</span></a> 讲过结构注释与功能注释的区分，变异注释是同一套逻辑的另一个应用：把变异坐标与基因组注释（外显子、剪接位点、启动子、增强子、保守区）交叉，得到”这个变异是否改变蛋白编码序列”“是否落在已知调控元件上”。</p>
+</section>
+<section id="sec-10-10-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-10-3">拷贝数变异</h3>
+<p><strong>拷贝数变异</strong>（copy number variation，CNV）指一段 DNA 的拷贝数在个体之间存在差异。</p>
+<p>按尺度分两类。短的 CNV 是简单重复序列的拷贝数变化，机制是第三节讲过的<strong>链滑动</strong>。更长的片段（比如基因的一部分、某个基因或某些基因）的 CNV，机制是第八节讲过的<strong>非等位交换</strong>——重复区域的错位交换会扩增或减少拷贝数。</p>
+<p>不同人群中嗅觉受体基因的拷贝数差异可以用热图展示。这组数据说明 CNV 不只是罕见事件：嗅觉受体基因家族在人群中的拷贝数存在系统性差异，而且这种差异具有群体结构——某些人群的某类嗅觉受体基因拷贝数明显偏低。</p>
+<p>CNV 的功能后果与前面讲过的剂量问题一致：拷贝数增加通常带来表达量上升，拷贝数减少带来表达量下降。但因为 CNV 常常一次改变多个基因或一个基因的多个拷贝，它的表型效应往往比点突变强得多。人类基因组中受 CNV 影响的碱基总数可以超过点突变影响的碱基总数（Alkan 等的综述给出的正是这个结论），这一条提醒我们：<strong>只看变异的”个数”会严重低估结构变异的贡献。</strong></p>
+</section>
+<section id="sec-10-10-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-10-10-4">人群中的变异图景</h3>
+<p>把所有的变异类型加起来，才能看到个体之间差异的全貌。扩展的千人基因组计划（1000 Genomes Project）的数据给出了整体图景，该资源包含 3 202 个样本、602 个完整家系，测序深度 30×。</p>
+<p>这份数据里检出的变异数是：总共约 1.25 亿个小变异，其中 SNV 约 1.11 亿个、缺失型 indel 约 801 万个、插入型 indel 约 642 万个；结构变异约 17.3 万个，其中缺失约 9.0 万个、重复约 2.8 万个、多拷贝 CNV 673 个、插入约 5.0 万个、倒位 920 个。</p>
+<p>这组数字给出三条判断。</p>
+<p>第一，<strong>SNV 的数量远远超过结构变异</strong>，比例约为 640:1。这与第一节讲过的检测技术差异一致：SNV 可以逐个位点比对检出，结构变异需要间接推断。</p>
+<p>第二，<strong>结构变异影响的碱基总数并不少</strong>。17 万个结构变异，平均每个几千 bp，合计影响的碱基数与上亿个 SNV 相当。<strong>数量与影响范围必须分开算。</strong></p>
+<p>第三，<strong>每个人携带的变异中绝大多数是常见的</strong>。人群中变异的频率谱高度偏向低频——大部分变异只在一个或少数几个个体中出现。这条频率谱的形状是第十一章群体遗传学要处理的输入数据，它直接决定了遗传作图与关联分析的统计功效。</p>
+</section>
+</section>
+<section id="本章小结" class="level2">
+<h2 class="anchored" data-anchor-id="本章小结">本章小结</h2>
+<p>本章处理的问题，是前面九章默认的前提：序列本身会变，而细胞用一整套修复系统把这种改变压在可承受的范围内。</p>
+<p>第一步是划清术语。突变强调事件，变异强调状态，多态性强调群体中的频率分布。按尺度分，变异有单核苷酸变异（SNV/SNP）、插入缺失（indel，小于 50 bp）与结构变异（SV，约 50 bp 到数 Mb）；另有”点突变 = SNV + 1 bp indel”以及”SNP 用于生殖系、SNV 用于体细胞”两套惯例——后者是惯例而非定义。通过物种间比较可以推断哪个等位基因是祖先型、哪个是衍生型，这使变异携带时间信息。</p>
+<p>第二步是损伤的自发来源。DNA 在水溶液中本身不稳定：脱嘌呤与脱嘧啶留下 AP 位点，复制时无碱基可配对，只能随机插入；腺嘌呤、胞嘧啶、鸟嘌呤都能脱氨基（胸腺嘧啶例外，因为它没有氨基侧链），产生错配；活性氧把 8-氧鸟嘌呤等碱基氧化，8-oxoG 与腺嘌呤配对造成 G·C→T·A 颠换。5-甲基胞嘧啶脱氨基变成 T，产生的 T·G 错配难以被识别，这是哺乳动物基因组中 C&gt;T 转换频率偏高的直接原因，也是甲基化带来的突变代价。定量地说，一个二倍体哺乳动物细胞 24 小时内由正常化学反应产生并被修复的损伤约数万处：脱嘌呤约 18 000、脱嘧啶约 600、胞嘧啶脱氨基约 100、5mC 脱氨基约 10；8-oxoG 约 1 500、环饱和嘧啶约 2 000、脂质过氧化产物约 1 000；SAM 非酶促甲基化产生 7-甲基鸟嘌呤约 6 000 与 3-甲基腺嘌呤约 1 200；亚硝化多胺产生 O6-甲基鸟嘌呤约 20–100。SAM 既是细胞最重要的甲基供体，也是最主要的内源诱变剂之一。</p>
+<p>第三步是复制错误。复制过程中引入的错误碱基若未被校对即成为突变；碱基的互变异构化使稀有的烯醇式与亚氨基式改变配对规则，这是自发转换突变的化学来源；模板链或子链滑动则引入插入或缺失。简单重复序列（重复单位 1–6 个核苷酸、10–100 个重复单位）最容易滑动，因此突变率远高于单核苷酸位点，这既是它的标记价值所在，也是微卫星不稳定性的病理基础。</p>
+<p>第四步是诱变剂。碱基类似物（5-溴尿嘧啶、2-氨基嘌呤）被聚合酶当作正常底物掺入但更容易错配；羟胺使胞嘧啶羟基化后与腺嘌呤配对，产生 C·G→T·A；烷化剂 EMS 使鸟嘌呤 O6 位乙基化后与胸腺嘧啶配对，产生 G·C→A·T；亚硝酸使腺嘌呤变次黄嘌呤、胞嘧啶变尿嘧啶；黄曲霉毒素 B1 与鸟嘌呤形成加成物并可脱落成 AP 位点；吖啶类嵌入剂插入碱基对之间，引起一个碱基对的插入或缺失，在编码区造成移码。紫外线产生环丁烷嘧啶二聚体与 6-4 光产物，电离辐射造成单链与双链断裂。诱变剂基本都只是把某条自发反应加速，而嵌入剂与链滑动属于构象干扰而非化学损伤——这条区分决定了突变类型是碱基替换还是插入缺失。</p>
+<p>第五步是修复。全章最重要的一条判据是：没有成功修复的损伤与错配才会成为突变。碱基切除修复（BER）由糖苷酶识别并切除问题碱基形成 AP 位点，AP 内切酶与磷酸二酯酶切除戊糖与磷酸形成单碱基缺口，聚合酶补齐，连接酶封闭。核苷酸切除修复（NER）处理嘧啶二聚体与大型加成物这类使螺旋变形的损伤，在损伤两侧切口、驱离片段、重新合成；真核有更多特化蛋白参与。错配修复（MMR）校正新合成子链中的错误：细菌靠半甲基化的 GATC 判断新链，真核靠滑动钳的朝向判断；MMR 的缺陷导致微卫星不稳定性。跨损伤合成（TLS）是应急方案：损伤未修复时复制停滞，跨损伤聚合酶接替合成，它们没有校对活性，有些能识别特定损伤插入正确碱基，有些只能做”合理猜测”。双链断裂修复有两条路：非同源末端连接（NHEJ）由 Ku 蛋白介导，快速但会在断点留下随机的碱基缺失与插入；同源重组（HR）以同源染色体或姐妹染色单体为模板精确修复，需要 RecA/Rad51 协助链侵入。S 与 G2 期 HR 核酸酶活性更高且有姐妹染色单体可用，因此 HR 主导；G1 期只能靠 NHEJ。</p>
+<p>第六步是减数分裂重组。Spo11 复合物主动催化 DSB 形成，3′ 单链尾巴经 Rad51/DMC1 形成核蛋白丝并链侵入同源染色体，以被入侵的 dsDNA 为模板合成。入侵后有两条路：合成依赖退火模型（SDSA）释放入侵链，不发生交换；双链断裂修复模型（DSBR）捕获第二个断端形成双 Holliday 结。双 HJ 只有在两个结按相反方向解离时才产生交换，按相同方向解离则不交换。异源双链体里的错配被 MMR 修复时，减数分裂 MMR 不区分新旧链而是随机选一条链作模板，于是产生基因转换——与有丝分裂 MMR 的定向校正形成对照。分支迁移用 ATP 能量把异源双链体延长到几千 bp，增加基因转换的机会。<strong>同一套双链断裂修复机器，在有丝分裂里是事故处理，在减数分裂里是程序。</strong></p>
+<p>第七步是染色体结构变异。四类：缺失、倒位、重复、易位，来源是染色体双链断裂的错误修复，以及非等位交换；SSR 与转座元件是最容易发生非等位交换的两类区域。缺失纯合（Del/Del 或 Del/Y）时必需基因缺失致死、缺失越大越可能致死；杂合（Del/+）时出现单倍剂量不足，且缺失环内不发生重组，使环内基因的遗传图距无法确定、两端基因的图距被低估。重复的表型效应来自剂量与位置：果蝇 X 染色体 16A 区重复使增强子落在第二个 Bar 拷贝之前，Bar 过高表达形成棒状眼；重复区域内的非等位交换进一步改变拷贝数，形成双棒眼。倒位分臂间与臂内两类，可能破坏基因结构；倒位环内发生交换产生的重组型染色单体同时携带重复与缺失（臂内倒位还会产生双着丝粒与无着丝粒染色体），这些配子形成的合子因剂量异常而死亡，于是倒位表现为重组抑制并降低生育力。易位多数不影响表型，除非断裂点破坏基因或调控序列；易位导致基因融合可编码扰乱细胞分裂的融合蛋白，是白血病的常见机制。易位杂合子在减数分裂时形成十字形环，按 Adjacent-1、Adjacent-2、Alternative 三种方式分离，只有 Alternative 产生平衡配子，因此杂合子育性明显降低，且不同染色体上的基因座表现出假连锁。罗伯逊易位是两个端着丝粒染色体在着丝粒处交换，一个中着丝粒染色体与一个几乎不含基因的小染色体；约 4% 的唐氏综合征源于 14q21q 罗伯逊易位携带者的 Adjacent-1 分离。</p>
+<p>第八步是转座元件。转座元件是非游离的、能自主复制并能在基因组内移动位置的功能性 DNA 片段，长度一般 100 bp–10 kb；Barbara McClintock 因发现可移动遗传因子获 1983 年诺贝尔生理学或医学奖。TE 在原核与真核中普遍存在，动物与植物基因组中 TE 占比与基因组大小线性相关；基于 T2T-CHM13，人类基因组 TE 约占 46%（LTR 约 9%、LINE 约 21%、Alu 约 13%、SVA 不足 1%、DNA 转座子约 3%），而蛋白编码序列仅约 3%。反转录转座子经 RNA 中间产物转座，Ty1 的内含子实验证明中间产物经过剪接；其机制类似”复制—粘贴”，原本拷贝不变，拷贝数可增加；反转录病毒与反转录转座子的区别在于前者编码包膜与衣壳蛋白、能组装成病毒颗粒感染新细胞。DNA 转座子以 DNA 为中间产物，转座酶识别两端反向重复切除并转移；原位点若用含转座子的姐妹染色单体或同源染色体修复则拷贝数净增，若用不含转座子的同源染色体修复才是真正的”剪切—粘贴”。按能否独立转座分为自主与非自主，非自主元件缺乏关键基因但可借自主元件的机器移动。TE 的危害有三类：扰乱基因表达、TE 产物的毒性（含引发免疫反应）、促进异位重组。宿主的抑制也是三层的：piRNA 降解 TE 的 mRNA；KRAB-ZFP 识别 TE 并招募蛋白甲基化其 DNA、建立抑制性组蛋白修饰；多数 TE 长期失活并积累有害突变。协同演化的一面：TE 提供顺式元件、成为宿主基因的一部分（co-option）、被驯化为新基因的来源。</p>
+<p>第九步是染色体数目变异。非整倍性指染色体数不是染色体组基数的整数倍，包括缺对染色体性（2n−2）、单体性（2n−1）、三体性（2n+1）；人群发生率为 21 三体约 1/700、13 三体约 1/5 000、18 三体约 1/10 000、XO 约 1/5 000、XXY 等合计约 1/500。非整倍体来自减数分裂不分离（MI 或 MII）与有丝分裂不分离或染色体丢失（后者造成嵌合体，果蝇的雌雄嵌合体是典型例子）。植物更能容忍非整倍性，曼陀罗每条染色体都可形成三体且表型各异。性染色体非整倍性影响较小，因为有 X 失活且 Y 基因少，但 PAR 区基因不受 XCI 影响、生殖细胞中 X 不失活，所以 XO 表现为特纳综合征、XXY 表现为克兰费尔特综合征。整倍性变异包括单倍体（蜜蜂孤雌生殖产生单倍体雄蜂）、多倍体；秋水仙素抑制纺锤体形成与胞质分裂使染色体加倍，是多倍体育种的技术基础。同源多倍体来自同一物种染色体组加倍，异源多倍体来自不同物种杂交后加倍。三倍体通常不育，因为减数分裂时每组同源染色体分离形式不同，产生的配子多为非整倍体；无子西瓜即利用 4n 与 2n 杂交产生三倍体。四倍体通常可育，因为可以配成两个二价体或一个四价体；只有形成三价体加单价体时分离才失衡。异源多倍体是植物物种形成的重要机制：普通小麦由三个二倍体祖先经两次杂交加倍形成六倍体（AABBDD，2n=42），芸薹属禹氏三角中三个二倍体的单倍体染色体数（9、8、10）两两相加恰好等于三个异源四倍体的单倍体数（17、18、19）。</p>
+<p>第十步是变异的检测。基因组测序指 de novo 测定并组装参考基因组，重测序指在已有参考基因组的前提下比对读段找出个体差异；前者的难点在组装，后者的难点在比对与变异检出，而低深度会带来等位基因抽样不足的问题。Ensembl 的变异分类体系把变异分为序列变异（SNV、indel、置换、倒位、减缩）与结构变异（SV、CNV、转座子插入）。拷贝数变异按尺度分两类：短重复的拷贝数变化来自链滑动，长片段的拷贝数变化来自非等位交换。扩展的千人基因组计划在 3 202 个样本（含 602 个完整家系、30× 深度）中检出约 1.25 亿个小变异（SNV 约 1.11 亿、缺失型 indel 约 801 万、插入型 indel 约 642 万）与约 17.3 万个结构变异（缺失约 9.0 万、重复约 2.8 万、多拷贝 CNV 673 个、插入约 5.0 万、倒位 920 个）。SNV 的个数远超结构变异，但结构变异影响的碱基总数与之相当——数量与影响范围必须分开计算。</p>
+<p>本章与第九章的接口有两处：表观遗传状态的维持依赖修复与复制系统的保真度；转座元件的压制本身就是表观遗传的。第十一章群体遗传学要接过去的是变异在群体中的频率谱与演化命运。</p>
+</section>
+<section id="思考题" class="level2">
+<h2 class="anchored" data-anchor-id="思考题">思考题</h2>
+<ol type="1">
+<li><p>“没有成功修复的损伤与错配才会成为突变。”请用这句话反推：如果一个突变被观察到，你至少要能回答哪三个问题，才能说清它的来源？分别举一个属于”损伤未修复”与属于”修复本身出错”的例子。</p></li>
+<li><p>5-甲基胞嘧啶脱氨基产生 T·G 错配，普通胞嘧啶脱氨基产生 U·G 错配。细胞为什么能轻易识别后者却难以识别前者？由此推断：为什么哺乳动物基因组中 C&gt;T 转换主要集中在甲基化的 CpG 位点，以及为什么 CpG 岛启动子长期保持未甲基化有额外的好处。</p></li>
+<li><p>自发氧化损伤主要产生颠换，自发脱氨基主要产生转换。请用这个差别说明：仅凭一个突变的碱基类型，能不能反推它的化学来源？什么情况下这个推断会失效？</p></li>
+<li><p>自发损伤定量表里，S-腺苷甲硫氨酸既是 DNA 甲基转移酶的甲基供体，又是非酶促甲基化损伤的主要来源。请说明这个矛盾在细胞里靠什么化解，以及如果化解失败会出现什么后果。</p></li>
+<li><p>胸腺嘧啶乙二醇不致突变，却会阻断复制与转录；8-氧鸟嘌呤致突变，却不阻断复制。请说明这两类损伤对细胞提出的要求有什么不同，以及细胞分别用什么机制应对。</p></li>
+<li><p>碱基的互变异构化说明标准碱基配对规则不是绝对的。请据此解释：为什么碱基类似物 5-溴尿嘧啶与 2-氨基嘌呤能诱变，而不需要破坏 DNA 的任何化学键。</p></li>
+<li><p>嵌入剂与链滑动都产生插入或缺失，都不改变 DNA 的化学键。请说明这两条机制在发生场合与所需条件上的差别，并解释为什么前者常造成移码而后者在重复序列上表现为拷贝数变化。</p></li>
+<li><p>错配修复必须判断哪条链是新的。细菌用半甲基化的 GATC 作路标，真核用滑动钳的朝向作路标。请说明为什么真核不能用甲基化作路标，以及这两种路标各自依赖细胞里的什么结构。</p></li>
+<li><p>减数分裂中的错配修复不区分新旧链，有丝分裂中的错配修复必须区分。请说明：如果减数分裂也严格定向地只改其中一条链，基因转换还会不会发生？为什么？</p></li>
+<li><p>跨损伤合成让复制越过损伤继续前进，代价是可能引入错误。请从”保真度与完整性”的权衡出发，说明为什么细胞演化出这条应急通路而不是简单地等修复完成；并解释为什么跨损伤聚合酶里既有”正确型”也有”猜测型”。</p></li>
+<li><p>同一种双链断裂，在 G1 期主要靠 NHEJ 修复，在 S/G2 期主要靠 HR 修复。请说明这个选择由什么条件决定，以及同一种损伤在不同细胞周期阶段修复会给基因组留下什么不同的痕迹。</p></li>
+<li><p>减数分裂重组与有丝分裂的双链断裂修复用的是同一套分子机器。请说明两者在”谁制造断裂”“模板是谁”“结果被允许成什么”三点上的差别，并解释为什么减数分裂里必须有一条主动制造双链断裂的通路。</p></li>
+<li><p>双 Holliday 结的解离方向决定是否发生交换。请说明：如果只有一种解离方向，遗传学上会观察到什么后果？这一条如何解释第四章讨论过的”重组率上限”？</p></li>
+<li><p>缺失环内不发生重组，倒位环内发生重组。两者都表现为”重组抑制”，机制却不同。请分别说明这两种抑制的分子原因，并解释为什么倒位杂合子的生育力会下降。</p></li>
+<li><p>果蝇 Bar 眼的成因是 X 染色体 16A 区重复使增强子落在第二个 Bar 拷贝之前。请说明这个例子为什么说明”基因剂量”不足以概括重复的表型效应，以及它与第八章讲的”增强子作用与距离无关”是什么关系。</p></li>
+<li><p>易位杂合子中，位于不同染色体上的两个基因座表现出假连锁。请说明这个”连锁”是怎么产生的，它与真实连锁在测交数据上的表现有何不同，以及怎样设计实验区分二者。</p></li>
+<li><p>罗伯逊易位携带者表型正常，却可能生出唐氏综合征患儿。请按本章给出的分离方式说明这个风险来自哪一种分离模式，并解释为什么携带者本人不受影响。</p></li>
+<li><p>DNA 转座子按机制是”剪切—粘贴”，为什么拷贝数仍能增加？请说明供体位点的修复方式如何决定这一点，并把它与双链断裂修复的 HR/NHEJ 选择联系起来。</p></li>
+<li><p>转座元件的产物能触发免疫反应。请说明细胞为什么必须把转座元件压制在转录沉默状态——除了防止插入突变之外还有什么理由；并解释”长期失活积累突变”这条抑制途径为什么反而保留了结构变异的风险。</p></li>
+<li><p>人类基因组中转座元件约占 46%，蛋白编码序列约 3%。请用这组数字重新讨论第五章的 C 值悖论：基因组大小与复杂度脱钩这个结论，在考虑转座元件之后需要怎样修正表述？</p></li>
+<li><p>性染色体非整倍性比常染色体非整倍性温和。请说明剂量补偿机制在其中起什么作用，以及为什么 X 失活仍有”漏网”的部分；这两处例外分别对应什么临床表型。</p></li>
+<li><p>三倍体通常不育，四倍体通常可育。请用减数分裂联会与分离的机制说明两者的差别，并解释为什么可育的四倍体必须有机制保证形成两个二价体。</p></li>
+<li><p>芸薹属禹氏三角中，三个异源四倍体的单倍体染色体数（17、18、19）恰好等于两个亲本单倍体数之和。请说明这个可验证的关系对”异源多倍体是植物物种形成机制”这一论断意味着什么，以及这条路径与渐进式遗传分化相比有什么特点。</p></li>
+<li><p>千人基因组计划的数据中，SNV 约 1.11 亿个而结构变异约 17 万个。请说明为什么个数相差这么多，以及为什么”结构变异影响的碱基总数与 SNV 相当”这个结论不能从个数比例中直接推出；要得出它需要什么信息。</p></li>
+</ol>
+</section>
+<section id="参考文献" class="level2">
+<h2 class="anchored" data-anchor-id="参考文献">参考文献</h2>
+<ol type="1">
+<li>Goldberg M L, Fischer J, Hood L, Hartwell D. <em>Genetics: From Genes to Genomes</em>. 7th ed.&nbsp;New York: McGraw Hill, 2021. 第 16 章.</li>
+<li>Alberts B, Heald R, Johnson A, et al.&nbsp;<em>Molecular Biology of the Cell</em>. 7th ed.&nbsp;New York: W. W. Norton, 2022. 第 5 章.</li>
+<li>Griffiths A J F, Doebley J, Peichel C, Wassarman D A. <em>Introduction to Genetic Analysis</em>. 12th ed.&nbsp;New York: W. H. Freeman, 2020. 第 7、15 章.</li>
+<li>许田, 金力. 遗传学和发育生物学. 北京: 高等教育出版社. 第 3 章.</li>
+<li>Zhang J. What has genomics taught an evolutionary biologist? <em>Genomics, Proteomics &amp; Bioinformatics</em>, 2023, 21(1): 1–12.</li>
+<li>Lindahl T. Instability and decay of the primary structure of DNA. <em>Nature</em>, 1993, 362(6422): 709–715.</li>
+<li>Bird A P. DNA methylation and the frequency of CpG in animal DNA. <em>Nucleic Acids Research</em>, 1980, 8(7): 1499–1504.</li>
+<li>Kunkel T A, Erie D A. DNA mismatch repair. <em>Annual Review of Biochemistry</em>, 2005, 74: 681–710.</li>
+<li>Jiricny J. The multifaceted mismatch-repair system. <em>Nature Reviews Molecular Cell Biology</em>, 2006, 7(5): 335–346.</li>
+<li>Krokan H E, Bjørås M. Base excision repair. <em>Cold Spring Harbor Perspectives in Biology</em>, 2013, 5(4): a012583.</li>
+<li>Nouspikel T. DNA repair in mammalian cells: nucleotide excision repair. <em>Annual Review of Genetics</em>, 2009, 43: 523–545.</li>
+<li>Hoeijmakers J H J. Genome maintenance mechanisms for preventing cancer. <em>Nature</em>, 2001, 411(6835): 366–374.</li>
+<li>Sale J E, Lehmann A R, Woodgate R. Y-family DNA polymerases and their role in tolerance of cellular DNA damage. <em>Nature Reviews Molecular Cell Biology</em>, 2012, 13(5): 358–369.</li>
+<li>Symington L S, Gautier J. Double-strand break end resection and repair pathway choice. <em>Annual Review of Genetics</em>, 2011, 45: 247–271.</li>
+<li>Lieber M R. The mechanism of human nonhomologous DNA end joining. <em>Journal of Biological Chemistry</em>, 2008, 283(1): 1–5.</li>
+<li>Heyer W D, Ehmsen K T, Liu J. Regulation of homologous recombination in eukaryotes. <em>Annual Review of Genetics</em>, 2010, 44: 113–139.</li>
+<li>de Massy B. Initiation of meiotic recombination: how and where? <em>Annual Review of Genetics</em>, 2013, 47: 563–599.</li>
+<li>Hunter N. Meiotic recombination: the essence of heredity. <em>Cold Spring Harbor Perspectives in Biology</em>, 2015, 7(12): a016618.</li>
+<li>Wyatt H D M, West S C. Holliday junction resolvases. <em>Cold Spring Harbor Perspectives in Biology</em>, 2014, 6(9): a023192.</li>
+<li>Chen J M, Cooper D N, Chuzhanova N, Férec C, Patrinos G P. Gene conversion: mechanisms, evolution and human disease. <em>Nature Reviews Genetics</em>, 2007, 8(10): 762–775.</li>
+<li>Sasaki M, Lange J, Keeney S. Genome destabilization by homologous recombination in the germline. <em>Nature Reviews Molecular Cell Biology</em>, 2010, 11(3): 182–195.</li>
+<li>Sturtevant A H. The effects of unequal crossing over at the Bar locus in Drosophila. <em>Genetics</em>, 1925, 10(2): 117–147.</li>
+<li>Kirkpatrick M. How and why chromosome inversions evolve. <em>PLoS Biology</em>, 2010, 8(9): e1000501.</li>
+<li>Bull M J. Down syndrome. <em>New England Journal of Medicine</em>, 2020, 382(24): 2344–2352.</li>
+<li>Antonarakis S E, Skotko B G, Rafii M S, et al.&nbsp;Down syndrome. <em>Nature Reviews Disease Primers</em>, 2020, 6: 9.</li>
+<li>McClintock B. The origin and behavior of mutable loci in maize. <em>Proceedings of the National Academy of Sciences</em>, 1950, 36(6): 344–355.</li>
+<li>Wells J N, Feschotte C. A field guide to eukaryotic transposable elements. <em>Annual Review of Genetics</em>, 2020, 54: 539–561.</li>
+<li>Feschotte C. Transposable elements: McClintock’s legacy revisited. <em>Nature Reviews Genetics</em>, 2023, 24(12): 797–800.</li>
+<li>Bourque G, Burns K H, Gehring M, et al.&nbsp;Ten things you should know about transposable elements. <em>Genome Biology</em>, 2018, 19: 199.</li>
+<li>Nurk S, Koren S, Rhie A, et al.&nbsp;The complete sequence of a human genome. <em>Science</em>, 2022, 376(6588): 44–53.</li>
+<li>Zhao X, Guo Y, Kang L, et al.&nbsp;Population genomics unravels the Holocene history of bread wheat and its relatives. <em>Nature Plants</em>, 2023, 9(3): 403–419.</li>
+<li>Hassold T, Hunt P. To err (meiotically) is human: the genesis of human aneuploidy. <em>Nature Reviews Genetics</em>, 2001, 2(4): 280–291.</li>
+<li>Torres E M, Williams B R, Amon A. Aneuploidy: cells losing their balance. <em>Genetics</em>, 2008, 179(2): 737–746.</li>
+<li>Blakeslee A F, Belling J. Chromosomal mutations in the Jimson weed, <em>Datura stramonium</em>. <em>Journal of Heredity</em>, 1924, 15(5): 195–206.</li>
+<li>Sybert V P, McCauley E. Turner’s syndrome. <em>New England Journal of Medicine</em>, 2004, 351(12): 1227–1238.</li>
+<li>Bonomi M, Rochira V, Pasquali D, et al.&nbsp;Klinefelter syndrome. <em>Nature Reviews Disease Primers</em>, 2020, 6: 42.</li>
+<li>Blakeslee A F, Avery A G. Methods of inducing doubling of chromosomes in plants. <em>Journal of Heredity</em>, 1937, 28(12): 393–411.</li>
+<li>Comai L. The advantages and disadvantages of being polyploid. <em>Nature Reviews Genetics</em>, 2005, 6(11): 836–846.</li>
+<li>Van de Peer Y, Mizrachi E, Marchal K. The evolutionary significance of polyploidy. <em>Nature Reviews Genetics</em>, 2017, 18(7): 411–424.</li>
+<li>Fuentes-Pardo A P, Ruzzante D E. Whole-genome sequencing approaches for conservation biology: advantages, limitations and practical recommendations. <em>Molecular Ecology</em>, 2017, 26(20): 5369–5406.</li>
+<li>Meyerson M, Gabriel S, Getz G. Advances in understanding cancer genomes through second-generation sequencing. <em>Nature Reviews Genetics</em>, 2010, 11(10): 685–696.</li>
+<li>Alkan C, Coe B P, Eichler E E. Genome structural variation discovery and genotyping. <em>Nature Reviews Genetics</em>, 2011, 12(5): 363–376.</li>
+<li>Ho S S, Urban A E, Mills R E. Structural variation in the sequencing era. <em>Nature Reviews Genetics</em>, 2020, 21(3): 171–189.</li>
+<li>Byrska-Bishop M, Evani U S, Zhao X, et al.&nbsp;High-coverage whole-genome sequencing of the expanded 1000 Genomes Project cohort including 602 trios. <em>Cell</em>, 2022, 185(18): 3426–3440.</li>
+<li>Ellegren H. Microsatellites: simple sequences with complex evolution. <em>Nature Reviews Genetics</em>, 2004, 5(6): 435–445.</li>
+<li>Zarrei M, MacDonald J R, Merico D, Scherer S W. A copy number variation map of the human genome. <em>Nature Reviews Genetics</em>, 2015, 16(3): 172–183.</li>
+<li>Ensembl. Variation documentation: predicted consequences of sequence variants. https://asia.ensembl.org/info/genome/variation/prediction/classification.html</li>
+<li>Nachman M W, Crowell S L. Estimate of the mutation rate per nucleotide in humans. <em>Genetics</em>, 2000, 156(1): 297–304.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"可滚动的代码","output":"可滚动的输出"};
+  </script>
+<nav class="page-navigation" aria-label="页面">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch09_epigenetics.html" class="pagination-link" aria-label="第九章 表观遗传学">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第九章 表观遗传学</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch11_popgen.html" class="pagination-link" aria-label="第十一章 群体遗传学">
+        <span class="nav-page-text"><span class="chapter-title">第十一章 群体遗传学</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
