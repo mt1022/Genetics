@@ -20,6 +20,7 @@ book:
         - ch06_sequencing_and_genomics.qmd
         - ch07_gene_expression.qmd
         - ch08_gene_regulation.qmd
+        - ch09_epigenetics.qmd
   appendices:
     - part: "概率统计"
       chapters:
@@ -27,6 +28,9 @@ book:
     - part: "群体遗传学"
       chapters:
         - appendices/wright_fisher.qmd
+    - part: "数量遗传学"
+      chapters:
+        - appendices/twins.qmd
     - part: "分子演化"
       chapters:
         - appendices/substitution_model.qmd
